@@ -1,0 +1,16 @@
+{
+  "name": "one-click-ai-skills",
+  "version": "0.1.0",
+  "description": "One-click installer for curated AI agent skills and tools across Claude Code, Codex, Gemini CLI and .agents",
+  "type": "module",
+  "bin": { "one-click-ai-skills": "bin/one-click-ai-skills.mjs" },
+  "files": ["bin", "registry.json"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "validate": "node bin/one-click-ai-skills.mjs validate",
+    "validate:remote": "node bin/one-click-ai-skills.mjs validate --remote",
+    "docs": "node bin/one-click-ai-skills.mjs docs"
+  },
+  "keywords": ["claude-code", "agent-skills", "codex", "gemini-cli", "mcp", "skills", "installer"],
+  "license": "MIT"
+}
