@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "types": {
+    "skill": "Agent skill folders (SKILL.md). Copied into every detected AI tool's global skills directory.",
+    "setup": "Repo ships its own agent/MCP setup command. Run only after the user confirms.",
+    "cli": "Command-line tool installed via a package manager. Never installed as a skill.",
+    "app": "Self-hosted / desktop app. Never auto-installed; clone or deploy only when the user asks.",
+    "reference": "Curated list. Never installed; read its README when the user asks for ideas or resources."
+  },
+  "entries": [
+    {
+      "id": "claude-seo",
+      "name": "Claude SEO",
+      "repo": "AgriciDaniel/claude-seo",
+      "type": "skill",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "technical-seo",
+        "schema",
+        "geo",
+        "content"
+      ],
+      "triggers": [
+        "seo audit",
+        "technical seo",
+        "schema",
+        "geo",
+        "aeo",
+        "llms.txt",
+        "sitemap",
+        "e-e-a-t",
+        "page speed",
+        "core web vitals",
+        "hreflang",
+        "backlinks"
+      ],
+      "skillPaths": [
+        "skills/*",
+        "extensions/*/skills/*"
+      ],
+      "claudePlugin": "AgriciDaniel/claude-seo",
+      "license": "MIT"
+    },
+    {
+      "id": "open-seo",
+      "name": "OpenSEO",
+      "repo": "every-app/open-seo",
+      "type": "skill",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "keyword-research",
+        "backlinks",
+        "competitors"
+      ],
+      "triggers": [
+        "keyword research",
+        "backlinks",
+        "search console",
+        "semrush alternative",
+        "ahrefs alternative",
+        "competitor analysis",
+        "keyword clustering",
+        "ai visibility",
+        "link prospecting",
+        "seo report"
+      ],
+      "license": "MIT",
+      "skillPaths": [
+        "plugins/openseo/skills/*"
+      ],
+      "skillExclude": [
+        "seo-audit"
+      ],
+      "notes": "seo-audit is skipped because Claude SEO ships a skill with the same name. Most skills need a DataForSEO API key.",
+      "howto": "Optional full app (self-hosted on Cloudflare): `npm install -g everyapp && everyapp setup --domain <your-domain> && everyapp install https://github.com/every-app/open-seo`. Needs a DataForSEO API key."
+    },
+    {
+      "id": "librecrawl",
+      "name": "LibreCrawl",
+      "repo": "PhialsBasement/LibreCrawl",
+      "type": "app",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "crawler"
+      ],
+      "triggers": [
+        "crawl site",
+        "screaming frog alternative",
+        "broken links",
+        "site crawl"
+      ],
+      "license": "MIT",
+      "howto": "Needs Python 3.11+ (or Docker). Download the repo and run `./start-librecrawl.sh` (Windows: double-click `start-librecrawl.bat`)."
+    },
+    {
+      "id": "rankme-fast",
+      "name": "rankme.fast",
+      "repo": "SelmiAbderrahim/rankme.fast",
+      "type": "app",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "rank-tracking",
+        "dashboard"
+      ],
+      "triggers": [
+        "seo platform",
+        "rank tracking",
+        "website audit dashboard"
+      ],
+      "license": "AGPL-3.0",
+      "howto": "Needs Docker with Compose. `git clone https://github.com/SelmiAbderrahim/rankme.fast.git && cd rankme.fast && cp .env.example .env`, fill in `.env`, then follow the Quick start in its README."
+    },
+    {
+      "id": "awesome-seo-tools",
+      "name": "Awesome SEO Tools",
+      "repo": "serpapi/awesome-seo-tools",
+      "type": "reference",
+      "category": "seo",
+      "tags": [
+        "seo",
+        "reference"
+      ],
+      "triggers": [
+        "seo tools list",
+        "find seo tool"
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "type": "skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "ui",
+        "ux",
+        "frontend"
+      ],
+      "triggers": [
+        "ui design",
+        "ux",
+        "color palette",
+        "font pairing",
+        "landing page design",
+        "design system",
+        "brand",
+        "banner"
+      ],
+      "skillPaths": [
+        ".claude/skills/*"
+      ],
+      "claudePlugin": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "license": "MIT"
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "repo": "Nutlope/hallmark",
+      "type": "skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "frontend",
+        "polish"
+      ],
+      "triggers": [
+        "anti ai slop",
+        "clean ui",
+        "website theme",
+        "polish frontend",
+        "lint design"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "Nutlope/hallmark",
+      "license": "MIT"
+    },
+    {
+      "id": "diagram-design",
+      "name": "Diagram Design",
+      "repo": "cathrynlavery/diagram-design",
+      "type": "skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "diagram"
+      ],
+      "triggers": [
+        "diagram",
+        "architecture diagram",
+        "flowchart",
+        "workflow svg",
+        "visual chart"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "cathrynlavery/diagram-design",
+      "license": "MIT"
+    },
+    {
+      "id": "front-end-checklist",
+      "name": "Front-End Checklist",
+      "repo": "thedaviddias/Front-End-Checklist",
+      "type": "skill",
+      "category": "design",
+      "tags": [
+        "frontend",
+        "accessibility",
+        "qa"
+      ],
+      "triggers": [
+        "frontend checklist",
+        "accessibility audit",
+        "wcag",
+        "html audit",
+        "launch checklist"
+      ],
+      "skillPaths": [
+        "plugins/front-end-checklist/skills/*"
+      ],
+      "notes": "The repo also has 391 single-topic skills under skills/*; only the global checklist skill is installed by default.",
+      "license": "MIT"
+    },
+    {
+      "id": "blog-template",
+      "name": "Openblog Template",
+      "repo": "danielcgilibert/blog-template",
+      "type": "app",
+      "category": "design",
+      "tags": [
+        "template",
+        "blog",
+        "astro"
+      ],
+      "triggers": [
+        "blog template",
+        "astro blog",
+        "seo blog"
+      ],
+      "license": "GPL-3.0",
+      "howto": "Needs Node.js + pnpm. Clone the repo, then `pnpm install && pnpm dev`."
+    },
+    {
+      "id": "design-resources",
+      "name": "Design Resources for Developers",
+      "repo": "bradtraversy/design-resources-for-developers",
+      "type": "reference",
+      "category": "design",
+      "tags": [
+        "design",
+        "reference"
+      ],
+      "triggers": [
+        "free icons",
+        "stock photos",
+        "css frameworks",
+        "ui kits",
+        "free fonts"
+      ]
+    },
+    {
+      "id": "awesome-web-design",
+      "name": "Awesome Web Design",
+      "repo": "nicolesaidy/awesome-web-design",
+      "type": "reference",
+      "category": "design",
+      "tags": [
+        "design",
+        "reference"
+      ],
+      "triggers": [
+        "web design inspiration",
+        "typography guide",
+        "prototyping tools"
+      ]
+    },
+    {
+      "id": "ponytail",
+      "name": "Ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "type": "skill",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "simplicity",
+        "code-review"
+      ],
+      "triggers": [
+        "ponytail",
+        "yagni",
+        "minimal code",
+        "no bloat",
+        "lazy senior dev",
+        "keep it simple"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "DietrichGebert/ponytail",
+      "license": "MIT"
+    },
+    {
+      "id": "rea",
+      "name": "REA (Reverse Engineer Anything)",
+      "repo": "morluto/rea",
+      "type": "skill",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "reverse-engineering",
+        "mcp"
+      ],
+      "triggers": [
+        "reverse engineer",
+        "decompile",
+        "inspect binary",
+        "inspect electron app",
+        "clone app feature"
+      ],
+      "license": "MIT",
+      "skillPaths": [
+        ".agents/skills/reverse-engineer-anything"
+      ],
+      "howto": "For the full reverse-engineering MCP tools also run: `npx -y rea-agents@latest setup`"
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "repo": "onyx-dot-app/onyx",
+      "type": "app",
+      "category": "coding",
+      "tags": [
+        "rag",
+        "knowledge-base",
+        "self-hosted"
+      ],
+      "triggers": [
+        "onyx",
+        "enterprise rag",
+        "company knowledge base",
+        "self-hosted chat"
+      ],
+      "howto": "Runs on Docker or Kubernetes. Follow https://docs.onyx.app/deployment/overview"
+    },
+    {
+      "id": "awesome-llm-apps",
+      "name": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "type": "skill",
+      "category": "coding",
+      "tags": [
+        "llm",
+        "agents",
+        "coding"
+      ],
+      "triggers": [
+        "rag template",
+        "multi-agent example",
+        "llm app starter",
+        "mcp agent example",
+        "commit history",
+        "dependency problems",
+        "scope creep",
+        "first read of a codebase"
+      ],
+      "license": "Apache-2.0",
+      "skillPaths": [
+        "agent_skills/*"
+      ]
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "repo": "heygen-com/hyperframes",
+      "type": "skill",
+      "category": "video",
+      "tags": [
+        "video",
+        "motion-graphics"
+      ],
+      "triggers": [
+        "hyperframes",
+        "programmatic video",
+        "html to video",
+        "motion graphics video",
+        "render mp4"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "heygen-com/hyperframes",
+      "license": "Apache-2.0"
+    },
+    {
+      "id": "stickman-video-director",
+      "name": "Stickman Video Director",
+      "repo": "kaomei/stickman-video-director",
+      "type": "skill",
+      "category": "video",
+      "tags": [
+        "video",
+        "storyboard"
+      ],
+      "triggers": [
+        "stickman video",
+        "faceless video",
+        "storyboard",
+        "animated explainer"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg",
+      "repo": "FFmpeg/FFmpeg",
+      "type": "cli",
+      "category": "video",
+      "tags": [
+        "video",
+        "audio",
+        "media"
+      ],
+      "triggers": [
+        "ffmpeg",
+        "convert video",
+        "trim video",
+        "extract audio",
+        "merge video",
+        "compress mp4"
+      ],
+      "install": {
+        "darwin": "brew install ffmpeg",
+        "linux": "sudo apt-get install -y ffmpeg",
+        "win32": "winget install ffmpeg",
+        "check": "ffmpeg -version"
+      }
+    },
+    {
+      "id": "cap",
+      "name": "Cap",
+      "repo": "CapSoftware/Cap",
+      "type": "app",
+      "category": "video",
+      "tags": [
+        "video",
+        "screen-recording"
+      ],
+      "triggers": [
+        "screen recorder",
+        "loom alternative",
+        "record screen"
+      ],
+      "howto": "Download the app for macOS, Windows or Linux from https://cap.so/download"
+    },
+    {
+      "id": "freevideo",
+      "name": "FreeVideo",
+      "repo": "FlashML-org/FreeVideo",
+      "type": "app",
+      "category": "video",
+      "tags": [
+        "video",
+        "ai-video",
+        "local"
+      ],
+      "triggers": [
+        "local ai video",
+        "generate video locally",
+        "comfyui video"
+      ],
+      "license": "Apache-2.0",
+      "howto": "Download the desktop app from https://github.com/FlashML-org/FreeVideo/releases/latest (Windows/Linux; Apple-silicon Mac in preview). Needs a strong GPU."
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "repo": "openai/whisper",
+      "type": "cli",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "speech-to-text",
+        "subtitles"
+      ],
+      "triggers": [
+        "whisper",
+        "transcribe audio",
+        "speech to text",
+        "generate subtitles",
+        "srt"
+      ],
+      "install": {
+        "cmd": "pip install -U openai-whisper",
+        "check": "whisper --help"
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "edge-tts",
+      "name": "Edge-TTS",
+      "repo": "rany2/edge-tts",
+      "type": "cli",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "text-to-speech"
+      ],
+      "triggers": [
+        "edge-tts",
+        "text to speech",
+        "tts",
+        "voiceover",
+        "narrate script"
+      ],
+      "install": {
+        "cmd": "pipx install edge-tts",
+        "check": "edge-tts --help"
+      }
+    },
+    {
+      "id": "vibevoice",
+      "name": "VibeVoice",
+      "repo": "microsoft/VibeVoice",
+      "type": "app",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "text-to-speech",
+        "podcast"
+      ],
+      "triggers": [
+        "vibevoice",
+        "multi-speaker tts",
+        "podcast voice",
+        "long-form audio transcription"
+      ],
+      "license": "MIT",
+      "howto": "Speech AI models (GPU recommended). Follow the model guides in its README; there's also a Colab demo."
+    },
+    {
+      "id": "last30days",
+      "name": "Last 30 Days",
+      "repo": "mvanhorn/last30days-skill",
+      "type": "skill",
+      "category": "content",
+      "tags": [
+        "research",
+        "trends"
+      ],
+      "triggers": [
+        "last 30 days",
+        "recent trends",
+        "reddit research",
+        "hacker news trends",
+        "what people are saying"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "mvanhorn/last30days-skill",
+      "license": "MIT"
+    },
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "repo": "blader/humanizer",
+      "type": "skill",
+      "category": "content",
+      "tags": [
+        "writing",
+        "editing"
+      ],
+      "triggers": [
+        "humanize",
+        "remove ai tone",
+        "sound human",
+        "rewrite naturally"
+      ],
+      "skillPaths": [
+        "."
+      ],
+      "skillName": "humanizer",
+      "claudePlugin": "blader/humanizer",
+      "license": "MIT"
+    },
+    {
+      "id": "youtube-agent-skill",
+      "name": "YouTube Agent Skill",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "type": "skill",
+      "category": "content",
+      "tags": [
+        "youtube",
+        "social",
+        "video"
+      ],
+      "triggers": [
+        "youtube script",
+        "youtube hook",
+        "video title",
+        "thumbnail idea",
+        "youtube retention",
+        "youtube chapters"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "Jakeschincariol/youtube-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "id": "linkedin-agent-skill",
+      "name": "LinkedIn Agent Skill",
+      "repo": "Jakeschincariol/linkedin-agent-skill",
+      "type": "skill",
+      "category": "content",
+      "tags": [
+        "linkedin",
+        "social"
+      ],
+      "triggers": [
+        "linkedin post",
+        "linkedin hook",
+        "linkedin profile",
+        "linkedin content",
+        "linkedin carousel"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "claudePlugin": "Jakeschincariol/linkedin-agent-skill",
+      "license": "MIT"
+    },
+    {
+      "id": "ai-job-search",
+      "name": "AI Job Search",
+      "repo": "ai-job-search-dev/ai-job-search",
+      "type": "skill",
+      "category": "career",
+      "tags": [
+        "career",
+        "jobs",
+        "resume"
+      ],
+      "triggers": [
+        "job search",
+        "find jobs",
+        "tailor resume",
+        "cover letter",
+        "interview prep",
+        "linkedin jobs"
+      ],
+      "skillPaths": [
+        ".claude/skills/*"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "google-maps-scraper",
+      "name": "Google Maps Scraper",
+      "repo": "gosom/google-maps-scraper",
+      "type": "skill",
+      "category": "data",
+      "tags": [
+        "scraping",
+        "leads",
+        "maps"
+      ],
+      "triggers": [
+        "scrape google maps",
+        "local business leads",
+        "extract places",
+        "maps scraper"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "notes": "The skill drives the scraper binary/Docker image; see the repo README for running it.",
+      "license": "MIT"
+    },
+    {
+      "id": "prism-download-manager",
+      "name": "Prism Download Manager",
+      "repo": "FortoGraphy/prism-download-manager",
+      "type": "app",
+      "category": "data",
+      "tags": [
+        "downloads",
+        "desktop"
+      ],
+      "triggers": [
+        "download manager",
+        "idm alternative",
+        "torrent downloader"
+      ],
+      "license": "MIT",
+      "howto": "Download from https://github.com/FortoGraphy/prism-download-manager/releases/latest, plus its Chrome Web Store extension."
+    },
+    {
+      "id": "clipit-cli",
+      "name": "ClipIt (Web-to-Markdown CLI)",
+      "repo": "vladiliescu/clipit",
+      "type": "cli",
+      "category": "data",
+      "tags": [
+        "scraping",
+        "markdown"
+      ],
+      "triggers": [
+        "clip webpage",
+        "url to markdown",
+        "scrape page to markdown"
+      ],
+      "install": {
+        "cmd": "uv tool install clipit",
+        "check": "clipit --help"
+      },
+      "license": "LGPL-3.0"
+    },
+    {
+      "id": "clipit-linux",
+      "name": "ClipIt (Linux Clipboard Manager)",
+      "repo": "CristianHenzel/ClipIt",
+      "type": "app",
+      "category": "data",
+      "tags": [
+        "clipboard",
+        "linux",
+        "desktop"
+      ],
+      "triggers": [
+        "linux clipboard manager",
+        "gtk clipboard"
+      ],
+      "license": "GPL-3.0",
+      "howto": "Linux only. `sudo apt-get install clipit`, or build from source as its README shows."
+    },
+    {
+      "id": "awesome",
+      "name": "Awesome",
+      "repo": "sindresorhus/awesome",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference"
+      ],
+      "triggers": [
+        "awesome list",
+        "find curated list"
+      ]
+    },
+    {
+      "id": "build-your-own-x",
+      "name": "Build Your Own X",
+      "repo": "codecrafters-io/build-your-own-x",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference",
+        "learning"
+      ],
+      "triggers": [
+        "build from scratch",
+        "how x works tutorial"
+      ]
+    },
+    {
+      "id": "public-apis",
+      "name": "Public APIs",
+      "repo": "public-apis/public-apis",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference",
+        "api"
+      ],
+      "triggers": [
+        "free api",
+        "find public api"
+      ]
+    },
+    {
+      "id": "free-programming-books",
+      "name": "Free Programming Books",
+      "repo": "EbookFoundation/free-programming-books",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference",
+        "learning"
+      ],
+      "triggers": [
+        "free programming book",
+        "coding course"
+      ]
+    },
+    {
+      "id": "free-for-dev",
+      "name": "Free for Dev",
+      "repo": "ripienaar/free-for-dev",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference",
+        "hosting"
+      ],
+      "triggers": [
+        "free hosting",
+        "free tier saas",
+        "free cloud"
+      ]
+    },
+    {
+      "id": "app-ideas",
+      "name": "App Ideas",
+      "repo": "florinpop17/app-ideas",
+      "type": "reference",
+      "category": "reference",
+      "tags": [
+        "reference",
+        "ideas"
+      ],
+      "triggers": [
+        "project ideas",
+        "coding practice app"
+      ]
+    }
+  ]
+}
