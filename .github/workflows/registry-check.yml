@@ -1,0 +1,45 @@
+name: Registry check
+
+# Catches broken installs early: a linked repo deleted or renamed, skills moved
+# inside a repo, or README tables out of sync with registry.json.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1' # every Monday 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Every repo in the registry is reachable
+        run: node bin/one-click-ai-skills.mjs validate --remote
+
+      - name: README and docs match registry.json
+        run: |
+          node bin/one-click-ai-skills.mjs docs
+          git diff --exit-code -- README.md docs/REGISTRY.md || {
+            echo "::error::Run 'npm run docs' and commit the result."; exit 1; }
+
+      - name: Full install works on a clean machine
+        run: |
+          export HOME="$RUNNER_TEMP/home"
+          mkdir -p "$HOME/.claude" "$HOME/.codex"
+          node bin/one-click-ai-skills.mjs install < /dev/null
+          test -f "$HOME/.claude/skills/my-skills/SKILL.md"
+          node bin/one-click-ai-skills.mjs list | head -5
+          # Every skill repo must still ship at least one skill where registry.json says it does.
+          node -e '
+            const lock = require(process.env.HOME + "/.one-click-ai-skills/lock.json").installed;
+            const reg = require("./registry.json").entries.filter(e => e.type === "skill");
+            const missing = reg.filter(e => !lock[e.id] || !lock[e.id].skills.length).map(e => e.id);
+            if (missing.length) { console.error("::error::No skills installed for: " + missing.join(", ")); process.exit(1); }
+            console.log("All " + reg.length + " skill repos installed.");'
