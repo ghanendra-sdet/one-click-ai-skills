@@ -185,6 +185,8 @@ Together they make it reliable in Claude Code and best-effort in other tools.
 
 Only list repos with a clear license, and link to the original. one-click-ai-skills always installs from the source repo and never vendors copies.
 
+Know a great repo but don't want to edit JSON? [Suggest it in an issue](https://github.com/ghanendra-sdet/one-click-ai-skills/issues/new?template=suggest-a-repo.yml). Full details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Credits
 
 All listed skills and tools belong to their authors; see each repo's license. one-click-ai-skills itself is [MIT](LICENSE).
