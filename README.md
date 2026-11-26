@@ -1,5 +1,7 @@
 # One-Click AI Skills
 
+[![Registry check](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml/badge.svg)](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml)
+
 **Install 108 hand-picked AI skills from 17 top repos, for every AI tool on your computer, in one step.**
 
 ## Install
@@ -179,7 +181,7 @@ Together they make it reliable in Claude Code and best-effort in other tools.
    - for `skill`: `skillPaths` (e.g. `["skills/*"]`), the folders that hold user-facing skills, *not* the repo's own maintainer skills
    - for `cli`/`setup`: `install.cmd` (or per-OS `darwin`/`linux`/`win32`) and, ideally, `install.check`
 2. `npm run validate:remote`, then `npm run docs`
-3. Open a pull request
+3. Open a pull request. The **Registry check** workflow verifies every repo is reachable, the docs are in sync, and a full install works. It also runs every Monday, so a linked repo that disappears or moves its skills is caught early.
 
 Only list repos with a clear license, and link to the original. one-click-ai-skills always installs from the source repo and never vendors copies.
 
