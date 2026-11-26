@@ -1,0 +1,54 @@
+# Contributing
+
+## Suggest a repo (no code needed)
+
+[Open a "Suggest a repo" issue](https://github.com/ghanendra-sdet/one-click-ai-skills/issues/new?template=suggest-a-repo.yml) with the repo link and what it's for. That's all.
+
+## Add a repo yourself
+
+1. Add an entry to [`registry.json`](registry.json):
+
+   ```json
+   {
+     "id": "my-skill",
+     "name": "My Skill",
+     "repo": "owner/repo",
+     "type": "skill",
+     "category": "design",
+     "tags": ["design", "frontend"],
+     "triggers": ["polish ui", "clean frontend"],
+     "skillPaths": ["skills/*"],
+     "license": "MIT"
+   }
+   ```
+
+   | Field | Notes |
+   |---|---|
+   | `id` | Unique, lowercase-kebab-case |
+   | `type` | `skill`, `cli`, `setup`, `app` or `reference` |
+   | `triggers` | Phrases a user would type when they need it. The AI uses these to pick the right skill |
+   | `skillPaths` | *skill only.* Folders with user-facing `SKILL.md` files. Leave out the upstream repo's own maintainer skills |
+   | `skillExclude` | *optional.* Skill names to skip, e.g. when one clashes with another repo's skill |
+   | `install` | *cli/setup only.* `{ "cmd": "…", "check": "…" }`, or per-OS `darwin` / `linux` / `win32` |
+   | `howto` | *app or optional extras.* One line on how to install it, taken from the repo's own README |
+
+2. Check it and regenerate the docs:
+
+   ```bash
+   npm run validate:remote   # every repo is reachable
+   npm run docs              # updates docs/REGISTRY.md and the README tables
+   ```
+
+3. Try it without touching your real setup:
+
+   ```bash
+   HOME="$(mktemp -d)" node bin/one-click-ai-skills.mjs install --only my-skill
+   ```
+
+4. Open a pull request. The **Registry check** workflow re-runs these checks plus a full clean install.
+
+## Rules for listed repos
+
+- A clear open-source license, and linked to the original: we never copy other people's code into this repo.
+- Install steps must come from the repo's own README, never guessed.
+- The default install must stay question-free and safe: anything heavy (apps, GPU models, system packages) is listed under "Other useful tools", not installed automatically.

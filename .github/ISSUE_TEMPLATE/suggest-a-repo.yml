@@ -1,0 +1,54 @@
+name: Suggest a repo
+description: Propose a skill repo, tool or list to add to One Click AI Skills
+title: "[Suggest] "
+labels: ["repo-suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! Good suggestions are **actively maintained**, have a **clear open-source license**, and are useful to many people.
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repo
+      description: owner/name or full URL
+      placeholder: owner/repo-name
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of repo is it?
+      options:
+        - Skill (has SKILL.md files)
+        - Command-line tool
+        - App (self-hosted or desktop)
+        - Reference list
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: skill-paths
+    attributes:
+      label: Where are its skills? (skill repos only)
+      description: Folder(s) holding the user-facing SKILL.md files, not the repo's own maintainer skills
+      placeholder: skills/*
+  - type: textarea
+    id: use
+    attributes:
+      label: What is it useful for?
+      description: A sentence or two, plus a few phrases someone would type when they need it
+      placeholder: |
+        Writes and audits accessibility fixes.
+        Triggers: wcag audit, screen reader check, aria labels
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: The repo has an open-source license
+          required: true
+        - label: It isn't already listed in docs/REGISTRY.md
+          required: true

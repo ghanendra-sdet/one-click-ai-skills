@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Browse the current catalog
+    url: https://github.com/ghanendra-sdet/one-click-ai-skills/blob/main/docs/REGISTRY.md
+    about: Check whether a repo is already included before suggesting it.
