@@ -70,6 +70,7 @@ function parseArgs(argv) {
     else if (a === '--replace-existing') out.replaceExisting = true;
     else if (a === '--all') out.all = true;
     else if (a === '-h' || a === '--help') out._.unshift('help');
+    else if (a === '-v' || a === '--version') out._.unshift('version');
     else out._.push(a);
   }
   return out;
@@ -771,6 +772,11 @@ function cmdValidate(opts) {
   console.log(green(`registry OK — ${reg.entries.length} entries`));
 }
 
+function version() {
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
+  console.log(pkg.version);
+}
+
 function help() {
   console.log(`${bold('one-click-ai-skills')} — one-click installer for curated AI skills & tools across Claude Code, Codex, Gemini CLI and .agents
 
@@ -787,6 +793,7 @@ ${bold('Commands')}
   uninstall <id..>   Remove those entries' skills   ·   uninstall --all removes everything it added
   docs               Regenerate docs/REGISTRY.md from registry.json
   validate [--remote] Check registry.json (and that every repo is reachable)
+  version            Print the installed one-click-ai-skills version (also -v, --version)
 
 ${bold('Options')}
   --tag seo,design   Only entries with these tags or categories
@@ -807,7 +814,7 @@ State lives in ${SF_HOME} (override with ONE_CLICK_AI_SKILLS_HOME).`);
 
 // ---------- main ----------
 const opts = parseArgs(process.argv.slice(2));
-const commands = { install: cmdInstall, list: cmdList, ls: cmdList, 'add-commands': cmdAddCommands, extras: cmdExtras, check: cmdCheck, status: cmdStatus, route: cmdRoute, uninstall, docs: cmdDocs, validate: cmdValidate, help };
+const commands = { install: cmdInstall, list: cmdList, ls: cmdList, 'add-commands': cmdAddCommands, extras: cmdExtras, check: cmdCheck, status: cmdStatus, route: cmdRoute, uninstall, docs: cmdDocs, validate: cmdValidate, version, help };
 const cmd = commands[opts._[0] || 'install'];
 if (!cmd) { console.error(red(`Unknown command "${opts._[0]}"`)); help(); process.exit(1); }
 try {
