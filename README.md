@@ -118,6 +118,7 @@ one-click-ai-skills status                      # every entry and its install st
 one-click-ai-skills route "audit my site's SEO" # which entries match a task, and how to use them
 one-click-ai-skills uninstall humanizer         # remove one entry
 one-click-ai-skills uninstall --all             # remove everything it added (your own skills stay)
+one-click-ai-skills --version                   # print the version you're running
 ```
 
 Run any of these with `npx github:ghanendra-sdet/one-click-ai-skills <command>`, or clone the repo and use `node bin/one-click-ai-skills.mjs <command>`.
