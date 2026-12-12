@@ -176,6 +176,19 @@ Together they make it reliable in Claude Code and best-effort in other tools.
 - Each installed skill folder gets a small `.one-click-ai-skills.json` marker so one-click-ai-skills only ever updates or removes its own copies.
 - **Private additions:** put extra entries (e.g. your private repos) in `~/.one-click-ai-skills/registry.local.json` using the same shape as `registry.json`: `{ "entries": [ … ] }`. It is merged in at runtime and never committed.
 
+## Troubleshooting
+
+| What you see | What to do |
+|---|---|
+| `git is not installed` / `Node.js is not installed` | Follow the install steps the installer prints, then run the same command again. |
+| `N repo(s) couldn't be installed` | Usually a network hiccup. Run the same command again; finished repos are skipped. |
+| `[no TTY: skipped — rerun with --yes to accept]` | An update needed your OK but there was no terminal to ask in (common when an AI runs the command). Run `check` to see what changed, then `install --yes`. |
+| A skill you already had wasn't replaced | Your own copies are kept on purpose. Add `--replace-existing` to swap them for the registry version. |
+| `/my-skills` or a new skill doesn't show up | Restart your AI tool; most only read skill folders at startup. Then run `list` to confirm the files are there. |
+| Want a clean slate | `uninstall --all`, then install again. Skills you added yourself are left alone. |
+
+Still stuck? [Open an issue](https://github.com/ghanendra-sdet/one-click-ai-skills/issues/new) with the command you ran, its output, and the result of `one-click-ai-skills --version`.
+
 ## Adding a repo to the registry
 
 1. Add an entry to `registry.json`: `id`, `name`, `repo` (`owner/name`), `type`, `category`, `tags`, `triggers`, and
