@@ -1,0 +1,95 @@
+{
+  "id": "corporate-skills",
+  "number": 95,
+  "name": "Awesome Claude Corporate Skills",
+  "url": "https://github.com/w95/awesome-claude-corporate-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "166 skills sorted by company role: finance, sales, marketing, HR, legal, IT, customer success, procurement and document processing.",
+  "useCases": [
+    "Financial model or report",
+    "vendor evaluation",
+    "sales call preparation"
+  ],
+  "provides": {
+    "corporate-operations": {
+      "strength": 3
+    },
+    "sales-outreach": {
+      "strength": 1
+    },
+    "document-files": {
+      "strength": 1
+    },
+    "project-management": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Copy a skill folder into your agent's skills folder"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "*"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "w95/awesome-claude-corporate-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "fa794a30d7eb47037aac4b1e40e24c75bb8617af",
+    "headDate": "2026-12-14T12:03:42Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:17.082Z"
+  },
+  "evidence": {
+    "files": 242,
+    "treeTruncated": false,
+    "skillFiles": 166,
+    "skillFolders": {
+      "02-finance-accounting": 42,
+      "05-sales": 16,
+      "04-marketing": 15,
+      "08-it-engineering": 14,
+      "01-executive-leadership": 12,
+      "07-operations": 11,
+      "09-product-management": 10,
+      "11-customer-success": 10,
+      "03-human-resources": 9,
+      "10-data-analytics": 9,
+      "06-legal-compliance": 7,
+      "12-procurement-supply-chain": 6
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Collected from several authors. Finance and legal output needs expert review."
+}

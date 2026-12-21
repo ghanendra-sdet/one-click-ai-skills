@@ -1,0 +1,67 @@
+{
+  "id": "awesome-ai-testing",
+  "number": 86,
+  "name": "Awesome AI Testing",
+  "url": "https://github.com/tugkanboz/awesome-ai-testing",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Curated list of AI testing tools and reading, marked by licence and price: self-healing frameworks, natural-language tests, triage and test data.",
+  "useCases": [
+    "Choose an AI testing tool"
+  ],
+  "provides": {
+    "testing-reference": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "CC0-1.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "CC0-1.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "tugkanboz/awesome-ai-testing",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "e22616b4bebebef523f2514fbe4e378e607d3070",
+    "headDate": "2026-12-21T11:23:08Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:14.506Z"
+  },
+  "evidence": {
+    "files": 4,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": ""
+}

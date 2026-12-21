@@ -1,0 +1,81 @@
+{
+  "id": "humanizer",
+  "number": 43,
+  "name": "Humanizer",
+  "url": "https://github.com/blader/humanizer",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Rewrites AI-sounding English so it reads as if the author wrote it, without changing the facts.",
+  "useCases": [
+    "Polish a draft",
+    "remove filler and AI phrasing"
+  ],
+  "provides": {
+    "humanize-text": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add blader/humanizer"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "SKILL.md",
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "blader/humanizer",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
+    "headDate": "2026-12-19T23:47:45Z",
+    "latestRelease": {
+      "tag": "v5.0.2",
+      "publishedAt": "2026-12-19T23:47:49Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:53.810Z"
+  },
+  "evidence": {
+    "files": 23,
+    "treeTruncated": false,
+    "skillFiles": 2,
+    "skillFolders": {
+      ".": 1,
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "English prose only."
+}

@@ -1,0 +1,77 @@
+{
+  "id": "tensorflow",
+  "number": 53,
+  "name": "TensorFlow",
+  "url": "https://github.com/tensorflow/tensorflow",
+  "primary": "tool",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "End-to-end machine-learning platform with stable Python and C++ APIs for training and deploying models.",
+  "useCases": [
+    "Train a neural network",
+    "deploy a model to mobile or server"
+  ],
+  "provides": {
+    "machine-learning": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "pip install tensorflow"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "tensorflow/tensorflow",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "df87b476c5ff0f08d8f61bac019db57d24acbee6",
+    "headDate": "2026-12-21T19:21:19Z",
+    "latestRelease": {
+      "tag": "v2.22.0",
+      "publishedAt": "2026-11-30T18:02:07Z"
+    },
+    "language": "C++",
+    "checkedAt": "2026-12-21T19:22:59.568Z"
+  },
+  "evidence": {
+    "files": 39451,
+    "treeTruncated": false,
+    "skillFiles": 5,
+    "skillFolders": {
+      "third_party/xla/.agents/skills": 5
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Large install; GPU support depends on the platform. Source is not copied."
+}

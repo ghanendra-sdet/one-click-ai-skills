@@ -1,0 +1,132 @@
+{
+  "id": "superpowers",
+  "number": 29,
+  "name": "Superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "A full development method as skills: brainstorm, write a plan, test-driven development, systematic debugging, sub-agent execution, code review and verification before completion.",
+  "useCases": [
+    "Build a feature with discipline",
+    "debug by finding the root cause",
+    "plan before coding"
+  ],
+  "provides": {
+    "project-planning": {
+      "strength": 3,
+      "skills": [
+        "brainstorming",
+        "writing-plans"
+      ]
+    },
+    "debugging": {
+      "strength": 3,
+      "skills": [
+        "systematic-debugging"
+      ]
+    },
+    "unit-testing": {
+      "strength": 3,
+      "skills": [
+        "test-driven-development"
+      ]
+    },
+    "code-review": {
+      "strength": 2,
+      "skills": [
+        "requesting-code-review",
+        "receiving-code-review"
+      ]
+    },
+    "agent-orchestration": {
+      "strength": 2,
+      "skills": [
+        "subagent-driven-development",
+        "dispatching-parallel-agents"
+      ]
+    },
+    "requirements": {
+      "strength": 2,
+      "skills": [
+        "brainstorming"
+      ]
+    },
+    "git-workflow": {
+      "strength": 2,
+      "skills": [
+        "using-git-worktrees",
+        "finishing-a-development-branch"
+      ]
+    },
+    "skill-authoring": {
+      "strength": 2,
+      "skills": [
+        "writing-skills"
+      ]
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin install superpowers@claude-plugins-official"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "obra/superpowers",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "headDate": "2026-12-12T00:00:15Z",
+    "latestRelease": {
+      "tag": "v7.1.0",
+      "publishedAt": "2026-12-12T00:03:32Z"
+    },
+    "language": "Shell",
+    "checkedAt": "2026-12-21T19:22:45.091Z"
+  },
+  "evidence": {
+    "files": 239,
+    "treeTruncated": false,
+    "skillFiles": 15,
+    "skillFolders": {
+      "skills": 15
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Opinionated workflow: its session hook makes agents use the skills in every session when installed as a plugin."
+}

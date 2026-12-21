@@ -1,0 +1,92 @@
+{
+  "id": "browser-act-skills",
+  "number": 23,
+  "name": "BrowserAct Skills",
+  "url": "https://github.com/browser-act/skills",
+  "primary": "skill",
+  "secondary": [
+    "tool",
+    "api"
+  ],
+  "purpose": "About a hundred browser-automation skills for concrete sites and jobs (e-commerce, social listening, video platforms, lead generation) driven by the BrowserAct CLI.",
+  "useCases": [
+    "Collect product or review data",
+    "monitor social posts",
+    "gather local leads"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 2
+    },
+    "browser-automation": {
+      "strength": 2
+    },
+    "lead-generation": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add browser-act/skills"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "solutions",
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "browser-act/skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "593316aa0f8ccd88bdf745c92b24a50641701973",
+    "headDate": "2026-11-04T10:27:10Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:42.975Z"
+  },
+  "evidence": {
+    "files": 297,
+    "treeTruncated": false,
+    "skillFiles": 103,
+    "skillFolders": {
+      "solutions/ecommerce": 36,
+      "solutions/social-listening": 30,
+      "solutions/video-platforms": 15,
+      "solutions/lead-generation": 14,
+      "solutions/search-research": 6,
+      ".": 2
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "requirements.txt"
+    ]
+  },
+  "limitations": "Managed proxies and more than five stealth browsers are paid. Check each site's terms before collecting data."
+}

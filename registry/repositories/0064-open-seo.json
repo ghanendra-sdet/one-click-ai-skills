@@ -1,0 +1,125 @@
+{
+  "id": "open-seo",
+  "number": 64,
+  "name": "OpenSEO",
+  "url": "https://github.com/every-app/open-seo",
+  "primary": "tool",
+  "secondary": [
+    "skill",
+    "mcp",
+    "api"
+  ],
+  "purpose": "Open-source alternative to Semrush and Ahrefs: keyword, rank, backlink and competitor data through an app, an MCP server and skills.",
+  "useCases": [
+    "Keyword research",
+    "track rankings",
+    "analyse a competitor"
+  ],
+  "provides": {
+    "keyword-research": {
+      "strength": 3,
+      "skills": [
+        "keyword-research",
+        "keyword-clustering"
+      ]
+    },
+    "competitor-research": {
+      "strength": 3,
+      "skills": [
+        "competitor-analysis",
+        "competitive-landscape"
+      ]
+    },
+    "link-building": {
+      "strength": 3,
+      "skills": [
+        "link-prospecting"
+      ]
+    },
+    "ai-visibility": {
+      "strength": 2,
+      "skills": [
+        "ai-visibility-audit"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add every-app/open-seo"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "DATAFORSEO_API_KEY",
+      "provider": "DataForSEO",
+      "required": true
+    }
+  ],
+  "mcpServers": [
+    {
+      "name": "openseo",
+      "transport": "http",
+      "url": "https://app.openseo.so/mcp",
+      "auth": "oauth",
+      "paid": true
+    }
+  ],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "plugins/openseo"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "every-app/open-seo",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "90ec204eea64ac7ee6347f01ddd50f3c8edbd246",
+    "headDate": "2026-12-15T17:56:33Z",
+    "latestRelease": {
+      "tag": "v0.1.36",
+      "publishedAt": "2026-12-15T17:57:08Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:03.754Z"
+  },
+  "evidence": {
+    "files": 2826,
+    "treeTruncated": false,
+    "skillFiles": 41,
+    "skillFolders": {
+      ".agents/skills": 29,
+      "plugins/openseo/skills": 12
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/marketplace.json",
+      ".env.example",
+      "server.json"
+    ]
+  },
+  "limitations": "Needs a pay-as-you-go DataForSEO key, or the hosted plan at about $10 a month."
+}

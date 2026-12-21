@@ -1,0 +1,71 @@
+{
+  "id": "coding-interview-university",
+  "number": 51,
+  "name": "Coding Interview University",
+  "url": "https://github.com/jwasham/coding-interview-university",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Multi-month computer-science study plan for software-engineering interviews, with topics, videos and practice links.",
+  "useCases": [
+    "Prepare for coding interviews",
+    "learn data structures and algorithms"
+  ],
+  "provides": {
+    "interview-prep": {
+      "strength": 3
+    },
+    "learning-roadmap": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "CC-BY-SA-4.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE.txt"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "CC-BY-SA-4.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "jwasham/coding-interview-university",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "2399df2f688ba9fafe11c399cc067d7270921bb1",
+    "headDate": "2026-11-07T16:03:00Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:22:58.185Z"
+  },
+  "evidence": {
+    "files": 46,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "CC BY-SA 4.0: share changes under the same licence."
+}

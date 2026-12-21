@@ -1,0 +1,130 @@
+{
+  "id": "illyism-seo-skills",
+  "number": 63,
+  "name": "Illyism SEO Skills",
+  "url": "https://github.com/Illyism/seo-skills",
+  "primary": "skill",
+  "secondary": [
+    "mcp"
+  ],
+  "purpose": "32 SEO skills that end in a change in your repository: on-page fixes, internal linking, content refreshes, comparison pages and Search Console work.",
+  "useCases": [
+    "Refresh an old post",
+    "fix titles",
+    "build internal links"
+  ],
+  "provides": {
+    "seo-audit": {
+      "strength": 2,
+      "skills": [
+        "seo-roast",
+        "on-page"
+      ]
+    },
+    "keyword-research": {
+      "strength": 2,
+      "skills": [
+        "ahrefs-research"
+      ]
+    },
+    "link-building": {
+      "strength": 2,
+      "skills": [
+        "honest-link-outreach",
+        "internal-linking"
+      ]
+    },
+    "content-quality": {
+      "strength": 1,
+      "skills": [
+        "content-coverage"
+      ]
+    },
+    "blog-writing": {
+      "strength": 1,
+      "skills": [
+        "blog-refresher"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add Illyism/seo-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "AHREFS_API_KEY",
+      "provider": "Ahrefs",
+      "required": false
+    },
+    {
+      "env": "DATAFORSEO_API_KEY",
+      "provider": "DataForSEO",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "seo",
+      "content",
+      "marketing",
+      "copywriting"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Illyism/seo-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "2a9cbc690e88c286841500484602b854fc593de1",
+    "headDate": "2026-12-15T13:01:44Z",
+    "latestRelease": {
+      "tag": "v1.5.2",
+      "publishedAt": "2026-12-14T01:57:14Z"
+    },
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:03.363Z"
+  },
+  "evidence": {
+    "files": 44,
+    "treeTruncated": false,
+    "skillFiles": 32,
+    "skillFolders": {
+      "seo": 22,
+      "content": 5,
+      "marketing": 3,
+      "copywriting": 2
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Ahrefs and DataForSEO skills need paid keys."
+}

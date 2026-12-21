@@ -11,6 +11,33 @@ on:
   workflow_dispatch:
 
 jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        node: [18, 22]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm test
+      - run: npm run eval
+
+  upstream:
+    # Weekly look for newer, moved or missing sources. Reports only; it changes nothing.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node bin/one-click-ai-skills.mjs sources check | tee -a "$GITHUB_STEP_SUMMARY"
+
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -23,10 +50,10 @@ jobs:
       - name: Every repo in the registry is reachable
         run: node bin/one-click-ai-skills.mjs validate --remote
 
-      - name: README and docs match registry.json
+      - name: README and docs match the registry
         run: |
           node bin/one-click-ai-skills.mjs docs
-          git diff --exit-code -- README.md docs/REGISTRY.md || {
+          git diff --exit-code -- README.md docs/REGISTRY.md docs/inventory || {
             echo "::error::Run 'npm run docs' and commit the result."; exit 1; }
 
       - name: Full install works on a clean machine

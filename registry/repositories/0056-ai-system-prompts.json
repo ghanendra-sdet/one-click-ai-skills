@@ -1,0 +1,67 @@
+{
+  "id": "ai-system-prompts",
+  "number": 56,
+  "name": "System Prompts of AI Tools",
+  "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Collected system prompts and tool definitions attributed to commercial AI coding tools and assistants.",
+  "useCases": [
+    "Study how AI products are prompted"
+  ],
+  "provides": {
+    "prompt-library": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "GPL-3.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "GPL-3.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "x1xhlol/system-prompts-and-models-of-ai-tools",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "162db92f54d717d8ebd12292e155aeef32bb4b3c",
+    "headDate": "2026-10-12T15:19:01Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:00.052Z"
+  },
+  "evidence": {
+    "files": 122,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "The repository is GPL-3.0, but the prompts belong to other companies and their right to be published is unclear, so only the README is kept."
+}

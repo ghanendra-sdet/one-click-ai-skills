@@ -1,0 +1,85 @@
+{
+  "id": "bug0-ai",
+  "number": 83,
+  "name": "Bug0 AI",
+  "url": "https://github.com/bug0inc/qa-agent",
+  "primary": "tool",
+  "secondary": [
+    "agent"
+  ],
+  "purpose": "Playwright library that runs plain-language test steps with AI, caches them, repairs broken steps and checks assertions with more than one model.",
+  "useCases": [
+    "Regression tests in plain language inside Playwright"
+  ],
+  "provides": {
+    "e2e-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npm install @bug0/ai"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "Anthropic",
+      "required": true
+    },
+    {
+      "env": "GOOGLE_GENERATIVE_AI_API_KEY",
+      "provider": "Google Gemini",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "FSL-1.1-ALv2",
+    "basis": "source-available",
+    "files": [
+      "LICENSE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "FSL-1.1-ALv2 is source-available: local use is allowed, offering it as a service is not",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "bug0inc/qa-agent",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "891f5df1ea1845fe1fdefbeee641c1ca4a994e76",
+    "headDate": "2026-09-25T18:21:14Z",
+    "latestRelease": null,
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:12.119Z"
+  },
+  "evidence": {
+    "files": 55,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".env.example"
+    ]
+  },
+  "limitations": "Functional Source License 1.1 (source-available). Listed as bug0inc/qa-agent. Needs two model providers for consensus checks."
+}

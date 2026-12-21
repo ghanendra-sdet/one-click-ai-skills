@@ -1,0 +1,92 @@
+{
+  "id": "scrapegraph-ai",
+  "number": 20,
+  "name": "ScrapeGraphAI",
+  "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai",
+  "primary": "tool",
+  "secondary": [
+    "api"
+  ],
+  "purpose": "Python library that builds scraping pipelines from a plain-language description of the data you want, using an LLM over web pages or local HTML, XML, JSON and Markdown files.",
+  "useCases": [
+    "Extract fields without writing selectors",
+    "scrape pages whose layout changes"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "pip install scrapegraphai"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "SGAI_API_KEY",
+      "provider": "ScrapeGraphAI cloud",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ScrapeGraphAI/Scrapegraph-ai",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "194055e203afce41ed4e70365dbc416bad756115",
+    "headDate": "2026-10-06T08:27:50Z",
+    "latestRelease": {
+      "tag": "v2.3.1",
+      "publishedAt": "2026-10-06T08:28:00Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:40.702Z"
+  },
+  "evidence": {
+    "files": 393,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      "Dockerfile",
+      "docker-compose.yml"
+    ]
+  },
+  "limitations": "Needs an LLM: a paid key or a local model such as Ollama."
+}

@@ -1,0 +1,86 @@
+{
+  "id": "qa-agent-jimmytoan",
+  "number": 82,
+  "name": "QA Agent (jimmytoan)",
+  "url": "https://github.com/jimmytoan/qa-agent",
+  "primary": "agent",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "Self-hosted platform where you describe a browser test in plain language and an LLM-driven browser runs it, with screenshots, GIFs and history.",
+  "useCases": [
+    "Natural-language regression checks with a dashboard"
+  ],
+  "provides": {
+    "e2e-testing": {
+      "strength": 1
+    },
+    "exploratory-testing": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "docker build -t qa-agent . && docker run --rm -p 8000:8000 qa-agent"
+  },
+  "runtimes": [
+    "docker"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "AGPL-3.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "jimmytoan/qa-agent",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "d35f7a4d479a40c387f39a879ed48a2e77068f42",
+    "headDate": "2026-03-10T14:31:37Z",
+    "latestRelease": {
+      "tag": "v1.0",
+      "publishedAt": "2026-03-08T16:38:04Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:11.940Z"
+  },
+  "evidence": {
+    "files": 66,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "Dockerfile"
+    ]
+  },
+  "limitations": "AGPL-3.0. Works with Azure OpenAI, OpenAI, Anthropic or Gemini."
+}

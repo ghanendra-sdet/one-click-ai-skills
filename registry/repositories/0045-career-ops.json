@@ -1,0 +1,111 @@
+{
+  "id": "career-ops",
+  "number": 45,
+  "name": "Career-Ops",
+  "url": "https://github.com/career-ops-hq/career-ops",
+  "primary": "agent",
+  "secondary": [
+    "skill",
+    "tool"
+  ],
+  "purpose": "Job-search agent that scans postings, scores fit against your CV, tailors applications and tracks them.",
+  "useCases": [
+    "Find matching jobs",
+    "tailor a CV",
+    "track applications"
+  ],
+  "provides": {
+    "job-search": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npx @santifer/career-ops init"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "APIFY_TOKEN",
+      "provider": "Apify",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs",
+      ".claude/skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "career-ops-hq/career-ops",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "d813ed4b2d6474366d98b89ef7482f6bdd756eac",
+    "headDate": "2026-12-21T19:17:54Z",
+    "latestRelease": {
+      "tag": "career-ops-v2.0.0",
+      "publishedAt": "2026-12-16T07:40:20Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:54.205Z"
+  },
+  "evidence": {
+    "files": 6119,
+    "treeTruncated": false,
+    "skillFiles": 11,
+    "skillFolders": {
+      ".agents/skills": 1,
+      ".antigravitycli/skills": 1,
+      ".claude/skills": 1,
+      ".grok/skills": 1,
+      ".kimi/skills": 1,
+      ".opencode/skills": 1,
+      ".qwen/skills": 1,
+      "antigravity-directory/skills": 1,
+      "claude-directory/skills": 1,
+      "cursor-directory/skills": 1,
+      "openai-directory/skills": 1
+    },
+    "commandFiles": 3,
+    "agentFiles": 6,
+    "manifests": [
+      "package.json",
+      "Dockerfile",
+      "docker-compose.yml",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json",
+      ".env.example"
+    ]
+  },
+  "limitations": "Runs on an agent subscription, a key or a local model. PDF output needs Playwright."
+}

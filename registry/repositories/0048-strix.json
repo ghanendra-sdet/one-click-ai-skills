@@ -1,0 +1,93 @@
+{
+  "id": "strix",
+  "number": 48,
+  "name": "Strix",
+  "url": "https://github.com/usestrix/strix",
+  "primary": "agent",
+  "secondary": [
+    "tool",
+    "skill"
+  ],
+  "purpose": "AI penetration-testing agents that run your application in a sandbox, find vulnerabilities and prove them with working proofs of concept.",
+  "useCases": [
+    "Security test of your own app",
+    "block insecure code in CI"
+  ],
+  "provides": {
+    "penetration-testing": {
+      "strength": 3
+    },
+    "security-audit": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "pip install --upgrade strix-agent"
+  },
+  "runtimes": [
+    "docker",
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "LLM_API_KEY",
+      "provider": "LLM provider",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "usestrix/strix",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6a5e4e25e92ea41abd261c7653da06ef87ad0a9f",
+    "headDate": "2026-12-21T19:09:42Z",
+    "latestRelease": {
+      "tag": "v1.8.1",
+      "publishedAt": "2026-12-11T19:44:50Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:56.076Z"
+  },
+  "evidence": {
+    "files": 575,
+    "treeTruncated": false,
+    "skillFiles": 9,
+    "skillFolders": {
+      "skills": 9
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml"
+    ]
+  },
+  "limitations": "Test only systems you own or may test. Needs Docker, plus an LLM key or a ChatGPT sign-in."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "alwrity",
+  "number": 66,
+  "name": "ALwrity",
+  "url": "https://github.com/ALwrity/ALwrity",
+  "primary": "tool",
+  "secondary": [
+    "agent"
+  ],
+  "purpose": "Self-hosted AI marketing platform (FastAPI and React) that plans, writes and optimises blogs, stories, video and podcasts from one brand profile.",
+  "useCases": [
+    "Content calendar and drafting in one web app"
+  ],
+  "provides": {
+    "content-operations": {
+      "strength": 2
+    },
+    "blog-writing": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "Clone the repository, then pip install -r requirements.txt"
+  },
+  "runtimes": [
+    "python",
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "GEMINI_API_KEY",
+      "provider": "Google Gemini",
+      "required": false
+    },
+    {
+      "env": "HF_TOKEN",
+      "provider": "Hugging Face",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "link-only",
+  "license": {
+    "spdx": "MIT",
+    "basis": "claimed-only",
+    "note": "README claims MIT; no licence file",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "A licence is claimed in the README but there is no licence file",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ALwrity/ALwrity",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "d1ab031be4ccc113971f76a45898278eb96749fe",
+    "headDate": "2026-11-30T05:41:54Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:05.630Z"
+  },
+  "evidence": {
+    "files": 3188,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "The README says MIT but the repository has no licence file, so nothing is copied until that is settled."
+}

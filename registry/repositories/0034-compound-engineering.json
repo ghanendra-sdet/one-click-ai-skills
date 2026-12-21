@@ -1,0 +1,131 @@
+{
+  "id": "compound-engineering",
+  "number": 34,
+  "name": "Compound Engineering",
+  "url": "https://github.com/everyinc/compound-engineering-plugin",
+  "primary": "plugin",
+  "secondary": [
+    "skill",
+    "agent"
+  ],
+  "purpose": "39 skills built around a loop of brainstorm, plan, build, review and then record what was learned, so later work starts from written project knowledge.",
+  "useCases": [
+    "Structured feature work",
+    "multi-angle code review",
+    "keep lessons from each change"
+  ],
+  "provides": {
+    "project-planning": {
+      "strength": 2,
+      "skills": [
+        "ce-brainstorm",
+        "ce-plan"
+      ]
+    },
+    "code-review": {
+      "strength": 3,
+      "skills": [
+        "ce-code-review"
+      ]
+    },
+    "debugging": {
+      "strength": 2,
+      "skills": [
+        "ce-debug"
+      ]
+    },
+    "refactoring": {
+      "strength": 1,
+      "skills": [
+        "ce-simplify-code"
+      ]
+    },
+    "architecture-analysis": {
+      "strength": 1,
+      "skills": [
+        "ce-explain"
+      ]
+    },
+    "git-workflow": {
+      "strength": 2,
+      "skills": [
+        "ce-commit",
+        "ce-worktree",
+        "ce-commit-push-pr"
+      ]
+    },
+    "browser-automation": {
+      "strength": 1,
+      "skills": [
+        "ce-test-browser"
+      ]
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add EveryInc/compound-engineering-plugin"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "agents"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "EveryInc/compound-engineering-plugin",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "033b13e3c335cb399dba9008b508e00cf72e8731",
+    "headDate": "2026-12-21T15:14:23Z",
+    "latestRelease": {
+      "tag": "compound-engineering-v3.41.0",
+      "publishedAt": "2026-12-15T15:00:45Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:47.516Z"
+  },
+  "evidence": {
+    "files": 2338,
+    "treeTruncated": false,
+    "skillFiles": 47,
+    "skillFolders": {
+      "skills": 39,
+      "tests/fixtures/sample-plugin/skills": 4,
+      ".agents/skills": 1,
+      "tests/fixtures/custom-paths/custom-skills": 1,
+      "tests/fixtures/custom-paths/skills": 1,
+      "tests/skill-eval-cell/fixtures/review-roster-skill-prose/skills": 1
+    },
+    "commandFiles": 9,
+    "agentFiles": 42,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Some skills commit, push or open pull requests when asked to run the whole loop."
+}

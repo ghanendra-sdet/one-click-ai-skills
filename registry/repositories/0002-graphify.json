@@ -1,0 +1,122 @@
+{
+  "id": "graphify",
+  "number": 2,
+  "name": "Graphify",
+  "url": "https://github.com/Graphify-Labs/graphify",
+  "primary": "tool",
+  "secondary": [
+    "skill",
+    "knowledge",
+    "mcp"
+  ],
+  "purpose": "Parses a codebase with tree-sitter into a queryable knowledge graph of modules, calls and dependencies, stored inside the project. Code parsing is local and uses no LLM.",
+  "useCases": [
+    "Understand an unfamiliar codebase",
+    "trace dependencies",
+    "give an agent reusable project context"
+  ],
+  "provides": {
+    "code-graph": {
+      "strength": 3
+    },
+    "architecture-analysis": {
+      "strength": 3
+    },
+    "context-saving": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "uv tool install graphifyy"
+  },
+  "runtimes": [
+    "python",
+    "uv"
+  ],
+  "apis": [
+    {
+      "env": "GEMINI_API_KEY",
+      "provider": "Google Gemini",
+      "required": false
+    },
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "OpenAI",
+      "required": false
+    },
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "Anthropic",
+      "required": false
+    }
+  ],
+  "mcpServers": [
+    {
+      "name": "graphify",
+      "transport": "http",
+      "url": "https://api.graphify.com/mcp",
+      "auth": "oauth",
+      "paid": true
+    }
+  ],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "LICENSE-MIT",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Graphify-Labs/graphify",
+    "renamed": false,
+    "defaultBranch": "v8",
+    "headSha": "2229fd5871a460d383406b889fe3ba1f7108a418",
+    "headDate": "2026-12-20T21:13:18Z",
+    "latestRelease": {
+      "tag": "v0.9.132",
+      "publishedAt": "2026-12-20T21:13:47Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:31.895Z"
+  },
+  "evidence": {
+    "files": 1468,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      "Dockerfile",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Docs, PDFs and images need an LLM to extract. The hosted MCP server at api.graphify.com needs an account; the CLI does not."
+}

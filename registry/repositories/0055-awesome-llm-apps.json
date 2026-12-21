@@ -1,0 +1,105 @@
+{
+  "id": "awesome-llm-apps",
+  "number": 55,
+  "name": "Awesome LLM Apps",
+  "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+  "primary": "knowledge",
+  "secondary": [
+    "skill",
+    "agent"
+  ],
+  "purpose": "Runnable templates for agents, RAG, voice, MCP and multi-agent apps, plus a set of agent skills such as a dependency checker and commit archaeologist.",
+  "useCases": [
+    "Start an LLM app from a working example",
+    "learn RAG or multi-agent patterns"
+  ],
+  "provides": {
+    "llm-app-development": {
+      "strength": 3
+    },
+    "architecture-analysis": {
+      "strength": 1,
+      "skills": [
+        "commit-archaeologist",
+        "first-reader"
+      ]
+    },
+    "agent-orchestration": {
+      "strength": 1,
+      "skills": [
+        "advisor-orchestrator-worker"
+      ]
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Clone and run one template folder"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "GOOGLE_API_KEY",
+      "provider": "Google Gemini",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "agent_skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Shubhamsaboo/awesome-llm-apps",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "103bd4e17bf991fb00648c491689561e5bcbcd8d",
+    "headDate": "2026-12-21T08:21:56Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:59.864Z"
+  },
+  "evidence": {
+    "files": 1892,
+    "treeTruncated": false,
+    "skillFiles": 19,
+    "skillFolders": {
+      "agent_skills": 10,
+      "plugins/open-capture/skills": 6,
+      "generative_ui_agents/ai-mcp-app-builder/apps/mcp-use-server/.agent/skills": 3
+    },
+    "commandFiles": 0,
+    "agentFiles": 1,
+    "manifests": [
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Most templates need an LLM key; some run on local models. Only the agent skills are preserved."
+}

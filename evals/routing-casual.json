@@ -1,0 +1,400 @@
+{
+ "description": "Casual wording. First run scored 16/30 and showed the gaps; since then part of the development data.",
+ "cases": [
+  {
+   "id": "casual-01",
+   "domain": "architecture",
+   "request": "can you make one flow chart of how payment moves in this project",
+   "expectedIntent": [
+    "diagram-design",
+    "code-graph"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "diagram-design"
+   ]
+  },
+  {
+   "id": "casual-02",
+   "domain": "architecture",
+   "request": "which files will break if i change the user model",
+   "expectedIntent": [
+    "code-graph",
+    "architecture-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ]
+  },
+  {
+   "id": "casual-03",
+   "domain": "architecture",
+   "request": "we want to build a ride booking platform, how to design backend",
+   "expectedIntent": [
+    "system-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "system-design-primer"
+   ]
+  },
+  {
+   "id": "casual-04",
+   "domain": "engineering",
+   "request": "its giving 500 error after deploy, pls check",
+   "expectedIntent": [
+    "debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "addy-agent-skills",
+    "mattpocock-skills"
+   ]
+  },
+  {
+   "id": "casual-05",
+   "domain": "engineering",
+   "request": "this file is 3000 lines, split it properly",
+   "expectedIntent": [
+    "refactoring"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mattpocock-skills",
+    "addy-agent-skills",
+    "ponytail"
+   ]
+  },
+  {
+   "id": "casual-06",
+   "domain": "engineering",
+   "request": "before pushing check my code once",
+   "expectedIntent": [
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "superpowers",
+    "compound-engineering"
+   ]
+  },
+  {
+   "id": "casual-07",
+   "domain": "engineering",
+   "request": "make github actions run my tests automatically",
+   "expectedIntent": [
+    "ci-cd"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "casual-08",
+   "domain": "qa",
+   "request": "write automation scripts for the signup page",
+   "expectedIntent": [
+    "e2e-testing",
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "playwright-skill",
+    "playwright-mcp"
+   ]
+  },
+  {
+   "id": "casual-09",
+   "domain": "qa",
+   "request": "give me test scenarios for UPI refund",
+   "expectedIntent": [
+    "test-strategy"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "casual-10",
+   "domain": "qa",
+   "request": "check whether the collect api returns proper status codes",
+   "expectedIntent": [
+    "api-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "keploy"
+   ]
+  },
+  {
+   "id": "casual-11",
+   "domain": "qa",
+   "request": "can 5000 users use it at the same time",
+   "expectedIntent": [
+    "performance-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "addy-agent-skills"
+   ]
+  },
+  {
+   "id": "casual-12",
+   "domain": "qa",
+   "request": "test our app on samsung and pixel phones",
+   "expectedIntent": [
+    "mobile-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "agent-qa",
+    "mobile-agent-testers",
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "casual-13",
+   "domain": "security",
+   "request": "is there any security hole in the login api",
+   "expectedIntent": [
+    "security-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix"
+   ]
+  },
+  {
+   "id": "casual-14",
+   "domain": "security",
+   "request": "see if any api keys got committed by mistake",
+   "expectedIntent": [
+    "security-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix"
+   ]
+  },
+  {
+   "id": "casual-15",
+   "domain": "browser",
+   "request": "get all restaurant names and ratings from this page",
+   "expectedIntent": [
+    "web-scraping"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scrapling",
+    "crawl4ai",
+    "browser-act-skills"
+   ]
+  },
+  {
+   "id": "casual-16",
+   "domain": "browser",
+   "request": "login to the portal and download the monthly report every month",
+   "expectedIntent": [
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "playwright-skill",
+    "playwright-mcp",
+    "stagehand"
+   ]
+  },
+  {
+   "id": "casual-17",
+   "domain": "design",
+   "request": "my portfolio looks boring, make it premium",
+   "expectedIntent": [
+    "ui-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "hallmark",
+    "impeccable",
+    "ui-ux-pro-max",
+    "taste-skill"
+   ]
+  },
+  {
+   "id": "casual-18",
+   "domain": "design",
+   "request": "suggest good colors and fonts for a gym website",
+   "expectedIntent": [
+    "design-system",
+    "ui-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "ui-ux-pro-max"
+   ]
+  },
+  {
+   "id": "casual-19",
+   "domain": "seo",
+   "request": "my site is on page 5 of google, bring it up",
+   "expectedIntent": [
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo",
+    "illyism-seo-skills"
+   ]
+  },
+  {
+   "id": "casual-20",
+   "domain": "seo",
+   "request": "what should i write about to get traffic from google",
+   "expectedIntent": [
+    "keyword-research",
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "open-seo",
+    "claude-seo",
+    "illyism-seo-skills"
+   ]
+  },
+  {
+   "id": "casual-21",
+   "domain": "content",
+   "request": "write a linkedin post about my new project",
+   "expectedIntent": [
+    "social-media"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills",
+    "aaron-marketing-skills"
+   ]
+  },
+  {
+   "id": "casual-22",
+   "domain": "content",
+   "request": "make a 60 second video for youtube shorts on api testing",
+   "expectedIntent": [
+    "video-creation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "explainer-video"
+   ]
+  },
+  {
+   "id": "casual-23",
+   "domain": "content",
+   "request": "give me the main points of this pdf",
+   "expectedIntent": [
+    "summarize",
+    "document-conversion"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "fabric",
+    "markitdown"
+   ]
+  },
+  {
+   "id": "casual-24",
+   "domain": "documentation",
+   "request": "prepare a proper user manual for this software",
+   "expectedIntent": [
+    "technical-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "article-writing-skills"
+   ]
+  },
+  {
+   "id": "casual-25",
+   "domain": "documentation",
+   "request": "create excel sheet with all the test cases",
+   "expectedIntent": [
+    "document-files"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ]
+  },
+  {
+   "id": "casual-26",
+   "domain": "data",
+   "request": "which month had the highest sales, show in graph",
+   "expectedIntent": [
+    "data-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scientific-agent-skills"
+   ]
+  },
+  {
+   "id": "casual-27",
+   "domain": "career",
+   "request": "update my cv for sdet role",
+   "expectedIntent": [
+    "job-search"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "career-ops"
+   ]
+  },
+  {
+   "id": "casual-28",
+   "domain": "learning",
+   "request": "i want to become ai engineer, tell me the path",
+   "expectedIntent": [
+    "learning-roadmap"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "developer-roadmap"
+   ]
+  },
+  {
+   "id": "casual-29",
+   "domain": "agents",
+   "request": "make 3 agents work together on different modules",
+   "expectedIntent": [
+    "agent-orchestration"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "paperclip",
+    "superpowers"
+   ]
+  },
+  {
+   "id": "casual-30",
+   "domain": "research",
+   "request": "what is new in playwright this month",
+   "expectedIntent": [
+    "trend-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "last30days"
+   ]
+  }
+ ]
+}

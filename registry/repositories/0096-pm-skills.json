@@ -1,0 +1,100 @@
+{
+  "id": "pm-skills",
+  "number": 96,
+  "name": "PM Skills",
+  "url": "https://github.com/phuryn/pm-skills",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "72 product-management skills and 42 chained workflows in nine plugins: discovery, strategy, PRDs, prioritisation, metrics and launch.",
+  "useCases": [
+    "Write a PRD",
+    "prioritise a backlog",
+    "define a North Star metric"
+  ],
+  "provides": {
+    "product-management": {
+      "strength": 3
+    },
+    "project-management": {
+      "strength": 2
+    },
+    "requirements": {
+      "strength": 1
+    },
+    "ux-research": {
+      "strength": 1
+    },
+    "pricing-strategy": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add phuryn/pm-skills"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "*"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "phuryn/pm-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+    "headDate": "2026-11-08T22:45:25Z",
+    "latestRelease": {
+      "tag": "v2.3.0",
+      "publishedAt": "2026-11-08T23:10:06Z"
+    },
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:17.115Z"
+  },
+  "evidence": {
+    "files": 161,
+    "treeTruncated": false,
+    "skillFiles": 72,
+    "skillFolders": {
+      "pm-execution/skills": 18,
+      "pm-product-discovery/skills": 13,
+      "pm-product-strategy/skills": 12,
+      "pm-market-research/skills": 8,
+      "pm-go-to-market/skills": 6,
+      "pm-marketing-growth/skills": 5,
+      "pm-toolkit/skills": 4,
+      "pm-ai-shipping/skills": 3,
+      "pm-data-analytics/skills": 3
+    },
+    "commandFiles": 42,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}

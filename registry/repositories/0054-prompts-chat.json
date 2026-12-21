@@ -1,0 +1,86 @@
+{
+  "id": "prompts-chat",
+  "number": 54,
+  "name": "prompts.chat",
+  "url": "https://github.com/f/prompts.chat",
+  "primary": "knowledge",
+  "secondary": [
+    "plugin",
+    "mcp"
+  ],
+  "purpose": "The largest open prompt library (formerly Awesome ChatGPT Prompts), as a site, CSV, Markdown and a plugin with a prompt-search server.",
+  "useCases": [
+    "Find a ready prompt",
+    "host a team prompt library"
+  ],
+  "provides": {
+    "prompt-library": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Browse https://prompts.chat"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT AND CC0-1.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "LICENSE-CC0",
+      "LICENSE-MIT"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT AND CC0-1.0 allows copying with the licence text kept",
+    "include": [
+      "prompts.csv",
+      "PROMPTS.md",
+      "plugins"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "f/prompts.chat",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "0b5fb18b0302d9d49e22eb5b7c9ab071885bf468",
+    "headDate": "2026-12-14T09:30:28Z",
+    "latestRelease": null,
+    "language": "MDX",
+    "checkedAt": "2026-12-21T19:22:59.617Z"
+  },
+  "evidence": {
+    "files": 1945,
+    "treeTruncated": false,
+    "skillFiles": 4,
+    "skillFolders": {
+      ".windsurf/skills": 2,
+      "plugins/claude/prompts.chat/skills": 2
+    },
+    "commandFiles": 2,
+    "agentFiles": 2,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/marketplace.json",
+      ".env.example"
+    ]
+  },
+  "limitations": "Prompt text is CC0; site code is MIT. The self-hosted site needs a database and its own secrets."
+}

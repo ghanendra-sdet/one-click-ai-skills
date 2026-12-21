@@ -1,0 +1,83 @@
+{
+  "id": "claude-code-best-practice",
+  "number": 8,
+  "name": "Claude Code Best Practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "primary": "knowledge",
+  "secondary": [
+    "skill"
+  ],
+  "purpose": "Reference guide to Claude Code features (sub-agents, commands, skills, hooks, workflows, MCP) with working examples and collected tips.",
+  "useCases": [
+    "Learn how to configure Claude Code",
+    "find an example of a hook, command or sub-agent"
+  ],
+  "provides": {
+    "skill-authoring": {
+      "strength": 2
+    },
+    "agent-harness": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "best-practice",
+      "reports",
+      "tips"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "shanraisshan/claude-code-best-practice",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "f19e0557f5c25c9149a7d5d6d241969b33c30304",
+    "headDate": "2026-12-21T06:33:43Z",
+    "latestRelease": null,
+    "language": "HTML",
+    "checkedAt": "2026-12-21T19:22:35.553Z"
+  },
+  "evidence": {
+    "files": 466,
+    "treeTruncated": false,
+    "skillFiles": 9,
+    "skillFolders": {
+      ".claude/skills": 4,
+      ".claude/skills/presentation": 3,
+      "agent-teams/.claude/skills": 2
+    },
+    "commandFiles": 14,
+    "agentFiles": 15,
+    "manifests": [
+      ".mcp.json"
+    ]
+  },
+  "limitations": "Guide material for Claude Code, not a package to install."
+}

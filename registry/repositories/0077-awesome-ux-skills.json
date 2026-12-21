@@ -1,0 +1,75 @@
+{
+  "id": "awesome-ux-skills",
+  "number": 77,
+  "name": "Awesome UX Skills",
+  "url": "https://github.com/tommyjepsen/awesome-ux-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "UX skills for Claude Code: research methods, personas, journey maps, heuristic reviews, accessibility, prioritisation and AI-interface patterns.",
+  "useCases": [
+    "Plan user research",
+    "run a heuristic evaluation",
+    "map a user journey"
+  ],
+  "provides": {
+    "ux-research": {
+      "strength": 3
+    },
+    "design-review": {
+      "strength": 2
+    },
+    "accessibility": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "NONE",
+    "basis": "none",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "No licence found, so all rights are reserved by the author",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "tommyjepsen/awesome-ux-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "4e5d0925e1a0d34894734611b225205aa10e5a2f",
+    "headDate": "2026-08-10T09:27:19Z",
+    "latestRelease": null,
+    "language": "Shell",
+    "checkedAt": "2026-12-21T19:23:09.583Z"
+  },
+  "evidence": {
+    "files": 26,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "No licence in the repository, so it is linked, not copied."
+}

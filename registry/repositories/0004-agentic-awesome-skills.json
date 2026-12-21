@@ -1,0 +1,96 @@
+{
+  "id": "agentic-awesome-skills",
+  "number": 4,
+  "name": "Agentic Awesome Skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge",
+    "plugin"
+  ],
+  "purpose": "A library of thousands of installable SKILL.md files covering coding, cloud, writing, marketing and operations, with a searchable catalogue and per-skill install.",
+  "useCases": [
+    "Find a skill for a niche task",
+    "browse skills by topic"
+  ],
+  "provides": {
+    "skill-discovery": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add sickn33/agentic-awesome-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "LICENSE-CONTENT"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "sickn33/agentic-awesome-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "2edab04506b86e982a4f4d5ce1e3b49342d8a8eb",
+    "headDate": "2026-12-21T18:49:19Z",
+    "latestRelease": {
+      "tag": "v23.0.0",
+      "publishedAt": "2026-12-21T17:19:51Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:31.897Z"
+  },
+  "evidence": {
+    "files": 39101,
+    "treeTruncated": true,
+    "skillFiles": 10606,
+    "skillFolders": {
+      "plugins/agentic-awesome-skills-claude/skills": 3728,
+      "plugins/agentic-awesome-skills/skills": 3703,
+      "skills": 2108,
+      "plugins/agentic-awesome-skills-claude/skills/design-it": 48,
+      "plugins/agentic-awesome-skills/skills/design-it": 48,
+      "skills/design-it": 48,
+      "plugins/aasb-aas-automation-builder/skills": 20,
+      "plugins/agentic-bundle-aas-automation-builder/skills": 20,
+      "plugins/aasb-aas-api-platform-builder/skills": 19,
+      "plugins/aasb-aas-mobile-app-builder/skills": 19,
+      "plugins/aasb-web-app/skills": 19,
+      "plugins/agentic-bundle-aas-api-platform-builder/skills": 19
+    },
+    "commandFiles": 196,
+    "agentFiles": 29,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Community content of mixed quality. Plugin folders repeat the same skills, so only the top-level skills folder is preserved."
+}

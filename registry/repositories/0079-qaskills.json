@@ -1,0 +1,98 @@
+{
+  "id": "qaskills",
+  "number": 79,
+  "name": "QASkills.sh",
+  "url": "https://github.com/PramodDutta/qaskills",
+  "primary": "skill",
+  "secondary": [
+    "tool",
+    "knowledge"
+  ],
+  "purpose": "QA-only skill directory with a CLI: over 400 seed skills for frameworks and test types, installable one at a time.",
+  "useCases": [
+    "Find a skill for a specific test framework",
+    "bootstrap a QA stack"
+  ],
+  "provides": {
+    "test-strategy": {
+      "strength": 1
+    },
+    "e2e-testing": {
+      "strength": 2
+    },
+    "api-testing": {
+      "strength": 2
+    },
+    "skill-discovery": {
+      "strength": 1
+    },
+    "mobile-testing": {
+      "strength": 1
+    },
+    "performance-testing": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npx @qaskills/cli search <topic>"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "seed-skills",
+      "packs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "PramodDutta/qaskills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+    "headDate": "2026-12-10T09:00:36Z",
+    "latestRelease": null,
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:10.189Z"
+  },
+  "evidence": {
+    "files": 2639,
+    "treeTruncated": false,
+    "skillFiles": 453,
+    "skillFolders": {
+      "seed-skills": 440,
+      "packs/qa-essentials/skills": 10,
+      ".claude/skills": 3
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Many short skills; check the match before relying on one."
+}

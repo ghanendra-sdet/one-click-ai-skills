@@ -1,0 +1,114 @@
+{
+  "id": "hermes-agent",
+  "number": 10,
+  "name": "Hermes Agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "primary": "agent",
+  "secondary": [
+    "skill",
+    "tool"
+  ],
+  "purpose": "Self-improving personal agent with a terminal UI and messaging gateways (Telegram, Slack, Discord, WhatsApp). It remembers preferences and turns finished tasks into reusable skills.",
+  "useCases": [
+    "Run a personal assistant on a server",
+    "chat with an agent from a phone"
+  ],
+  "provides": {
+    "personal-assistant": {
+      "strength": 3
+    },
+    "agent-orchestration": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://hermesagent.com/install.sh | bash"
+  },
+  "runtimes": [
+    "python",
+    "node",
+    "git"
+  ],
+  "apis": [
+    {
+      "env": "OPENROUTER_API_KEY",
+      "provider": "OpenRouter",
+      "required": false
+    },
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "OpenAI",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs",
+      "optional-skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "NousResearch/hermes-agent",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "207909a8eead3b61b9537800a7ffb4788bce1f08",
+    "headDate": "2026-12-21T19:17:48Z",
+    "latestRelease": {
+      "tag": "v1.0.8",
+      "publishedAt": "2026-12-20T08:07:16Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:36.605Z"
+  },
+  "evidence": {
+    "files": 32663,
+    "treeTruncated": false,
+    "skillFiles": 185,
+    "skillFolders": {
+      "optional-skills/creative": 31,
+      "optional-skills/mlops": 16,
+      "optional-skills/research": 13,
+      "optional-skills/productivity": 11,
+      "optional-skills/software-development": 10,
+      "optional-skills/finance": 9,
+      "skills/creative": 9,
+      "skills/productivity": 8,
+      "skills/software-development": 8,
+      "optional-skills/autonomous-ai-agents": 7,
+      "optional-skills/devops": 7,
+      "optional-skills/security": 6
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "pyproject.toml",
+      "Dockerfile",
+      "docker-compose.yml",
+      ".env.example"
+    ]
+  },
+  "limitations": "Needs a model provider or a local endpoint. Very large repository; install it with the upstream installer."
+}

@@ -1,0 +1,107 @@
+{
+  "id": "paperclip",
+  "number": 98,
+  "name": "Paperclip",
+  "url": "https://github.com/paperclipai/paperclip",
+  "primary": "agent",
+  "secondary": [
+    "tool",
+    "skill"
+  ],
+  "purpose": "Node server and dashboard that runs a team of AI agents like a company: goals, org chart, budgets, approvals and task history, with the agents you already use.",
+  "useCases": [
+    "Coordinate several agents",
+    "track agent cost and approvals"
+  ],
+  "provides": {
+    "agent-orchestration": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npx paperclipai@latest onboard --yes"
+  },
+  "runtimes": [
+    "node24"
+  ],
+  "apis": [
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs",
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "paperclipai/paperclip",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "d07518263344406f32be96d8a443c10f17887a5c",
+    "headDate": "2026-12-21T19:19:49Z",
+    "latestRelease": {
+      "tag": "v2026.1214.0",
+      "publishedAt": "2026-12-14T21:50:31Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:18.760Z"
+  },
+  "evidence": {
+    "files": 19831,
+    "treeTruncated": false,
+    "skillFiles": 90,
+    "skillFolders": {
+      ".agents/skills": 42,
+      "skills": 11,
+      "packages/plugins/plugin-llm-wiki/skills": 6,
+      "packages/skills-catalog/catalog/bundled/paperclip-operations": 5,
+      "integrations/assistant-plugins/claude/paperclip/skills": 3,
+      "integrations/assistant-plugins/openai/paperclip/skills": 3,
+      "integrations/assistant-plugins/shared/skills": 3,
+      "packages/skills-catalog/catalog/bundled/product": 2,
+      "packages/skills-catalog/catalog/optional/content": 2,
+      "skills-releases/paperclip": 2,
+      ".claude/skills": 1,
+      "packages/adapters/hermes/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 6,
+    "manifests": [
+      "package.json",
+      "Dockerfile",
+      ".env.example"
+    ]
+  },
+  "limitations": "Needs Node 24.11+ and agent subscriptions or keys. The cloud version is a waitlist."
+}

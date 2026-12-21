@@ -1,0 +1,92 @@
+{
+  "id": "claude-blog",
+  "number": 69,
+  "name": "Claude Blog",
+  "url": "https://github.com/AgriciDaniel/claude-blog",
+  "primary": "skill",
+  "secondary": [
+    "agent",
+    "plugin"
+  ],
+  "purpose": "Blog-writing skill set that researches current sources, writes, checks SEO, has a separate reviewer score the post and blocks it below 90 out of 100.",
+  "useCases": [
+    "Write a sourced blog post",
+    "review a draft",
+    "plan a content calendar"
+  ],
+  "provides": {
+    "blog-writing": {
+      "strength": 3
+    },
+    "content-quality": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add AgriciDaniel/claude-blog"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "agents"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "AgriciDaniel/claude-blog",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "c513e548d083446c50807536ca6bdf907c127ce1",
+    "headDate": "2026-12-15T13:30:40Z",
+    "latestRelease": {
+      "tag": "v2.4.1",
+      "publishedAt": "2026-12-15T13:38:29Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:06.220Z"
+  },
+  "evidence": {
+    "files": 1058,
+    "treeTruncated": false,
+    "skillFiles": 33,
+    "skillFolders": {
+      "skills": 32,
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 20,
+    "manifests": [
+      "pyproject.toml",
+      "requirements.txt",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Python 3.11.5+. Optional extras render HTML, PDF and screenshots."
+}

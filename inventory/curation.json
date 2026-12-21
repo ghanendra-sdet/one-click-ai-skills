@@ -1,0 +1,4629 @@
+{
+ "description": "Hand-written, inspected facts about each source, keyed by its number in sources.json. scripts/build-records.mjs merges this with upstream.json.",
+ "records": {
+  "1": {
+   "id": "explainer-video",
+   "name": "Explainer Video",
+   "primary": "skill",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "free",
+   "purpose": "Turns one prompt into a finished 1080p explainer MP4 with voice, captions and sound, using 132 deterministic Three.js, WebGL and Canvas templates modelled on popular YouTube channel styles.",
+   "useCases": [
+    "Explainer videos",
+    "product launch clips",
+    "YouTube Shorts"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add doorlessai/explainer-video"
+   },
+   "runtimes": [
+    "node",
+    "ffmpeg"
+   ],
+   "apis": [],
+   "provides": {
+    "video-creation": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Renders locally; no paid video API needed. Large repository because of its media examples."
+  },
+  "2": {
+   "id": "graphify",
+   "name": "Graphify",
+   "primary": "tool",
+   "secondary": [
+    "skill",
+    "knowledge",
+    "mcp"
+   ],
+   "pricing": "freemium",
+   "purpose": "Parses a codebase with tree-sitter into a queryable knowledge graph of modules, calls and dependencies, stored inside the project. Code parsing is local and uses no LLM.",
+   "useCases": [
+    "Understand an unfamiliar codebase",
+    "trace dependencies",
+    "give an agent reusable project context"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "uv tool install graphifyy"
+   },
+   "runtimes": [
+    "python",
+    "uv"
+   ],
+   "apis": [
+    {
+     "env": "GEMINI_API_KEY",
+     "provider": "Google Gemini",
+     "required": false
+    },
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "OpenAI",
+     "required": false
+    },
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "Anthropic",
+     "required": false
+    }
+   ],
+   "provides": {
+    "code-graph": {
+     "strength": 3
+    },
+    "architecture-analysis": {
+     "strength": 3
+    },
+    "context-saving": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Docs, PDFs and images need an LLM to extract. The hosted MCP server at api.graphify.com needs an account; the CLI does not.",
+   "mcpServers": [
+    {
+     "name": "graphify",
+     "transport": "http",
+     "url": "https://api.graphify.com/mcp",
+     "auth": "oauth",
+     "paid": true
+    }
+   ]
+  },
+  "3": {
+   "id": "ecc",
+   "name": "ECC",
+   "primary": "plugin",
+   "secondary": [
+    "skill",
+    "agent"
+   ],
+   "pricing": "freemium",
+   "purpose": "A large cross-agent engineering harness: hundreds of skills plus sub-agents, commands and hooks for planning, reviewing, testing and securing code in Claude Code, Codex, Cursor and others.",
+   "useCases": [
+    "Set up a full engineering workflow for an agent",
+    "language-specific review and testing guidance"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "npx ecc-universal@2.2.3 setup"
+   },
+   "runtimes": [
+    "node",
+    "git"
+   ],
+   "apis": [],
+   "provides": {
+    "code-review": {
+     "strength": 1
+    },
+    "security-audit": {
+     "strength": 1
+    },
+    "unit-testing": {
+     "strength": 1
+    },
+    "agent-orchestration": {
+     "strength": 1
+    },
+    "skill-discovery": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills",
+     "agents",
+     "commands"
+    ]
+   },
+   "limitations": "The hosted ECC Pro service for private repositories is paid. The full install adds hooks, so review it first."
+  },
+  "4": {
+   "id": "agentic-awesome-skills",
+   "name": "Agentic Awesome Skills",
+   "primary": "skill",
+   "secondary": [
+    "knowledge",
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "A library of thousands of installable SKILL.md files covering coding, cloud, writing, marketing and operations, with a searchable catalogue and per-skill install.",
+   "useCases": [
+    "Find a skill for a niche task",
+    "browse skills by topic"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add sickn33/agentic-awesome-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "skill-discovery": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Community content of mixed quality. Plugin folders repeat the same skills, so only the top-level skills folder is preserved."
+  },
+  "5": {
+   "id": "harness2",
+   "name": "Harness²",
+   "primary": "agent",
+   "secondary": [
+    "tool",
+    "knowledge"
+   ],
+   "pricing": "conditional",
+   "purpose": "Google Research framework that improves an agent's prompts, tools and memory recursively (propose, probe, compose) while the model weights stay fixed.",
+   "useCases": [
+    "Experiment with agent harness optimisation",
+    "benchmark agent set-ups"
+   ],
+   "install": {
+    "kind": "source",
+    "command": "uv pip install -e ."
+   },
+   "runtimes": [
+    "python3.12",
+    "uv",
+    "linux"
+   ],
+   "apis": [
+    {
+     "env": "HARNESS2_CODEX_API_KEY",
+     "provider": "OpenAI Codex",
+     "required": false
+    },
+    {
+     "env": "HARNESS2_JUDGE_API_KEY",
+     "provider": "LLM judge",
+     "required": false
+    }
+   ],
+   "provides": {
+    "agent-harness": {
+     "strength": 3
+    },
+    "ai-agent-testing": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "Research code; upstream documents Linux and Python 3.12 only. Benchmarks need model credentials."
+  },
+  "6": {
+   "id": "decepticon",
+   "name": "Decepticon",
+   "primary": "agent",
+   "secondary": [
+    "skill",
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Autonomous red-team agent that plans and runs attack chains from reconnaissance to exploitation inside a Docker Compose lab, with several hundred offensive-security playbooks.",
+   "useCases": [
+    "Authorised red-team exercises",
+    "adversary emulation in a lab"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://decepticon.red/install | bash"
+   },
+   "runtimes": [
+    "docker",
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": true
+    }
+   ],
+   "provides": {
+    "penetration-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "Offensive tool: use only on systems you are authorised to test. Its exploit playbooks are not copied by default. The installer is a piped shell script, so read it first."
+  },
+  "7": {
+   "id": "openai-plugins",
+   "name": "OpenAI Codex Plugins",
+   "primary": "plugin",
+   "secondary": [
+    "skill",
+    "mcp"
+   ],
+   "pricing": "free",
+   "purpose": "OpenAI's curated examples of Codex plugins, including Figma, Notion, Vercel, Twilio, Zoom, Shopify and life-science research, each with skills and connector definitions.",
+   "useCases": [
+    "Connect Codex to a SaaS product",
+    "learn the Codex plugin format"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Open Codex, run /plugins and pick from the marketplace"
+   },
+   "runtimes": [
+    "codex"
+   ],
+   "apis": [],
+   "provides": {
+    "skill-discovery": {
+     "strength": 2
+    },
+    "skill-authoring": {
+     "strength": 1
+    },
+    "agent-integrations": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "No licence at the repository root and mixed licences per plugin, so nothing is copied locally. Most plugins need an account with the named service.",
+   "license": {
+    "spdx": "NONE",
+    "basis": "none-at-root",
+    "note": "Mixed licences per plugin, none at the repository root"
+   }
+  },
+  "8": {
+   "id": "claude-code-best-practice",
+   "name": "Claude Code Best Practice",
+   "primary": "knowledge",
+   "secondary": [
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Reference guide to Claude Code features (sub-agents, commands, skills, hooks, workflows, MCP) with working examples and collected tips.",
+   "useCases": [
+    "Learn how to configure Claude Code",
+    "find an example of a hook, command or sub-agent"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "skill-authoring": {
+     "strength": 2
+    },
+    "agent-harness": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "best-practice",
+     "reports",
+     "tips"
+    ]
+   },
+   "limitations": "Guide material for Claude Code, not a package to install."
+  },
+  "9": {
+   "id": "gemini-skills",
+   "name": "Gemini API Skills",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "conditional",
+   "purpose": "Google's skills that teach coding agents the current Gemini API and SDKs, including the Live API, embeddings and RAG, and media models.",
+   "useCases": [
+    "Build an app on the Gemini API",
+    "keep an agent current on Gemini SDK usage"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add google-gemini/gemini-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "GEMINI_API_KEY",
+     "provider": "Google Gemini",
+     "required": false
+    }
+   ],
+   "provides": {
+    "gemini-development": {
+     "strength": 3
+    },
+    "llm-app-development": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "The skills are free text; running the code they produce needs a Gemini API key."
+  },
+  "10": {
+   "id": "hermes-agent",
+   "name": "Hermes Agent",
+   "primary": "agent",
+   "secondary": [
+    "skill",
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Self-improving personal agent with a terminal UI and messaging gateways (Telegram, Slack, Discord, WhatsApp). It remembers preferences and turns finished tasks into reusable skills.",
+   "useCases": [
+    "Run a personal assistant on a server",
+    "chat with an agent from a phone"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://hermesagent.com/install.sh | bash"
+   },
+   "runtimes": [
+    "python",
+    "node",
+    "git"
+   ],
+   "apis": [
+    {
+     "env": "OPENROUTER_API_KEY",
+     "provider": "OpenRouter",
+     "required": false
+    },
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "OpenAI",
+     "required": false
+    }
+   ],
+   "provides": {
+    "personal-assistant": {
+     "strength": 3
+    },
+    "agent-orchestration": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs",
+     "optional-skills"
+    ]
+   },
+   "limitations": "Needs a model provider or a local endpoint. Very large repository; install it with the upstream installer.",
+   "license": {
+    "spdx": "MIT",
+    "basis": "ok"
+   }
+  },
+  "11": {
+   "id": "mattpocock-skills",
+   "name": "Matt Pocock Skills",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Small, composable engineering skills used daily by their author: interviewing for requirements, writing specs and tickets, TDD, diagnosing bugs, codebase design, code review and handoff.",
+   "useCases": [
+    "Turn a vague idea into a spec",
+    "test-driven development",
+    "improve module design"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills@latest add mattpocock/skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "requirements": {
+     "strength": 3,
+     "skills": [
+      "grill-me",
+      "to-spec",
+      "to-tickets"
+     ]
+    },
+    "code-review": {
+     "strength": 2,
+     "skills": [
+      "code-review"
+     ]
+    },
+    "debugging": {
+     "strength": 2,
+     "skills": [
+      "diagnosing-bugs"
+     ]
+    },
+    "unit-testing": {
+     "strength": 2,
+     "skills": [
+      "tdd"
+     ]
+    },
+    "refactoring": {
+     "strength": 2,
+     "skills": [
+      "improve-codebase-architecture",
+      "codebase-design"
+     ]
+    },
+    "session-handoff": {
+     "strength": 2,
+     "skills": [
+      "handoff"
+     ]
+    },
+    "project-planning": {
+     "strength": 1,
+     "skills": [
+      "to-tickets"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Some skills live in an in-progress folder upstream and may change."
+  },
+  "12": {
+   "id": "claude-bughunter",
+   "name": "Claude BugHunter",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "Bundle of 88 bug-bounty and external red-team skills built from cited public vulnerability reports, with engagement scaffolding and Burp MCP integration.",
+   "useCases": [
+    "Bug-bounty research within scope",
+    "authorised web application testing"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add elementalsouls/Claude-BugHunter"
+   },
+   "runtimes": [
+    "claude",
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "HACKERONE_API_TOKEN",
+     "provider": "HackerOne",
+     "required": false
+    }
+   ],
+   "provides": {
+    "penetration-testing": {
+     "strength": 3
+    },
+    "security-audit": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "Offensive content: use only on targets where you have permission. Skill bodies are not copied by default. Some content has a separate content licence."
+  },
+  "13": {
+   "id": "last30days",
+   "name": "last30days",
+   "primary": "skill",
+   "secondary": [
+    "tool",
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "Researches what people said about a topic in the last 30 days on Reddit, X, YouTube, Hacker News, arXiv and other sources, ranks by engagement and writes a cited brief.",
+   "useCases": [
+    "Current sentiment on a product",
+    "recent developments in a technology",
+    "trend research"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add mvanhorn/last30days-skill -g"
+   },
+   "runtimes": [
+    "python",
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "SCRAPECREATORS_API_KEY",
+     "provider": "ScrapeCreators",
+     "required": false
+    },
+    {
+     "env": "XAI_API_KEY",
+     "provider": "xAI",
+     "required": false
+    }
+   ],
+   "provides": {
+    "trend-research": {
+     "strength": 3
+    },
+    "web-research": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Reddit, Hacker News, arXiv and some other sources need no key; X, TikTok and similar need optional paid keys."
+  },
+  "14": {
+   "id": "awesome-design-md",
+   "name": "Awesome DESIGN.md",
+   "primary": "knowledge",
+   "secondary": [
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Collection of DESIGN.md files that describe the colours, type, spacing and components of well-known developer websites so an agent can build in that visual language.",
+   "useCases": [
+    "Give an agent a visual reference",
+    "start a design system from a known style"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Copy a DESIGN.md into the project root"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "design-system": {
+     "strength": 2
+    },
+    "ui-design": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "These are analyses of other companies' sites; do not copy trademarks or pass a site off as theirs."
+  },
+  "15": {
+   "id": "stitch-skills",
+   "name": "Google Stitch Skills",
+   "primary": "skill",
+   "secondary": [
+    "mcp",
+    "api"
+   ],
+   "pricing": "conditional",
+   "purpose": "Google Labs skills for the Stitch design tool: generate screens, manage design systems, extract DESIGN.md and convert designs to React, React Native or shadcn/ui code.",
+   "useCases": [
+    "Generate UI screens with Stitch",
+    "turn a Stitch design into React code"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add google-labs-code/stitch-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "STITCH_API_KEY",
+     "provider": "Google Stitch",
+     "required": true
+    }
+   ],
+   "provides": {
+    "ui-design": {
+     "strength": 2,
+     "skills": [
+      "generate-design"
+     ]
+    },
+    "design-system": {
+     "strength": 2,
+     "skills": [
+      "manage-design-system",
+      "design-md"
+     ]
+    },
+    "frontend-build": {
+     "strength": 1,
+     "skills": [
+      "react-components",
+      "shadcn-ui"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "plugins"
+    ]
+   },
+   "limitations": "Needs the remote Stitch MCP server and a Stitch API key or Google Cloud sign-in.",
+   "mcpServers": [
+    {
+     "name": "stitch",
+     "transport": "http",
+     "url": "https://stitch.googleapis.com/mcp",
+     "headers": {
+      "X-Goog-Api-Key": "STITCH_API_KEY"
+     },
+     "paid": false
+    }
+   ]
+  },
+  "16": {
+   "id": "context-mode",
+   "name": "Context Mode",
+   "primary": "plugin",
+   "secondary": [
+    "mcp",
+    "tool"
+   ],
+   "pricing": "freemium",
+   "purpose": "Local plugin that keeps large tool output (logs, test runs, page snapshots) out of the agent's context window and makes it searchable on demand.",
+   "useCases": [
+    "Long sessions that run out of context",
+    "reading large logs"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "npm i -g context-mode"
+   },
+   "runtimes": [
+    "node24"
+   ],
+   "apis": [],
+   "provides": {
+    "context-saving": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Elastic License 2.0 (source-available, not open source). The hosted Context Mode Gateway is a paid, separate product.",
+   "license": {
+    "spdx": "Elastic-2.0",
+    "basis": "source-available"
+   }
+  },
+  "17": {
+   "id": "scrapingbee-ai-web-scraper",
+   "name": "ScrapingBee AI Web Scraper",
+   "primary": "api",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "paid-service",
+   "purpose": "README-only guide to ScrapingBee's hosted AI scraping API, which extracts structured fields from a page using a plain-language instruction.",
+   "useCases": [
+    "Extract structured data from protected pages through a hosted API"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Create a ScrapingBee account and call its HTTP API"
+   },
+   "runtimes": [],
+   "apis": [
+    {
+     "env": "SCRAPINGBEE_API_KEY",
+     "provider": "ScrapingBee",
+     "required": true
+    }
+   ],
+   "provides": {
+    "web-scraping": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "Contains one README and no code or licence. Useless without a ScrapingBee account. Its example uses a YOUR_API_KEY placeholder; SCRAPINGBEE_API_KEY is only the name this registry uses.",
+   "license": {
+    "spdx": "NONE",
+    "basis": "none"
+   }
+  },
+  "18": {
+   "id": "scrapling",
+   "name": "Scrapling",
+   "primary": "tool",
+   "secondary": [
+    "mcp",
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Python scraping framework that combines fast HTTP fetching, stealth browser fetching, an adaptive parser and concurrent crawling, with a CLI, an MCP server and an agent skill.",
+   "useCases": [
+    "Scrape JavaScript-heavy pages",
+    "crawl a site to Markdown",
+    "build a spider with pause and resume"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install \"scrapling[fetchers]\""
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "web-scraping": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "agent-skill",
+     "docs"
+    ]
+   },
+   "limitations": "Python 3.10+. Browser fetchers need an extra \"scrapling install\" download. Respect robots.txt and site terms.",
+   "mcpServers": [
+    {
+     "name": "scrapling",
+     "transport": "stdio",
+     "command": "uvx",
+     "args": [
+      "--from",
+      "scrapling[ai]",
+      "scrapling",
+      "mcp"
+     ]
+    }
+   ]
+  },
+  "19": {
+   "id": "crawl4ai",
+   "name": "Crawl4AI",
+   "primary": "tool",
+   "secondary": [
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "Open-source crawler that turns web pages into clean Markdown or structured JSON for RAG pipelines, run locally with Python or Docker.",
+   "useCases": [
+    "Convert a site to Markdown for an LLM",
+    "structured extraction from many pages"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install -U crawl4ai"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "CRAWL4AI_KEY",
+     "provider": "Crawl4AI Cloud",
+     "required": false
+    }
+   ],
+   "provides": {
+    "web-scraping": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "The library is free and local; Crawl4AI Cloud is a separate credit-based service."
+  },
+  "20": {
+   "id": "scrapegraph-ai",
+   "name": "ScrapeGraphAI",
+   "primary": "tool",
+   "secondary": [
+    "api"
+   ],
+   "pricing": "conditional",
+   "purpose": "Python library that builds scraping pipelines from a plain-language description of the data you want, using an LLM over web pages or local HTML, XML, JSON and Markdown files.",
+   "useCases": [
+    "Extract fields without writing selectors",
+    "scrape pages whose layout changes"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install scrapegraphai"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "SGAI_API_KEY",
+     "provider": "ScrapeGraphAI cloud",
+     "required": false
+    }
+   ],
+   "provides": {
+    "web-scraping": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "Needs an LLM: a paid key or a local model such as Ollama."
+  },
+  "21": {
+   "id": "stagehand",
+   "name": "Stagehand",
+   "primary": "tool",
+   "secondary": [
+    "agent",
+    "skill"
+   ],
+   "pricing": "conditional",
+   "purpose": "SDK for browser agents that mixes code with natural-language act, observe and extract calls, for TypeScript and Python.",
+   "useCases": [
+    "Automate a site that has no API",
+    "extract typed data behind a login"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npm install @browserbasehq/stagehand"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": true
+    },
+    {
+     "env": "BROWSERBASE_API_KEY",
+     "provider": "Browserbase",
+     "required": false
+    }
+   ],
+   "provides": {
+    "browser-automation": {
+     "strength": 2
+    },
+    "web-scraping": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "packages/cli/skills",
+     "packages/docs"
+    ]
+   },
+   "limitations": "Runs on a local browser with your own LLM key; Browserbase cloud browsers are optional and paid."
+  },
+  "22": {
+   "id": "maxun",
+   "name": "Maxun",
+   "primary": "tool",
+   "secondary": [
+    "api"
+   ],
+   "pricing": "free",
+   "purpose": "Self-hosted no-code platform that turns websites into structured APIs by recording extraction robots, with scheduling and monitoring.",
+   "useCases": [
+    "No-code scraping robots",
+    "scheduled extraction to a spreadsheet or API"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "Clone the repository and follow its Docker Compose guide"
+   },
+   "runtimes": [
+    "docker"
+   ],
+   "apis": [],
+   "provides": {
+    "web-scraping": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "AGPL-3.0. Runs as a multi-service app (Postgres, MinIO, browser service)."
+  },
+  "23": {
+   "id": "browser-act-skills",
+   "name": "BrowserAct Skills",
+   "primary": "skill",
+   "secondary": [
+    "tool",
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "About a hundred browser-automation skills for concrete sites and jobs (e-commerce, social listening, video platforms, lead generation) driven by the BrowserAct CLI.",
+   "useCases": [
+    "Collect product or review data",
+    "monitor social posts",
+    "gather local leads"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add browser-act/skills"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "web-scraping": {
+     "strength": 2
+    },
+    "browser-automation": {
+     "strength": 2
+    },
+    "lead-generation": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "solutions",
+     "skills"
+    ]
+   },
+   "limitations": "Managed proxies and more than five stealth browsers are paid. Check each site's terms before collecting data."
+  },
+  "24": {
+   "id": "spider",
+   "name": "Spider",
+   "primary": "tool",
+   "secondary": [
+    "mcp",
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "Very fast concurrent web crawler and scraper written in Rust, with optional headless Chrome rendering, a CLI, and Node and Python bindings.",
+   "useCases": [
+    "Crawl very large sites",
+    "list every URL of a site"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "cargo install spider_cli"
+   },
+   "runtimes": [
+    "rust"
+   ],
+   "apis": [],
+   "provides": {
+    "web-scraping": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "Needs a Rust toolchain unless you use the Python or Node binding. The Spider cloud API is separate and paid."
+  },
+  "25": {
+   "id": "headlessx",
+   "name": "HeadlessX",
+   "primary": "tool",
+   "secondary": [
+    "mcp",
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Self-hosted server and dashboard for web extraction and search, with a queue, API keys and an MCP endpoint, based on the Camoufox browser.",
+   "useCases": [
+    "Run a private scraping service",
+    "give agents a self-hosted search and extract endpoint"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npm install -g @headlessx-cli/core@latest"
+   },
+   "runtimes": [
+    "node",
+    "docker"
+   ],
+   "apis": [
+    {
+     "env": "TAVILY_API_KEY",
+     "provider": "Tavily",
+     "required": false
+    },
+    {
+     "env": "EXA_API_KEY",
+     "provider": "Exa",
+     "required": false
+    }
+   ],
+   "provides": {
+    "web-scraping": {
+     "strength": 2
+    },
+    "web-research": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "AGPL-3.0 (its headfox-js part is MPL-2.0). Needs Postgres and Redis. A redesign is in progress upstream.",
+   "license": {
+    "spdx": "AGPL-3.0",
+    "basis": "ok",
+    "note": "Parts under MPL-2.0"
+   }
+  },
+  "26": {
+   "id": "reverse-api-engineer",
+   "name": "Reverse API Engineer",
+   "primary": "tool",
+   "secondary": [
+    "agent",
+    "skill"
+   ],
+   "pricing": "conditional",
+   "purpose": "Captures a site's browser traffic to a HAR file and has a model write a typed client for the endpoints it uses, in ten languages.",
+   "useCases": [
+    "Get a client for a site with no public API",
+    "document an internal web API"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "uv tool install reverse-api-engineer"
+   },
+   "runtimes": [
+    "python",
+    "uv",
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "api-reverse-engineering": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Needs a model through an agent subscription or key. Check the site's terms first."
+  },
+  "27": {
+   "id": "freefall",
+   "name": "Freefall",
+   "primary": "agent",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Voice and screen agent for the desktop: you speak, it watches the screen and clicks. Works with hosted models or a local one.",
+   "useCases": [
+    "Hands-free computer control",
+    "automate desktop apps with no API"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "desktop-control": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "macOS 14+ on Apple silicon; Windows and Linux are previews. Needs screen-recording and accessibility permission."
+  },
+  "28": {
+   "id": "free-for-dev",
+   "name": "free-for.dev",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Curated list of SaaS, PaaS and IaaS products that have a real free tier for developers.",
+   "useCases": [
+    "Find free hosting, databases, email or monitoring",
+    "plan a zero-cost stack"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read https://free-for.dev"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "free-services": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "No licence in the repository, so it is linked, not copied. Free tiers change; confirm on the provider's page.",
+   "license": {
+    "spdx": "NONE",
+    "basis": "none"
+   }
+  },
+  "29": {
+   "id": "superpowers",
+   "name": "Superpowers",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "A full development method as skills: brainstorm, write a plan, test-driven development, systematic debugging, sub-agent execution, code review and verification before completion.",
+   "useCases": [
+    "Build a feature with discipline",
+    "debug by finding the root cause",
+    "plan before coding"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin install superpowers@claude-plugins-official"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "project-planning": {
+     "strength": 3,
+     "skills": [
+      "brainstorming",
+      "writing-plans"
+     ]
+    },
+    "debugging": {
+     "strength": 3,
+     "skills": [
+      "systematic-debugging"
+     ]
+    },
+    "unit-testing": {
+     "strength": 3,
+     "skills": [
+      "test-driven-development"
+     ]
+    },
+    "code-review": {
+     "strength": 2,
+     "skills": [
+      "requesting-code-review",
+      "receiving-code-review"
+     ]
+    },
+    "agent-orchestration": {
+     "strength": 2,
+     "skills": [
+      "subagent-driven-development",
+      "dispatching-parallel-agents"
+     ]
+    },
+    "requirements": {
+     "strength": 2,
+     "skills": [
+      "brainstorming"
+     ]
+    },
+    "git-workflow": {
+     "strength": 2,
+     "skills": [
+      "using-git-worktrees",
+      "finishing-a-development-branch"
+     ]
+    },
+    "skill-authoring": {
+     "strength": 2,
+     "skills": [
+      "writing-skills"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Opinionated workflow: its session hook makes agents use the skills in every session when installed as a plugin."
+  },
+  "30": {
+   "id": "chrome-devtools-mcp",
+   "name": "Chrome DevTools MCP",
+   "primary": "mcp",
+   "secondary": [
+    "tool",
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Google's MCP server and CLI that let an agent drive a live Chrome: performance traces, network and console inspection, screenshots and input, with skills for LCP, memory leaks and accessibility.",
+   "useCases": [
+    "Find why a page is slow",
+    "debug a front-end error in the real browser"
+   ],
+   "install": {
+    "kind": "mcp",
+    "command": "npx -y chrome-devtools-mcp@latest"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "browser-debugging": {
+     "strength": 3
+    },
+    "performance-testing": {
+     "strength": 2,
+     "skills": [
+      "debug-optimize-lcp",
+      "memory-leak-debugging"
+     ]
+    },
+    "accessibility": {
+     "strength": 2,
+     "skills": [
+      "a11y-debugging"
+     ]
+    },
+    "browser-automation": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Needs Chrome. Usage statistics are on by default; this registry's config turns them off. The agent can read any page open in that browser.",
+   "mcpServers": [
+    {
+     "name": "chrome-devtools",
+     "transport": "stdio",
+     "command": "npx",
+     "args": [
+      "-y",
+      "chrome-devtools-mcp@latest",
+      "--no-usage-statistics"
+     ]
+    }
+   ]
+  },
+  "31": {
+   "id": "markitdown",
+   "name": "MarkItDown",
+   "primary": "tool",
+   "secondary": [
+    "mcp"
+   ],
+   "pricing": "free",
+   "purpose": "Microsoft's Python tool that converts PDF, Word, PowerPoint, Excel, HTML, images and audio to Markdown while keeping headings, tables and links.",
+   "useCases": [
+    "Feed office documents to an LLM",
+    "convert a folder of PDFs to Markdown"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install \"markitdown[all]\""
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "AZURE_API_KEY",
+     "provider": "Azure Document Intelligence",
+     "required": false
+    }
+   ],
+   "provides": {
+    "document-conversion": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "packages/markitdown-mcp/README.md"
+    ]
+   },
+   "limitations": "Python 3.10 to 3.14. Reads any file the current user can read, so do not pass it untrusted paths."
+  },
+  "32": {
+   "id": "n8n-workflows",
+   "name": "n8n Workflows",
+   "primary": "plugin",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "Searchable collection of about two thousand ready n8n automation workflows (JSON), with a local browsing app.",
+   "useCases": [
+    "Find a starting n8n workflow",
+    "automate a process between SaaS tools"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Search https://zie619.github.io/n8n-workflows"
+   },
+   "runtimes": [
+    "n8n"
+   ],
+   "apis": [],
+   "provides": {
+    "workflow-automation": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "You need your own n8n instance and credentials for each connected app. The project had a DMCA clean-up, so check a workflow's origin. Workflow files are not copied by default."
+  },
+  "33": {
+   "id": "magic-mcp",
+   "name": "21st.dev Magic MCP",
+   "primary": "mcp",
+   "secondary": [
+    "api",
+    "skill"
+   ],
+   "pricing": "freemium",
+   "purpose": "MCP server and skills that search 21st.dev's React component library and bring components into a project. The old package is now a proxy to the unified 21st MCP.",
+   "useCases": [
+    "Add a ready-made React component",
+    "find UI inspiration from an editor"
+   ],
+   "install": {
+    "kind": "mcp",
+    "command": "npx @21st-dev/cli@latest init"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "TWENTY_FIRST_API_KEY",
+     "provider": "21st.dev",
+     "required": false
+    }
+   ],
+   "provides": {
+    "frontend-build": {
+     "strength": 2
+    },
+    "ui-design": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Needs a 21st.dev sign-in (OAuth or key). AI generation needs a paid plan.",
+   "mcpServers": [
+    {
+     "name": "21st",
+     "transport": "http",
+     "url": "https://21st.dev/api/mcp",
+     "auth": "oauth"
+    }
+   ]
+  },
+  "34": {
+   "id": "compound-engineering",
+   "name": "Compound Engineering",
+   "primary": "plugin",
+   "secondary": [
+    "skill",
+    "agent"
+   ],
+   "pricing": "free",
+   "purpose": "39 skills built around a loop of brainstorm, plan, build, review and then record what was learned, so later work starts from written project knowledge.",
+   "useCases": [
+    "Structured feature work",
+    "multi-angle code review",
+    "keep lessons from each change"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add EveryInc/compound-engineering-plugin"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "project-planning": {
+     "strength": 2,
+     "skills": [
+      "ce-brainstorm",
+      "ce-plan"
+     ]
+    },
+    "code-review": {
+     "strength": 3,
+     "skills": [
+      "ce-code-review"
+     ]
+    },
+    "debugging": {
+     "strength": 2,
+     "skills": [
+      "ce-debug"
+     ]
+    },
+    "refactoring": {
+     "strength": 1,
+     "skills": [
+      "ce-simplify-code"
+     ]
+    },
+    "architecture-analysis": {
+     "strength": 1,
+     "skills": [
+      "ce-explain"
+     ]
+    },
+    "git-workflow": {
+     "strength": 2,
+     "skills": [
+      "ce-commit",
+      "ce-worktree",
+      "ce-commit-push-pr"
+     ]
+    },
+    "browser-automation": {
+     "strength": 1,
+     "skills": [
+      "ce-test-browser"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills",
+     "agents"
+    ]
+   },
+   "limitations": "Some skills commit, push or open pull requests when asked to run the whole loop."
+  },
+  "35": {
+   "id": "playwright-skill",
+   "name": "Playwright Skill",
+   "primary": "skill",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "free",
+   "purpose": "Lets an agent write and run Playwright scripts on the fly for page checks and multi-step browser flows, with a visible browser by default.",
+   "useCases": [
+    "Check a page works",
+    "automate a form",
+    "take screenshots at several sizes"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add lackeyjb/playwright-skill --skill playwright-skill"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "browser-automation": {
+     "strength": 3
+    },
+    "e2e-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Downloads a Playwright browser on first use."
+  },
+  "36": {
+   "id": "sellbird",
+   "name": "Sellbird",
+   "primary": "agent",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Sales-outreach platform run by your coding agent: finds matching companies, finds and checks the contact, writes personal cold emails, sends after approval and handles replies.",
+   "useCases": [
+    "B2B prospecting",
+    "personalised cold email with approval"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "Clone the repository, then pip install -e ."
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "SMTP_PASSWORD",
+     "provider": "Your mailbox",
+     "required": true
+    },
+    {
+     "env": "INSTANTLY_API_KEY",
+     "provider": "Instantly",
+     "required": false
+    }
+   ],
+   "provides": {
+    "sales-outreach": {
+     "strength": 3
+    },
+    "lead-generation": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "AGPL-3.0. Needs a Claude or ChatGPT plan and a mailbox. Cold email is regulated: follow the law where recipients live."
+  },
+  "37": {
+   "id": "rea",
+   "name": "REA: Reverse Engineer Anything",
+   "primary": "tool",
+   "secondary": [
+    "skill",
+    "mcp"
+   ],
+   "pricing": "free",
+   "purpose": "Lets an agent inspect native, managed, Electron and JavaScript applications, explain how a feature works with evidence, and rebuild it for your project.",
+   "useCases": [
+    "Understand a compiled app's feature",
+    "inspect an Electron app"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npx -y rea-agents@latest setup"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "reverse-engineering": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     ".agents/skills",
+     "docs"
+    ]
+   },
+   "limitations": "Analyse only software you are allowed to inspect. Some targets need extra tools such as a disassembler.",
+   "mcpServers": [
+    {
+     "name": "rea",
+     "transport": "stdio",
+     "command": "npx",
+     "args": [
+      "-y",
+      "rea-agents@latest",
+      "mcp"
+     ]
+    }
+   ]
+  },
+  "38": {
+   "id": "ponytail",
+   "name": "Ponytail",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Makes an agent write the smallest change that fully solves the task, with companion skills for review, audit and a technical-debt list.",
+   "useCases": [
+    "Stop over-engineering",
+    "review a change for needless code"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add DietrichGebert/ponytail"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "minimal-code": {
+     "strength": 3,
+     "skills": [
+      "ponytail"
+     ]
+    },
+    "code-review": {
+     "strength": 2,
+     "skills": [
+      "ponytail-review"
+     ]
+    },
+    "refactoring": {
+     "strength": 2,
+     "skills": [
+      "ponytail-audit",
+      "ponytail-debt"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "39": {
+   "id": "hallmark",
+   "name": "Hallmark",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Design skill that builds web pages from fifty themes and checks the result in a real browser against patterns that look machine-made.",
+   "useCases": [
+    "Landing page that does not look AI-generated",
+    "audit a page's design"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add nutlope/hallmark -g"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 3
+    },
+    "frontend-build": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Browser checks need puppeteer-core and Chrome. Photos it links keep their own licences."
+  },
+  "40": {
+   "id": "impeccable",
+   "name": "Impeccable",
+   "primary": "skill",
+   "secondary": [
+    "tool",
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Design skill with critique, audit and polish commands, plus a detector with 63 fixed rules that flags generic or poor UI in code or on a live page.",
+   "useCases": [
+    "Improve an existing interface",
+    "block weak UI in CI"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx impeccable install"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 3
+    },
+    "design-review": {
+     "strength": 3
+    },
+    "frontend-build": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     ".claude/skills"
+    ]
+   },
+   "limitations": "The detector needs no LLM or key."
+  },
+  "41": {
+   "id": "ui-ux-pro-max",
+   "name": "UI UX Pro Max",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "Searchable design database (styles, palettes, font pairs, layouts, chart types) with a generator that proposes a full design system for a product type.",
+   "useCases": [
+    "Choose colours and fonts",
+    "create a design system",
+    "design a dashboard"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 3,
+     "skills": [
+      "ui-ux-pro-max"
+     ]
+    },
+    "design-system": {
+     "strength": 3,
+     "skills": [
+      "design-system",
+      "ui-ux-pro-max"
+     ]
+    },
+    "brand": {
+     "strength": 2,
+     "skills": [
+      "brand",
+      "banner-design"
+     ]
+    },
+    "presentation": {
+     "strength": 1,
+     "skills": [
+      "slides"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     ".claude/skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "42": {
+   "id": "diagram-design",
+   "name": "Diagram Design",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Draws 54 types of diagram (architecture, sequence, flow, quadrant and more) as one self-contained HTML and SVG file in your brand colours.",
+   "useCases": [
+    "Architecture diagram",
+    "sequence diagram",
+    "process flow for a document"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add cathrynlavery/diagram-design"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "diagram-design": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "PNG and PDF export needs Playwright with Chromium."
+  },
+  "43": {
+   "id": "humanizer",
+   "name": "Humanizer",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Rewrites AI-sounding English so it reads as if the author wrote it, without changing the facts.",
+   "useCases": [
+    "Polish a draft",
+    "remove filler and AI phrasing"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add blader/humanizer"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "humanize-text": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "SKILL.md",
+     "skills"
+    ]
+   },
+   "limitations": "English prose only."
+  },
+  "44": {
+   "id": "onyx",
+   "name": "Onyx",
+   "primary": "tool",
+   "secondary": [
+    "knowledge",
+    "agent"
+   ],
+   "pricing": "freemium",
+   "purpose": "Self-hosted team assistant that indexes 50+ workplace apps with their permissions and answers questions over that knowledge.",
+   "useCases": [
+    "Company-wide search",
+    "private chat over internal documents"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://onyx.app/install_onyx.sh | bash"
+   },
+   "runtimes": [
+    "docker"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "enterprise-search": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "MIT except the \"ee\" folders, which use the Onyx Enterprise License and are never copied. Full mode is heavy; Lite mode cannot index documents.",
+   "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "note": "\"ee\" folders use the Onyx Enterprise License"
+   }
+  },
+  "45": {
+   "id": "career-ops",
+   "name": "Career-Ops",
+   "primary": "agent",
+   "secondary": [
+    "skill",
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Job-search agent that scans postings, scores fit against your CV, tailors applications and tracks them.",
+   "useCases": [
+    "Find matching jobs",
+    "tailor a CV",
+    "track applications"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npx @santifer/career-ops init"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "APIFY_TOKEN",
+     "provider": "Apify",
+     "required": false
+    }
+   ],
+   "provides": {
+    "job-search": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs",
+     ".claude/skills"
+    ]
+   },
+   "limitations": "Runs on an agent subscription, a key or a local model. PDF output needs Playwright."
+  },
+  "46": {
+   "id": "addy-agent-skills",
+   "name": "Addy Osmani Agent Skills",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "26 engineering skills across the whole cycle, from idea and spec to build, test, review and release, each ending with required evidence.",
+   "useCases": [
+    "Spec-driven development",
+    "performance work",
+    "release checklist",
+    "security hardening"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add addyosmani/agent-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "code-review": {
+     "strength": 3,
+     "skills": [
+      "code-review-and-quality"
+     ]
+    },
+    "debugging": {
+     "strength": 2,
+     "skills": [
+      "debugging-and-error-recovery"
+     ]
+    },
+    "unit-testing": {
+     "strength": 2,
+     "skills": [
+      "test-driven-development"
+     ]
+    },
+    "performance-testing": {
+     "strength": 2,
+     "skills": [
+      "performance-optimization"
+     ]
+    },
+    "security-audit": {
+     "strength": 2,
+     "skills": [
+      "security-and-hardening"
+     ]
+    },
+    "api-design": {
+     "strength": 3,
+     "skills": [
+      "api-and-interface-design"
+     ]
+    },
+    "technical-writing": {
+     "strength": 2,
+     "skills": [
+      "documentation-and-adrs"
+     ]
+    },
+    "project-planning": {
+     "strength": 2,
+     "skills": [
+      "planning-and-task-breakdown"
+     ]
+    },
+    "requirements": {
+     "strength": 2,
+     "skills": [
+      "interview-me",
+      "spec-driven-development"
+     ]
+    },
+    "ci-cd": {
+     "strength": 3,
+     "skills": [
+      "ci-cd-and-automation",
+      "shipping-and-launch"
+     ]
+    },
+    "frontend-build": {
+     "strength": 2,
+     "skills": [
+      "frontend-ui-engineering"
+     ]
+    },
+    "accessibility": {
+     "strength": 2,
+     "skills": [
+      "accessibility-engineering"
+     ]
+    },
+    "git-workflow": {
+     "strength": 2,
+     "skills": [
+      "git-workflow-and-versioning"
+     ]
+    },
+    "refactoring": {
+     "strength": 2,
+     "skills": [
+      "code-simplification"
+     ]
+    },
+    "observability": {
+     "strength": 2,
+     "skills": [
+      "observability-and-instrumentation"
+     ]
+    },
+    "browser-debugging": {
+     "strength": 1,
+     "skills": [
+      "browser-testing-with-devtools"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "47": {
+   "id": "context7",
+   "name": "Context7",
+   "primary": "mcp",
+   "secondary": [
+    "tool",
+    "api",
+    "skill"
+   ],
+   "pricing": "freemium",
+   "purpose": "Fetches current, version-specific library documentation and code examples into the agent's context, through an MCP server or CLI.",
+   "useCases": [
+    "Use the right API of a fast-moving library",
+    "avoid outdated code examples"
+   ],
+   "install": {
+    "kind": "mcp",
+    "command": "npx ctx7 setup"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "CONTEXT7_API_KEY",
+     "provider": "Context7",
+     "required": false
+    }
+   ],
+   "provides": {
+    "library-docs": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Hosted service: it cannot work offline. A free key raises the rate limit.",
+   "mcpServers": [
+    {
+     "name": "context7",
+     "transport": "http",
+     "url": "https://mcp.context7.com/mcp"
+    }
+   ]
+  },
+  "48": {
+   "id": "strix",
+   "name": "Strix",
+   "primary": "agent",
+   "secondary": [
+    "tool",
+    "skill"
+   ],
+   "pricing": "conditional",
+   "purpose": "AI penetration-testing agents that run your application in a sandbox, find vulnerabilities and prove them with working proofs of concept.",
+   "useCases": [
+    "Security test of your own app",
+    "block insecure code in CI"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install --upgrade strix-agent"
+   },
+   "runtimes": [
+    "docker",
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "LLM_API_KEY",
+     "provider": "LLM provider",
+     "required": true
+    }
+   ],
+   "provides": {
+    "penetration-testing": {
+     "strength": 3
+    },
+    "security-audit": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Test only systems you own or may test. Needs Docker, plus an LLM key or a ChatGPT sign-in."
+  },
+  "49": {
+   "id": "system-design-primer",
+   "name": "System Design Primer",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Organised course on designing large-scale systems: scalability, caching, databases, consistency, plus worked interview questions and flashcards.",
+   "useCases": [
+    "Learn system design",
+    "prepare for a design interview",
+    "check a trade-off"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "system-design": {
+     "strength": 3
+    },
+    "interview-prep": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "CC BY 4.0: keep the attribution when reusing.",
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "basis": "ok"
+   }
+  },
+  "50": {
+   "id": "developer-roadmap",
+   "name": "roadmap.sh",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Source of roadmap.sh: interactive learning roadmaps, best practices and questions for developer roles and technologies.",
+   "useCases": [
+    "Plan what to learn next",
+    "see the skills for a role"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read https://roadmap.sh"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "learning-roadmap": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "Own licence: personal use only, content may not be republished, so it is linked, not copied. GitHub now redirects this repository to nilbuild/developer-roadmap.",
+   "license": {
+    "spdx": "LicenseRef-roadmap.sh",
+    "basis": "restricted",
+    "note": "Personal use only; republishing not allowed"
+   }
+  },
+  "51": {
+   "id": "coding-interview-university",
+   "name": "Coding Interview University",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Multi-month computer-science study plan for software-engineering interviews, with topics, videos and practice links.",
+   "useCases": [
+    "Prepare for coding interviews",
+    "learn data structures and algorithms"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "interview-prep": {
+     "strength": 3
+    },
+    "learning-roadmap": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "CC BY-SA 4.0: share changes under the same licence."
+  },
+  "52": {
+   "id": "anthropic-skills",
+   "name": "Anthropic Skills",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Anthropic's own skills: create and edit Word, PDF, PowerPoint and Excel files, build MCP servers and web artifacts, test web apps, design front ends and write new skills.",
+   "useCases": [
+    "Produce a .docx, .pdf, .pptx or .xlsx file",
+    "build an MCP server",
+    "write a skill"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add anthropics/skills"
+   },
+   "runtimes": [
+    "python",
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "document-files": {
+     "strength": 3,
+     "skills": [
+      "docx",
+      "pdf",
+      "pptx",
+      "xlsx"
+     ]
+    },
+    "skill-authoring": {
+     "strength": 3,
+     "skills": [
+      "skill-creator"
+     ]
+    },
+    "mcp-building": {
+     "strength": 3,
+     "skills": [
+      "mcp-builder"
+     ]
+    },
+    "frontend-build": {
+     "strength": 2,
+     "skills": [
+      "frontend-design",
+      "web-artifacts-builder"
+     ]
+    },
+    "ui-design": {
+     "strength": 2,
+     "skills": [
+      "frontend-design"
+     ]
+    },
+    "e2e-testing": {
+     "strength": 1,
+     "skills": [
+      "webapp-testing"
+     ]
+    },
+    "presentation": {
+     "strength": 3,
+     "skills": [
+      "pptx"
+     ]
+    },
+    "technical-writing": {
+     "strength": 1,
+     "skills": [
+      "docx"
+     ]
+    },
+    "brand": {
+     "strength": 1,
+     "skills": [
+      "brand-guidelines"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "No root licence; each skill folder carries its own licence file and only those with one are preserved.",
+   "license": {
+    "spdx": "Apache-2.0",
+    "basis": "per-folder",
+    "note": "Licence file in each skill folder, none at the root"
+   }
+  },
+  "53": {
+   "id": "tensorflow",
+   "name": "TensorFlow",
+   "primary": "tool",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "End-to-end machine-learning platform with stable Python and C++ APIs for training and deploying models.",
+   "useCases": [
+    "Train a neural network",
+    "deploy a model to mobile or server"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "pip install tensorflow"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "machine-learning": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": []
+   },
+   "limitations": "Large install; GPU support depends on the platform. Source is not copied."
+  },
+  "54": {
+   "id": "prompts-chat",
+   "name": "prompts.chat",
+   "primary": "knowledge",
+   "secondary": [
+    "plugin",
+    "mcp"
+   ],
+   "pricing": "free",
+   "purpose": "The largest open prompt library (formerly Awesome ChatGPT Prompts), as a site, CSV, Markdown and a plugin with a prompt-search server.",
+   "useCases": [
+    "Find a ready prompt",
+    "host a team prompt library"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Browse https://prompts.chat"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "prompt-library": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "prompts.csv",
+     "PROMPTS.md",
+     "plugins"
+    ]
+   },
+   "limitations": "Prompt text is CC0; site code is MIT. The self-hosted site needs a database and its own secrets.",
+   "license": {
+    "spdx": "MIT AND CC0-1.0",
+    "basis": "ok"
+   }
+  },
+  "55": {
+   "id": "awesome-llm-apps",
+   "name": "Awesome LLM Apps",
+   "primary": "knowledge",
+   "secondary": [
+    "skill",
+    "agent"
+   ],
+   "pricing": "conditional",
+   "purpose": "Runnable templates for agents, RAG, voice, MCP and multi-agent apps, plus a set of agent skills such as a dependency checker and commit archaeologist.",
+   "useCases": [
+    "Start an LLM app from a working example",
+    "learn RAG or multi-agent patterns"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Clone and run one template folder"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "GOOGLE_API_KEY",
+     "provider": "Google Gemini",
+     "required": false
+    }
+   ],
+   "provides": {
+    "llm-app-development": {
+     "strength": 3
+    },
+    "architecture-analysis": {
+     "strength": 1,
+     "skills": [
+      "commit-archaeologist",
+      "first-reader"
+     ]
+    },
+    "agent-orchestration": {
+     "strength": 1,
+     "skills": [
+      "advisor-orchestrator-worker"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "agent_skills"
+    ]
+   },
+   "limitations": "Most templates need an LLM key; some run on local models. Only the agent skills are preserved."
+  },
+  "56": {
+   "id": "ai-system-prompts",
+   "name": "System Prompts of AI Tools",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Collected system prompts and tool definitions attributed to commercial AI coding tools and assistants.",
+   "useCases": [
+    "Study how AI products are prompted"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "prompt-library": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": []
+   },
+   "limitations": "The repository is GPL-3.0, but the prompts belong to other companies and their right to be published is unclear, so only the README is kept."
+  },
+  "57": {
+   "id": "awesome-mcp-servers",
+   "name": "Awesome MCP Servers",
+   "primary": "knowledge",
+   "secondary": [
+    "mcp"
+   ],
+   "pricing": "free",
+   "purpose": "Large categorised list of Model Context Protocol servers you can install and run yourself.",
+   "useCases": [
+    "Find an MCP server for a database, cloud or app"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "mcp-discovery": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": [
+     "README.md"
+    ]
+   },
+   "limitations": "Listed servers are third-party and not reviewed: check each one before use."
+  },
+  "58": {
+   "id": "fabric",
+   "name": "Fabric",
+   "primary": "tool",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "conditional",
+   "purpose": "Command-line framework with a library of prompts (patterns) for real tasks such as summarising, extracting insights and improving writing, usable with many model providers.",
+   "useCases": [
+    "Summarise a video or article",
+    "run a standard prompt from the shell"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "brew install fabric-ai"
+   },
+   "runtimes": [
+    "go"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "prompt-library": {
+     "strength": 3
+    },
+    "summarize": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "data/patterns",
+     "docs"
+    ]
+   },
+   "limitations": "Needs a model provider; Ollama works locally. The pattern files are readable without the tool."
+  },
+  "59": {
+   "id": "marketing-skills",
+   "name": "Marketing Skills",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "53 marketing skills for founders: conversion optimisation, copy, SEO, analytics, ads, email, pricing, launch and growth.",
+   "useCases": [
+    "Improve a landing page's conversion",
+    "plan a launch",
+    "write an email sequence"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add coreyhaines31/marketingskills"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "marketing-strategy": {
+     "strength": 3,
+     "skills": [
+      "marketing-plan",
+      "marketing-ideas",
+      "launch"
+     ]
+    },
+    "copywriting": {
+     "strength": 3,
+     "skills": [
+      "copywriting",
+      "copy-editing"
+     ]
+    },
+    "conversion": {
+     "strength": 3,
+     "skills": [
+      "cro",
+      "ab-testing"
+     ]
+    },
+    "seo-audit": {
+     "strength": 1,
+     "skills": [
+      "seo-audit"
+     ]
+    },
+    "sales-outreach": {
+     "strength": 2,
+     "skills": [
+      "cold-email",
+      "prospecting"
+     ]
+    },
+    "social-media": {
+     "strength": 2,
+     "skills": [
+      "social"
+     ]
+    },
+    "email-marketing": {
+     "strength": 3,
+     "skills": [
+      "emails"
+     ]
+    },
+    "competitor-research": {
+     "strength": 2,
+     "skills": [
+      "competitor-profiling",
+      "competitors"
+     ]
+    },
+    "pricing-strategy": {
+     "strength": 3,
+     "skills": [
+      "pricing"
+     ]
+    },
+    "ads": {
+     "strength": 3,
+     "skills": [
+      "ads",
+      "ad-creative"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "60": {
+   "id": "claude-seo",
+   "name": "Claude SEO",
+   "primary": "skill",
+   "secondary": [
+    "agent",
+    "plugin"
+   ],
+   "pricing": "freemium",
+   "purpose": "Full SEO audit suite: technical checks, content quality, schema, images, sitemaps, local and AI-search visibility, with parallel sub-agents and a prioritised action plan.",
+   "useCases": [
+    "Audit a website",
+    "fix schema markup",
+    "check Core Web Vitals",
+    "prepare for AI Overviews"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add AgriciDaniel/claude-seo"
+   },
+   "runtimes": [
+    "python",
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "DATAFORSEO_API_KEY",
+     "provider": "DataForSEO",
+     "required": false
+    }
+   ],
+   "provides": {
+    "seo-audit": {
+     "strength": 3,
+     "skills": [
+      "seo-audit",
+      "seo-technical",
+      "seo"
+     ]
+    },
+    "ai-visibility": {
+     "strength": 3,
+     "skills": [
+      "seo-geo"
+     ]
+    },
+    "keyword-research": {
+     "strength": 2,
+     "skills": [
+      "seo-cluster"
+     ]
+    },
+    "content-quality": {
+     "strength": 2,
+     "skills": [
+      "seo-content"
+     ]
+    },
+    "structured-data": {
+     "strength": 3,
+     "skills": [
+      "seo-schema"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills",
+     "extensions"
+    ]
+   },
+   "limitations": "Works without keys; Google, Moz and DataForSEO data are optional extensions."
+  },
+  "61": {
+   "id": "ryze-seo-skills",
+   "name": "Ryze Open SEO Skills",
+   "primary": "skill",
+   "secondary": [
+    "mcp",
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "Eight SEO and AI-search skills that work from Search Console exports, or from live Search Console and Analytics data through Ryze's hosted connector.",
+   "useCases": [
+    "Prioritise fixes from Search Console data",
+    "compare rankings between periods"
+   ],
+   "install": {
+    "kind": "mcp",
+    "command": "claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "seo-audit": {
+     "strength": 2
+    },
+    "ai-visibility": {
+     "strength": 1
+    },
+    "keyword-research": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Live data needs an active Ryze plan or trial. The skills work on exported files without it.",
+   "mcpServers": [
+    {
+     "name": "ryze",
+     "transport": "http",
+     "url": "https://connector.get-ryze.ai/mcp",
+     "auth": "oauth",
+     "paid": true
+    }
+   ]
+  },
+  "62": {
+   "id": "aaron-marketing-skills",
+   "name": "Aaron Marketing Skills",
+   "primary": "skill",
+   "secondary": [
+    "agent",
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "120 marketing skills in seven disciplines (narrative, search, social, ads, lifecycle and more) sharing one hand-over contract and scoring gates.",
+   "useCases": [
+    "Run a full campaign",
+    "score content before release",
+    "keyword research"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add aaron-he-zhu/aaron-marketing-skills"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "marketing-strategy": {
+     "strength": 2
+    },
+    "keyword-research": {
+     "strength": 2,
+     "skills": [
+      "keyword-research"
+     ]
+    },
+    "ads": {
+     "strength": 2
+    },
+    "social-media": {
+     "strength": 2
+    },
+    "email-marketing": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": "Every skill works with data you paste in; connectors are optional."
+  },
+  "63": {
+   "id": "illyism-seo-skills",
+   "name": "Illyism SEO Skills",
+   "primary": "skill",
+   "secondary": [
+    "mcp"
+   ],
+   "pricing": "freemium",
+   "purpose": "32 SEO skills that end in a change in your repository: on-page fixes, internal linking, content refreshes, comparison pages and Search Console work.",
+   "useCases": [
+    "Refresh an old post",
+    "fix titles",
+    "build internal links"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add Illyism/seo-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "AHREFS_API_KEY",
+     "provider": "Ahrefs",
+     "required": false
+    },
+    {
+     "env": "DATAFORSEO_API_KEY",
+     "provider": "DataForSEO",
+     "required": false
+    }
+   ],
+   "provides": {
+    "seo-audit": {
+     "strength": 2,
+     "skills": [
+      "seo-roast",
+      "on-page"
+     ]
+    },
+    "keyword-research": {
+     "strength": 2,
+     "skills": [
+      "ahrefs-research"
+     ]
+    },
+    "link-building": {
+     "strength": 2,
+     "skills": [
+      "honest-link-outreach",
+      "internal-linking"
+     ]
+    },
+    "content-quality": {
+     "strength": 1,
+     "skills": [
+      "content-coverage"
+     ]
+    },
+    "blog-writing": {
+     "strength": 1,
+     "skills": [
+      "blog-refresher"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "seo",
+     "content",
+     "marketing",
+     "copywriting"
+    ]
+   },
+   "limitations": "Ahrefs and DataForSEO skills need paid keys."
+  },
+  "64": {
+   "id": "open-seo",
+   "name": "OpenSEO",
+   "primary": "tool",
+   "secondary": [
+    "skill",
+    "mcp",
+    "api"
+   ],
+   "pricing": "conditional",
+   "purpose": "Open-source alternative to Semrush and Ahrefs: keyword, rank, backlink and competitor data through an app, an MCP server and skills.",
+   "useCases": [
+    "Keyword research",
+    "track rankings",
+    "analyse a competitor"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add every-app/open-seo"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "DATAFORSEO_API_KEY",
+     "provider": "DataForSEO",
+     "required": true
+    }
+   ],
+   "provides": {
+    "keyword-research": {
+     "strength": 3,
+     "skills": [
+      "keyword-research",
+      "keyword-clustering"
+     ]
+    },
+    "competitor-research": {
+     "strength": 3,
+     "skills": [
+      "competitor-analysis",
+      "competitive-landscape"
+     ]
+    },
+    "link-building": {
+     "strength": 3,
+     "skills": [
+      "link-prospecting"
+     ]
+    },
+    "ai-visibility": {
+     "strength": 2,
+     "skills": [
+      "ai-visibility-audit"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "plugins/openseo"
+    ]
+   },
+   "limitations": "Needs a pay-as-you-go DataForSEO key, or the hosted plan at about $10 a month.",
+   "mcpServers": [
+    {
+     "name": "openseo",
+     "transport": "http",
+     "url": "https://app.openseo.so/mcp",
+     "auth": "oauth",
+     "paid": true
+    }
+   ]
+  },
+  "65": {
+   "id": "geoflow",
+   "name": "GEOFlow",
+   "primary": "tool",
+   "secondary": [
+    "agent"
+   ],
+   "pricing": "conditional",
+   "purpose": "Self-hosted PHP platform for company content operations: knowledge import, AI article production, quality gates, human approval, multi-site publishing and AI-visibility analytics.",
+   "useCases": [
+    "Run a content site with approval steps",
+    "generate GEO content from company knowledge"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "docker compose up -d"
+   },
+   "runtimes": [
+    "docker"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": true
+    }
+   ],
+   "provides": {
+    "ai-visibility": {
+     "strength": 2
+    },
+    "content-operations": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs"
+    ]
+   },
+   "limitations": "AGPL-3.0. Main documentation is Chinese. Needs an AI model provider."
+  },
+  "66": {
+   "id": "alwrity",
+   "name": "ALwrity",
+   "primary": "tool",
+   "secondary": [
+    "agent"
+   ],
+   "pricing": "conditional",
+   "purpose": "Self-hosted AI marketing platform (FastAPI and React) that plans, writes and optimises blogs, stories, video and podcasts from one brand profile.",
+   "useCases": [
+    "Content calendar and drafting in one web app"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "Clone the repository, then pip install -r requirements.txt"
+   },
+   "runtimes": [
+    "python",
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "GEMINI_API_KEY",
+     "provider": "Google Gemini",
+     "required": false
+    },
+    {
+     "env": "HF_TOKEN",
+     "provider": "Hugging Face",
+     "required": false
+    }
+   ],
+   "provides": {
+    "content-operations": {
+     "strength": 2
+    },
+    "blog-writing": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "The README says MIT but the repository has no licence file, so nothing is copied until that is settled.",
+   "license": {
+    "spdx": "MIT",
+    "basis": "claimed-only",
+    "note": "README claims MIT; no licence file"
+   }
+  },
+  "67": {
+   "id": "awesome-seo",
+   "name": "Awesome SEO",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Short curated reference list of SEO guides, tools and official documentation for site owners.",
+   "useCases": [
+    "Find an official SEO source",
+    "learn SEO basics"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "seo-reference": {
+     "strength": 3
+    },
+    "learning-roadmap": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": ""
+  },
+  "68": {
+   "id": "awesome-digital-marketing",
+   "name": "Awesome Digital Marketing",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Curated list of digital-marketing guides, tools and services by discipline, from ABM to SEO.",
+   "useCases": [
+    "Compare marketing tools",
+    "find reading on a channel"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "marketing-reference": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": ""
+  },
+  "69": {
+   "id": "claude-blog",
+   "name": "Claude Blog",
+   "primary": "skill",
+   "secondary": [
+    "agent",
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Blog-writing skill set that researches current sources, writes, checks SEO, has a separate reviewer score the post and blocks it below 90 out of 100.",
+   "useCases": [
+    "Write a sourced blog post",
+    "review a draft",
+    "plan a content calendar"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add AgriciDaniel/claude-blog"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "blog-writing": {
+     "strength": 3
+    },
+    "content-quality": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills",
+     "agents"
+    ]
+   },
+   "limitations": "Python 3.11.5+. Optional extras render HTML, PDF and screenshots."
+  },
+  "70": {
+   "id": "article-writing-skills",
+   "name": "Article Writing Skills",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "Two writing skills that model how well-known engineers and researchers explain ideas, for example a first-principles, code-forward style.",
+   "useCases": [
+    "Write a technical article in a clear teaching style"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Copy a skill folder into your agent's skills folder"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "technical-writing": {
+     "strength": 1
+    },
+    "blog-writing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": "Small repository (two skills). Imitates a style; do not present the text as written by the person named."
+  },
+  "71": {
+   "id": "document-superpowers",
+   "name": "Document Superpowers",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Document-writing workflow in stages: brainstorm the audience and message, plan, write and review.",
+   "useCases": [
+    "Write a long document in a controlled way"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "technical-writing": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "The README says MIT but there is no licence file, so nothing is copied until that is settled.",
+   "license": {
+    "spdx": "MIT",
+    "basis": "claimed-only",
+    "note": "README claims MIT; no licence file"
+   }
+  },
+  "72": {
+   "id": "tov-copywriter",
+   "name": "TOV Copywriter",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Marketing-copy skill with tone-of-voice settings and a ban on invented statistics, reviews or guarantees.",
+   "useCases": [
+    "Rewrite flat marketing copy",
+    "keep a brand tone"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "copywriting": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "No licence in the repository, so it is linked, not copied.",
+   "license": {
+    "spdx": "NONE",
+    "basis": "none"
+   }
+  },
+  "73": {
+   "id": "marketing-copy",
+   "name": "Marketing Copy Techniques",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "63 named rhetorical and persuasion techniques that an agent filters by funnel stage and channel, then uses to write labelled copy variants.",
+   "useCases": [
+    "Headlines and taglines",
+    "ad variants",
+    "email subject lines"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Copy the skill folder into your agent's skills folder"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "copywriting": {
+     "strength": 3
+    },
+    "ads": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": "Runs only when you call it by name."
+  },
+  "74": {
+   "id": "claude-plugins-official",
+   "name": "Claude Plugins Official",
+   "primary": "plugin",
+   "secondary": [
+    "skill",
+    "mcp",
+    "agent"
+   ],
+   "pricing": "free",
+   "purpose": "Anthropic's own Claude Code plugins, including code review, security guidance, feature development, plugin and MCP-server development, and language servers.",
+   "useCases": [
+    "Add an official Claude Code plugin",
+    "learn to build a plugin"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin install <name>@claude-plugins-official"
+   },
+   "runtimes": [
+    "claude"
+   ],
+   "apis": [],
+   "provides": {
+    "skill-authoring": {
+     "strength": 2
+    },
+    "mcp-building": {
+     "strength": 2
+    },
+    "code-review": {
+     "strength": 1
+    },
+    "security-audit": {
+     "strength": 1
+    },
+    "skill-discovery": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "plugins"
+    ]
+   },
+   "limitations": "Third-party entries are being removed from its marketplace file. External plugins there keep their own terms."
+  },
+  "75": {
+   "id": "taste-skill",
+   "name": "Taste Skill",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Front-end design skill that picks a layout, writes copy, builds the page and checks it in a browser, with sub-skills for styles and redesigns.",
+   "useCases": [
+    "Build a portfolio or landing page",
+    "redesign a dashboard"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 2
+    },
+    "frontend-build": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Scripts need Node 22+ and a Chromium browser."
+  },
+  "76": {
+   "id": "oil-ui",
+   "name": "Oil UI",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "freemium",
+   "purpose": "UI skill for the whole cycle: new interface, three-direction comparison, screenshot recreation, renovation of an existing codebase and DESIGN.md upkeep.",
+   "useCases": [
+    "Rebuild a screen from a screenshot",
+    "compare design directions"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add oil-oil/oil-ui --skill oil-ui"
+   },
+   "runtimes": [
+    "python",
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 2
+    },
+    "design-review": {
+     "strength": 1
+    },
+    "design-system": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "SKILL.md",
+     "skills",
+     "references",
+     "scripts"
+    ]
+   },
+   "limitations": "Oil UI Pro is a one-time paid add-on."
+  },
+  "77": {
+   "id": "awesome-ux-skills",
+   "name": "Awesome UX Skills",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "UX skills for Claude Code: research methods, personas, journey maps, heuristic reviews, accessibility, prioritisation and AI-interface patterns.",
+   "useCases": [
+    "Plan user research",
+    "run a heuristic evaluation",
+    "map a user journey"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "ux-research": {
+     "strength": 3
+    },
+    "design-review": {
+     "strength": 2
+    },
+    "accessibility": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "metadata",
+    "include": []
+   },
+   "limitations": "No licence in the repository, so it is linked, not copied.",
+   "license": {
+    "spdx": "NONE",
+    "basis": "none"
+   }
+  },
+  "78": {
+   "id": "qa-skills",
+   "name": "QA Skills (petrkindlmann)",
+   "primary": "skill",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "free",
+   "purpose": "50 QA skills: Playwright and Cypress, API, mobile, contract, visual, performance, accessibility and security testing, test strategy, bug triage and release readiness.",
+   "useCases": [
+    "Plan a test strategy",
+    "automate end-to-end tests",
+    "test payments or email flows"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add petrkindlmann/qa-skills"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "test-strategy": {
+     "strength": 3,
+     "skills": [
+      "test-strategy",
+      "risk-based-testing",
+      "test-planning"
+     ]
+    },
+    "e2e-testing": {
+     "strength": 3,
+     "skills": [
+      "playwright-automation"
+     ]
+    },
+    "api-testing": {
+     "strength": 3,
+     "skills": [
+      "api-testing",
+      "contract-testing"
+     ]
+    },
+    "mobile-testing": {
+     "strength": 2,
+     "skills": [
+      "mobile-testing"
+     ]
+    },
+    "performance-testing": {
+     "strength": 3,
+     "skills": [
+      "performance-testing"
+     ]
+    },
+    "accessibility": {
+     "strength": 3,
+     "skills": [
+      "accessibility-testing"
+     ]
+    },
+    "security-audit": {
+     "strength": 1,
+     "skills": [
+      "security-testing"
+     ]
+    },
+    "unit-testing": {
+     "strength": 2,
+     "skills": [
+      "unit-testing"
+     ]
+    },
+    "ai-agent-testing": {
+     "strength": 2,
+     "skills": [
+      "ai-system-testing"
+     ]
+    },
+    "ci-cd": {
+     "strength": 1,
+     "skills": [
+      "ci-cd-integration"
+     ]
+    },
+    "visual-testing": {
+     "strength": 3,
+     "skills": [
+      "visual-testing"
+     ]
+    },
+    "exploratory-testing": {
+     "strength": 3,
+     "skills": [
+      "exploratory-testing"
+     ]
+    },
+    "test-data": {
+     "strength": 3,
+     "skills": [
+      "test-data-management"
+     ]
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "79": {
+   "id": "qaskills",
+   "name": "QASkills.sh",
+   "primary": "skill",
+   "secondary": [
+    "tool",
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "QA-only skill directory with a CLI: over 400 seed skills for frameworks and test types, installable one at a time.",
+   "useCases": [
+    "Find a skill for a specific test framework",
+    "bootstrap a QA stack"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npx @qaskills/cli search <topic>"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "test-strategy": {
+     "strength": 1
+    },
+    "e2e-testing": {
+     "strength": 2
+    },
+    "api-testing": {
+     "strength": 2
+    },
+    "skill-discovery": {
+     "strength": 1
+    },
+    "mobile-testing": {
+     "strength": 1
+    },
+    "performance-testing": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "seed-skills",
+     "packs"
+    ]
+   },
+   "limitations": "Many short skills; check the match before relying on one."
+  },
+  "80": {
+   "id": "playwright-mcp",
+   "name": "Playwright MCP",
+   "primary": "mcp",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "free",
+   "purpose": "Microsoft's MCP server that lets an agent operate a browser through accessibility snapshots instead of screenshots.",
+   "useCases": [
+    "Drive a site from an agent",
+    "explore an app before writing tests"
+   ],
+   "install": {
+    "kind": "mcp",
+    "command": "npx @playwright/mcp@latest"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "browser-automation": {
+     "strength": 3
+    },
+    "e2e-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "Upstream says coding agents may do better with the Playwright CLI and skills, which use fewer tokens.",
+   "mcpServers": [
+    {
+     "name": "playwright",
+     "transport": "stdio",
+     "command": "npx",
+     "args": [
+      "-y",
+      "@playwright/mcp@latest"
+     ]
+    }
+   ]
+  },
+  "81": {
+   "id": "agent-qa",
+   "name": "Agent QA",
+   "primary": "agent",
+   "secondary": [
+    "tool",
+    "skill",
+    "mcp"
+   ],
+   "pricing": "conditional",
+   "purpose": "AI QA engineer that tests plain-language user journeys on web, Android and iOS, keeps evidence and remembers what it learned in files in your repository.",
+   "useCases": [
+    "Test a mobile or web journey without scripts",
+    "keep run evidence"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npm install -D agent-qa"
+   },
+   "runtimes": [
+    "node24"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "mobile-testing": {
+     "strength": 3
+    },
+    "e2e-testing": {
+     "strength": 2
+    },
+    "exploratory-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Functional Source License 1.1 (source-available; becomes Apache-2.0 after two years). Needs Node 24+ and a model.",
+   "license": {
+    "spdx": "FSL-1.1-ALv2",
+    "basis": "source-available"
+   }
+  },
+  "82": {
+   "id": "qa-agent-jimmytoan",
+   "name": "QA Agent (jimmytoan)",
+   "primary": "agent",
+   "secondary": [
+    "tool"
+   ],
+   "pricing": "conditional",
+   "purpose": "Self-hosted platform where you describe a browser test in plain language and an LLM-driven browser runs it, with screenshots, GIFs and history.",
+   "useCases": [
+    "Natural-language regression checks with a dashboard"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "docker build -t qa-agent . && docker run --rm -p 8000:8000 qa-agent"
+   },
+   "runtimes": [
+    "docker"
+   ],
+   "apis": [
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": true
+    }
+   ],
+   "provides": {
+    "e2e-testing": {
+     "strength": 1
+    },
+    "exploratory-testing": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "AGPL-3.0. Works with Azure OpenAI, OpenAI, Anthropic or Gemini."
+  },
+  "83": {
+   "id": "bug0-ai",
+   "name": "Bug0 AI",
+   "primary": "tool",
+   "secondary": [
+    "agent"
+   ],
+   "pricing": "conditional",
+   "purpose": "Playwright library that runs plain-language test steps with AI, caches them, repairs broken steps and checks assertions with more than one model.",
+   "useCases": [
+    "Regression tests in plain language inside Playwright"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npm install @bug0/ai"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "Anthropic",
+     "required": true
+    },
+    {
+     "env": "GOOGLE_GENERATIVE_AI_API_KEY",
+     "provider": "Google Gemini",
+     "required": true
+    }
+   ],
+   "provides": {
+    "e2e-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "Functional Source License 1.1 (source-available). Listed as bug0inc/qa-agent. Needs two model providers for consensus checks.",
+   "license": {
+    "spdx": "FSL-1.1-ALv2",
+    "basis": "source-available"
+   }
+  },
+  "84": {
+   "id": "mobile-agent-testers",
+   "name": "Mobile Agent Testers",
+   "primary": "agent",
+   "secondary": [
+    "skill"
+   ],
+   "pricing": "conditional",
+   "purpose": "Runs up to twenty AI testers in parallel on Android emulators and iOS simulators in GitHub Actions, each with its own persona, language and text size.",
+   "useCases": [
+    "Find layout and localisation bugs across devices"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add pierridotite/mobile-agent-testers"
+   },
+   "runtimes": [
+    "claude",
+    "git"
+   ],
+   "apis": [
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "Anthropic",
+     "required": true
+    }
+   ],
+   "provides": {
+    "mobile-testing": {
+     "strength": 3
+    },
+    "exploratory-testing": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "skills",
+     "docs"
+    ]
+   },
+   "limitations": "Upstream reports a median model cost of about $0.27 per phone. Runs on GitHub's runners."
+  },
+  "85": {
+   "id": "keploy",
+   "name": "Keploy",
+   "primary": "tool",
+   "secondary": [
+    "skill"
+   ],
+   "pricing": "freemium",
+   "purpose": "Records real API calls, database queries and events with eBPF and replays them as API tests with mocks, without code changes.",
+   "useCases": [
+    "Generate API tests from traffic",
+    "mock dependencies in CI"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Follow https://keploy.io/docs"
+   },
+   "runtimes": [
+    "linux"
+   ],
+   "apis": [],
+   "provides": {
+    "api-testing": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     ".claude/skills"
+    ]
+   },
+   "limitations": "eBPF needs Linux; on macOS and Windows it runs through Docker or a VM. A hosted product is sold separately."
+  },
+  "86": {
+   "id": "awesome-ai-testing",
+   "name": "Awesome AI Testing",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Curated list of AI testing tools and reading, marked by licence and price: self-healing frameworks, natural-language tests, triage and test data.",
+   "useCases": [
+    "Choose an AI testing tool"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "testing-reference": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": ""
+  },
+  "87": {
+   "id": "awesome-ai-agent-testing",
+   "name": "Awesome AI Agent Testing",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Curated list of papers, benchmarks, frameworks and practices for testing autonomous AI agents.",
+   "useCases": [
+    "Plan how to evaluate an AI agent",
+    "find a benchmark"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "ai-agent-testing": {
+     "strength": 3
+    },
+    "testing-reference": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": ""
+  },
+  "88": {
+   "id": "voltagent-claude-code-skills",
+   "name": "VoltAgent Agent Skills List",
+   "primary": "knowledge",
+   "secondary": [
+    "skill"
+   ],
+   "pricing": "free",
+   "purpose": "Hand-picked directory of agent skills published by known engineering teams and the community, with install paths for each agent.",
+   "useCases": [
+    "Find an official skill from a vendor"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "skill-discovery": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": []
+   },
+   "limitations": "A list of links: it holds no skills itself."
+  },
+  "89": {
+   "id": "awesome-claude-skills-composio",
+   "name": "Awesome Claude Skills (Composio)",
+   "primary": "skill",
+   "secondary": [
+    "knowledge",
+    "plugin",
+    "api"
+   ],
+   "pricing": "freemium",
+   "purpose": "Directory of Claude skills that also holds around 30 general skills and more than 800 app-connection skills for Composio's gateway.",
+   "useCases": [
+    "Connect an agent to a SaaS app",
+    "find a practical skill"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "See the connect-apps quick start in the README"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [
+    {
+     "env": "COMPOSIO_API_KEY",
+     "provider": "Composio",
+     "required": false
+    }
+   ],
+   "provides": {
+    "skill-discovery": {
+     "strength": 2
+    },
+    "agent-integrations": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": "README states Apache-2.0 but there is no root licence file; only skill folders with their own licence file are preserved. App actions need a Composio account.",
+   "license": {
+    "spdx": "Apache-2.0",
+    "basis": "per-folder",
+    "note": "README claims Apache-2.0; licence files only in some skill folders"
+   }
+  },
+  "90": {
+   "id": "awesome-agent-skills",
+   "name": "Awesome Agent Skills",
+   "primary": "knowledge",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Beginner-friendly directory of agent skills with an explanation of what skills are and how to install them in each agent.",
+   "useCases": [
+    "Learn what agent skills are",
+    "pick a first skill"
+   ],
+   "install": {
+    "kind": "reference",
+    "command": "Read the list or https://agent-skill.co"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "skill-discovery": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "source",
+    "include": [
+     "README.md"
+    ]
+   },
+   "limitations": ""
+  },
+  "91": {
+   "id": "caveman",
+   "name": "Caveman",
+   "primary": "skill",
+   "secondary": [
+    "plugin",
+    "tool"
+   ],
+   "pricing": "free",
+   "purpose": "Makes agents answer in very short form to cut output tokens, with extras for terse commits, reviews and context compression.",
+   "useCases": [
+    "Reduce token use",
+    "get blunt, short answers"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add JuliusBrussee/caveman -g"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "concise-output": {
+     "strength": 3
+    },
+    "context-saving": {
+     "strength": 2
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "The separate Caveman Code app is optional."
+  },
+  "92": {
+   "id": "i-have-adhd",
+   "name": "I Have ADHD",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Output style that puts the action first, numbers the steps and drops filler, so answers are easy to act on.",
+   "useCases": [
+    "Short, ordered instructions",
+    "less wall of text"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add ayghri/i-have-adhd"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "concise-output": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Changes answer style only."
+  },
+  "93": {
+   "id": "nuwa-skill",
+   "name": "Nuwa Skill",
+   "primary": "skill",
+   "secondary": [
+    "agent"
+   ],
+   "pricing": "free",
+   "purpose": "Researches a person's public work and distils their mental models, decision rules and voice into a reusable skill, with fifteen worked examples.",
+   "useCases": [
+    "Look at a decision through a known thinker's frameworks"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add alchaincyf/nuwa-skill"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "persona-thinking": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "SKILL.md",
+     "references",
+     "examples"
+    ]
+   },
+   "limitations": "Mostly Chinese. Output is an interpretation, not the person's words."
+  },
+  "94": {
+   "id": "claude-skills-alirezarezvani",
+   "name": "Claude Skills (Reza Rezvani)",
+   "primary": "skill",
+   "secondary": [
+    "agent",
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "Several hundred skills for engineering, product, marketing, compliance, finance and executive work, with published trigger tests.",
+   "useCases": [
+    "Role-based expertise",
+    "regulatory and quality documents",
+    "executive planning"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add alirezarezvani/claude-skills"
+   },
+   "runtimes": [
+    "python"
+   ],
+   "apis": [],
+   "provides": {
+    "compliance": {
+     "strength": 3
+    },
+    "corporate-operations": {
+     "strength": 2
+    },
+    "product-management": {
+     "strength": 1
+    },
+    "project-management": {
+     "strength": 2
+    },
+    "security-audit": {
+     "strength": 1
+    },
+    "system-design": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "marketing-skill/skills",
+     "engineering/skills",
+     "engineering-team/skills",
+     "c-level-advisor/skills",
+     "ra-qm-team/skills",
+     "product-team/skills",
+     "project-management/skills",
+     "compliance-os/skills",
+     "commercial/skills",
+     "business-operations/skills"
+    ]
+   },
+   "limitations": ""
+  },
+  "95": {
+   "id": "corporate-skills",
+   "name": "Awesome Claude Corporate Skills",
+   "primary": "skill",
+   "secondary": [
+    "knowledge"
+   ],
+   "pricing": "free",
+   "purpose": "166 skills sorted by company role: finance, sales, marketing, HR, legal, IT, customer success, procurement and document processing.",
+   "useCases": [
+    "Financial model or report",
+    "vendor evaluation",
+    "sales call preparation"
+   ],
+   "install": {
+    "kind": "manual",
+    "command": "Copy a skill folder into your agent's skills folder"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "corporate-operations": {
+     "strength": 3
+    },
+    "sales-outreach": {
+     "strength": 1
+    },
+    "document-files": {
+     "strength": 1
+    },
+    "project-management": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": "Collected from several authors. Finance and legal output needs expert review."
+  },
+  "96": {
+   "id": "pm-skills",
+   "name": "PM Skills",
+   "primary": "skill",
+   "secondary": [
+    "plugin"
+   ],
+   "pricing": "free",
+   "purpose": "72 product-management skills and 42 chained workflows in nine plugins: discovery, strategy, PRDs, prioritisation, metrics and launch.",
+   "useCases": [
+    "Write a PRD",
+    "prioritise a backlog",
+    "define a North Star metric"
+   ],
+   "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add phuryn/pm-skills"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "product-management": {
+     "strength": 3
+    },
+    "project-management": {
+     "strength": 2
+    },
+    "requirements": {
+     "strength": 1
+    },
+    "ux-research": {
+     "strength": 1
+    },
+    "pricing-strategy": {
+     "strength": 1
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "*"
+    ]
+   },
+   "limitations": ""
+  },
+  "97": {
+   "id": "scientific-agent-skills",
+   "name": "Scientific Agent Skills",
+   "primary": "skill",
+   "secondary": [
+    "tool",
+    "api"
+   ],
+   "pricing": "free",
+   "purpose": "177 research skills: bioinformatics, chemistry, statistics, scientific databases, machine learning, literature review and scientific writing.",
+   "useCases": [
+    "Analyse omics data",
+    "search scientific databases",
+    "write a paper section"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add K-Dense-AI/scientific-agent-skills"
+   },
+   "runtimes": [
+    "python",
+    "uv"
+   ],
+   "apis": [],
+   "provides": {
+    "scientific-research": {
+     "strength": 3
+    },
+    "data-analysis": {
+     "strength": 3
+    },
+    "machine-learning": {
+     "strength": 2
+    },
+    "literature-review": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Skills use third-party Python packages with their own licences; some databases need a key."
+  },
+  "98": {
+   "id": "paperclip",
+   "name": "Paperclip",
+   "primary": "agent",
+   "secondary": [
+    "tool",
+    "skill"
+   ],
+   "pricing": "conditional",
+   "purpose": "Node server and dashboard that runs a team of AI agents like a company: goals, org chart, budgets, approvals and task history, with the agents you already use.",
+   "useCases": [
+    "Coordinate several agents",
+    "track agent cost and approvals"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npx paperclipai@latest onboard --yes"
+   },
+   "runtimes": [
+    "node24"
+   ],
+   "apis": [
+    {
+     "env": "ANTHROPIC_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    },
+    {
+     "env": "OPENAI_API_KEY",
+     "provider": "LLM provider",
+     "required": false
+    }
+   ],
+   "provides": {
+    "agent-orchestration": {
+     "strength": 3
+    }
+   },
+   "preservation": {
+    "mode": "definition",
+    "include": [
+     "docs",
+     "skills"
+    ]
+   },
+   "limitations": "Needs Node 24.11+ and agent subscriptions or keys. The cloud version is a waitlist."
+  }
+ }
+}

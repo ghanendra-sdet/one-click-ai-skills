@@ -1,0 +1,92 @@
+{
+  "id": "ryze-seo-skills",
+  "number": 61,
+  "name": "Ryze Open SEO Skills",
+  "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+  "primary": "skill",
+  "secondary": [
+    "mcp",
+    "api"
+  ],
+  "purpose": "Eight SEO and AI-search skills that work from Search Console exports, or from live Search Console and Analytics data through Ryze's hosted connector.",
+  "useCases": [
+    "Prioritise fixes from Search Console data",
+    "compare rankings between periods"
+  ],
+  "provides": {
+    "seo-audit": {
+      "strength": 2
+    },
+    "ai-visibility": {
+      "strength": 1
+    },
+    "keyword-research": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "mcp",
+    "command": "claude mcp add ryze --transport http https://connector.get-ryze.ai/mcp"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [
+    {
+      "name": "ryze",
+      "transport": "http",
+      "url": "https://connector.get-ryze.ai/mcp",
+      "auth": "oauth",
+      "paid": true
+    }
+  ],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "8a417253da24e8378b609f71fd68411e42d7da7f",
+    "headDate": "2026-12-03T00:15:52Z",
+    "latestRelease": null,
+    "language": "Shell",
+    "checkedAt": "2026-12-21T19:23:02.966Z"
+  },
+  "evidence": {
+    "files": 34,
+    "treeTruncated": false,
+    "skillFiles": 8,
+    "skillFolders": {
+      "skills": 8
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Live data needs an active Ryze plan or trial. The skills work on exported files without it."
+}

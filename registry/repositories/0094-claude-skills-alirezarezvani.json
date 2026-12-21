@@ -1,0 +1,120 @@
+{
+  "id": "claude-skills-alirezarezvani",
+  "number": 94,
+  "name": "Claude Skills (Reza Rezvani)",
+  "url": "https://github.com/alirezarezvani/claude-skills",
+  "primary": "skill",
+  "secondary": [
+    "agent",
+    "plugin"
+  ],
+  "purpose": "Several hundred skills for engineering, product, marketing, compliance, finance and executive work, with published trigger tests.",
+  "useCases": [
+    "Role-based expertise",
+    "regulatory and quality documents",
+    "executive planning"
+  ],
+  "provides": {
+    "compliance": {
+      "strength": 3
+    },
+    "corporate-operations": {
+      "strength": 2
+    },
+    "product-management": {
+      "strength": 1
+    },
+    "project-management": {
+      "strength": 2
+    },
+    "security-audit": {
+      "strength": 1
+    },
+    "system-design": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add alirezarezvani/claude-skills"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "marketing-skill/skills",
+      "engineering/skills",
+      "engineering-team/skills",
+      "c-level-advisor/skills",
+      "ra-qm-team/skills",
+      "product-team/skills",
+      "project-management/skills",
+      "compliance-os/skills",
+      "commercial/skills",
+      "business-operations/skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "alirezarezvani/claude-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+    "headDate": "2026-12-03T05:15:42Z",
+    "latestRelease": {
+      "tag": "v2.14.20",
+      "publishedAt": "2026-12-03T05:15:55Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:16.475Z"
+  },
+  "evidence": {
+    "files": 5744,
+    "treeTruncated": false,
+    "skillFiles": 502,
+    "skillFolders": {
+      ".gemini/skills": 67,
+      "marketing-skill/skills": 51,
+      "engineering/skills": 47,
+      "engineering-team/skills": 35,
+      "c-level-advisor/skills": 34,
+      "ra-qm-team/skills": 23,
+      "c-level-agents/skills": 22,
+      "product-team/skills": 14,
+      "engineering-team/playwright-pro/skills": 10,
+      "compliance-os/skills": 9,
+      "project-management/skills": 9,
+      "commercial/skills": 8
+    },
+    "commandFiles": 198,
+    "agentFiles": 105,
+    "manifests": [
+      "pyproject.toml",
+      ".mcp.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}

@@ -1,0 +1,70 @@
+{
+  "id": "awesome-agent-skills",
+  "number": 90,
+  "name": "Awesome Agent Skills",
+  "url": "https://github.com/heilcheng/awesome-agent-skills",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Beginner-friendly directory of agent skills with an explanation of what skills are and how to install them in each agent.",
+  "useCases": [
+    "Learn what agent skills are",
+    "pick a first skill"
+  ],
+  "provides": {
+    "skill-discovery": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list or https://agent-skill.co"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "README.md"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "heilcheng/awesome-agent-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "e683b1a8632cf7b30642161528c27d74ef63c973",
+    "headDate": "2026-11-24T15:33:43Z",
+    "latestRelease": null,
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:15.295Z"
+  },
+  "evidence": {
+    "files": 76,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": ""
+}

@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "snapshots/<id>/state.json on the user's machine",
+  "type": "object",
+  "required": [
+    "current",
+    "history"
+  ],
+  "properties": {
+    "current": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "sha",
+          "at",
+          "action"
+        ],
+        "properties": {
+          "sha": {
+            "type": "string"
+          },
+          "at": {
+            "type": "string"
+          },
+          "action": {
+            "enum": [
+              "synced",
+              "rolled-back"
+            ]
+          },
+          "release": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

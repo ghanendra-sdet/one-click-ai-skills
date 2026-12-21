@@ -1,0 +1,95 @@
+{
+  "id": "claude-bughunter",
+  "number": 12,
+  "name": "Claude BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Bundle of 88 bug-bounty and external red-team skills built from cited public vulnerability reports, with engagement scaffolding and Burp MCP integration.",
+  "useCases": [
+    "Bug-bounty research within scope",
+    "authorised web application testing"
+  ],
+  "provides": {
+    "penetration-testing": {
+      "strength": 3
+    },
+    "security-audit": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add elementalsouls/Claude-BugHunter"
+  },
+  "runtimes": [
+    "claude",
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "HACKERONE_API_TOKEN",
+      "provider": "HackerOne",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "LICENSE-CONTENT",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "elementalsouls/Claude-BugHunter",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "f2fbee552cee50e7154e843220fed447db42cd98",
+    "headDate": "2026-12-21T04:29:51Z",
+    "latestRelease": {
+      "tag": "v2.1.1",
+      "publishedAt": "2026-12-15T23:46:22Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:36.849Z"
+  },
+  "evidence": {
+    "files": 481,
+    "treeTruncated": false,
+    "skillFiles": 88,
+    "skillFolders": {
+      "skills": 88
+    },
+    "commandFiles": 17,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Offensive content: use only on targets where you have permission. Skill bodies are not copied by default. Some content has a separate content licence."
+}

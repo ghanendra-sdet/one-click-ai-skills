@@ -1,0 +1,94 @@
+{
+  "id": "crawl4ai",
+  "number": 19,
+  "name": "Crawl4AI",
+  "url": "https://github.com/unclecode/crawl4ai",
+  "primary": "tool",
+  "secondary": [
+    "api"
+  ],
+  "purpose": "Open-source crawler that turns web pages into clean Markdown or structured JSON for RAG pipelines, run locally with Python or Docker.",
+  "useCases": [
+    "Convert a site to Markdown for an LLM",
+    "structured extraction from many pages"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "pip install -U crawl4ai"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "CRAWL4AI_KEY",
+      "provider": "Crawl4AI Cloud",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "unclecode/crawl4ai",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "67b33bd827ca110c171d1e28100c26c03de0946f",
+    "headDate": "2026-12-14T10:19:53Z",
+    "latestRelease": {
+      "tag": "v0.9.6",
+      "publishedAt": "2026-11-20T09:46:52Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:40.574Z"
+  },
+  "evidence": {
+    "files": 1007,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 1,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      "requirements.txt",
+      "Dockerfile",
+      "docker-compose.yml",
+      ".env.example"
+    ]
+  },
+  "limitations": "The library is free and local; Crawl4AI Cloud is a separate credit-based service."
+}

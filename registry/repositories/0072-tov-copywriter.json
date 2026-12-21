@@ -1,0 +1,68 @@
+{
+  "id": "tov-copywriter",
+  "number": 72,
+  "name": "TOV Copywriter",
+  "url": "https://github.com/visualife/copywriter",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Marketing-copy skill with tone-of-voice settings and a ban on invented statistics, reviews or guarantees.",
+  "useCases": [
+    "Rewrite flat marketing copy",
+    "keep a brand tone"
+  ],
+  "provides": {
+    "copywriting": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "NONE",
+    "basis": "none",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "No licence found, so all rights are reserved by the author",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "visualife/copywriter",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "cdaae08474093f730b37c6a91ffc550d8a94648e",
+    "headDate": "2026-11-04T03:07:13Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:07.613Z"
+  },
+  "evidence": {
+    "files": 5,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "No licence in the repository, so it is linked, not copied."
+}

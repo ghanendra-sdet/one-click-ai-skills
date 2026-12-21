@@ -1,0 +1,80 @@
+{
+  "id": "spider",
+  "number": 24,
+  "name": "Spider",
+  "url": "https://github.com/spider-rs/spider",
+  "primary": "tool",
+  "secondary": [
+    "mcp",
+    "api"
+  ],
+  "purpose": "Very fast concurrent web crawler and scraper written in Rust, with optional headless Chrome rendering, a CLI, and Node and Python bindings.",
+  "useCases": [
+    "Crawl very large sites",
+    "list every URL of a site"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "cargo install spider_cli"
+  },
+  "runtimes": [
+    "rust"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "spider-rs/spider",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "5fd7f5de545f91b49e18d18fee5006f962cac11f",
+    "headDate": "2026-12-20T17:34:31Z",
+    "latestRelease": {
+      "tag": "v2.54.10",
+      "publishedAt": "2026-12-13T12:04:33Z"
+    },
+    "language": "Rust",
+    "checkedAt": "2026-12-21T19:22:43.322Z"
+  },
+  "evidence": {
+    "files": 353,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "Cargo.toml"
+    ]
+  },
+  "limitations": "Needs a Rust toolchain unless you use the Python or Node binding. The Spider cloud API is separate and paid."
+}

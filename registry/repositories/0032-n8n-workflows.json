@@ -1,0 +1,82 @@
+{
+  "id": "n8n-workflows",
+  "number": 32,
+  "name": "n8n Workflows",
+  "url": "https://github.com/zie619/n8n-workflows",
+  "primary": "plugin",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Searchable collection of about two thousand ready n8n automation workflows (JSON), with a local browsing app.",
+  "useCases": [
+    "Find a starting n8n workflow",
+    "automate a process between SaaS tools"
+  ],
+  "provides": {
+    "workflow-automation": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Search https://zie619.github.io/n8n-workflows"
+  },
+  "runtimes": [
+    "n8n"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Zie619/n8n-workflows",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "94007c1445d9258a7da116646b79473e7c7c3282",
+    "headDate": "2026-06-24T14:16:03Z",
+    "latestRelease": {
+      "tag": "dmca-compliance-2025-08-14",
+      "publishedAt": "2025-08-14T08:22:52Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:46.725Z"
+  },
+  "evidence": {
+    "files": 2178,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "requirements.txt",
+      "Dockerfile",
+      "docker-compose.yml",
+      ".env.example"
+    ]
+  },
+  "limitations": "You need your own n8n instance and credentials for each connected app. The project had a DMCA clean-up, so check a workflow's origin. Workflow files are not copied by default."
+}

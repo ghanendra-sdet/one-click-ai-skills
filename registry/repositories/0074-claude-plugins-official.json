@@ -1,0 +1,103 @@
+{
+  "id": "claude-plugins-official",
+  "number": 74,
+  "name": "Claude Plugins Official",
+  "url": "https://github.com/anthropics/claude-plugins-official",
+  "primary": "plugin",
+  "secondary": [
+    "skill",
+    "mcp",
+    "agent"
+  ],
+  "purpose": "Anthropic's own Claude Code plugins, including code review, security guidance, feature development, plugin and MCP-server development, and language servers.",
+  "useCases": [
+    "Add an official Claude Code plugin",
+    "learn to build a plugin"
+  ],
+  "provides": {
+    "skill-authoring": {
+      "strength": 2
+    },
+    "mcp-building": {
+      "strength": 2
+    },
+    "code-review": {
+      "strength": 1
+    },
+    "security-audit": {
+      "strength": 1
+    },
+    "skill-discovery": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin install <name>@claude-plugins-official"
+  },
+  "runtimes": [
+    "claude"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "plugins"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "anthropics/claude-plugins-official",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "c9308d8f85c0dd11919e9c9620743e5246980241",
+    "headDate": "2026-12-18T20:29:08Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:08.672Z"
+  },
+  "evidence": {
+    "files": 976,
+    "treeTruncated": false,
+    "skillFiles": 62,
+    "skillFolders": {
+      "plugins/claude-for-manufacturing/skills": 17,
+      "plugins/champion-kit/skills": 7,
+      "plugins/plugin-dev/skills": 7,
+      "plugins/claude-security/skills": 6,
+      "plugins/mcp-server-dev/skills": 3,
+      "external_plugins/discord/skills": 2,
+      "external_plugins/imessage/skills": 2,
+      "external_plugins/telegram/skills": 2,
+      "plugins/cwc-makers/skills": 2,
+      "plugins/example-plugin/skills": 2,
+      "plugins/math-proof/skills": 2,
+      "plugins/claude-code-setup/skills": 1
+    },
+    "commandFiles": 33,
+    "agentFiles": 48,
+    "manifests": [
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Third-party entries are being removed from its marketplace file. External plugins there keep their own terms."
+}

@@ -20,6 +20,8 @@ That's all. It installs every skill repo listed in [`registry.json`](registry.js
 | "update my skills" | `npx -y github:ghanendra-sdet/one-click-ai-skills check`, ask the user, then `install --yes` |
 | "what skills do I have" | `npx -y github:ghanendra-sdet/one-click-ai-skills list` and show the output as-is |
 | "what other tools are there" | `npx -y github:ghanendra-sdet/one-click-ai-skills extras` and show the output |
+| "which skill or tool fits this task" | `npx -y github:ghanendra-sdet/one-click-ai-skills route "<their request>"` and follow the plan |
+| "keep everything available offline" | `npx -y github:ghanendra-sdet/one-click-ai-skills setup` |
 | "remove everything" | `npx -y github:ghanendra-sdet/one-click-ai-skills uninstall --all` |
 
 ## On later tasks
@@ -28,4 +30,6 @@ The global rules file (`CLAUDE.md` / `AGENTS.md` / `GEMINI.md`) now contains a r
 
 ## Editing the registry (maintainers)
 
-Change `registry.json` only, then run `npm run validate:remote` and `npm run docs`. `skillPaths` must point at user-facing skills, not the upstream repo's own maintainer skills.
+For the one-click list, change `registry.json` only, then run `npm run validate:remote` and `npm run docs`. `skillPaths` must point at user-facing skills, not the upstream repo's own maintainer skills.
+
+For the 98 source records, edit `inventory/curation.json` or `registry/capabilities.json`, never the generated files in `registry/repositories/`. Then run `npm run records`, `npm run docs`, `npm test` and `npm run eval`.

@@ -1,0 +1,107 @@
+{
+  "id": "ui-ux-pro-max",
+  "number": 41,
+  "name": "UI UX Pro Max",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Searchable design database (styles, palettes, font pairs, layouts, chart types) with a generator that proposes a full design system for a product type.",
+  "useCases": [
+    "Choose colours and fonts",
+    "create a design system",
+    "design a dashboard"
+  ],
+  "provides": {
+    "ui-design": {
+      "strength": 3,
+      "skills": [
+        "ui-ux-pro-max"
+      ]
+    },
+    "design-system": {
+      "strength": 3,
+      "skills": [
+        "design-system",
+        "ui-ux-pro-max"
+      ]
+    },
+    "brand": {
+      "strength": 2,
+      "skills": [
+        "brand",
+        "banner-design"
+      ]
+    },
+    "presentation": {
+      "strength": 1,
+      "skills": [
+        "slides"
+      ]
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      ".claude/skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14",
+    "headDate": "2026-12-21T19:05:57Z",
+    "latestRelease": {
+      "tag": "v2.15.0",
+      "publishedAt": "2026-08-13T17:10:40Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:51.455Z"
+  },
+  "evidence": {
+    "files": 813,
+    "treeTruncated": false,
+    "skillFiles": 13,
+    "skillFolders": {
+      ".claude/skills": 7,
+      "cli/assets/skills": 6
+    },
+    "commandFiles": 2,
+    "agentFiles": 1,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}

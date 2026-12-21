@@ -1,0 +1,129 @@
+{
+  "id": "mattpocock-skills",
+  "number": 11,
+  "name": "Matt Pocock Skills",
+  "url": "https://github.com/mattpocock/skills",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "Small, composable engineering skills used daily by their author: interviewing for requirements, writing specs and tickets, TDD, diagnosing bugs, codebase design, code review and handoff.",
+  "useCases": [
+    "Turn a vague idea into a spec",
+    "test-driven development",
+    "improve module design"
+  ],
+  "provides": {
+    "requirements": {
+      "strength": 3,
+      "skills": [
+        "grill-me",
+        "to-spec",
+        "to-tickets"
+      ]
+    },
+    "code-review": {
+      "strength": 2,
+      "skills": [
+        "code-review"
+      ]
+    },
+    "debugging": {
+      "strength": 2,
+      "skills": [
+        "diagnosing-bugs"
+      ]
+    },
+    "unit-testing": {
+      "strength": 2,
+      "skills": [
+        "tdd"
+      ]
+    },
+    "refactoring": {
+      "strength": 2,
+      "skills": [
+        "improve-codebase-architecture",
+        "codebase-design"
+      ]
+    },
+    "session-handoff": {
+      "strength": 2,
+      "skills": [
+        "handoff"
+      ]
+    },
+    "project-planning": {
+      "strength": 1,
+      "skills": [
+        "to-tickets"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills@latest add mattpocock/skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "mattpocock/skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+    "headDate": "2026-12-19T08:54:59Z",
+    "latestRelease": {
+      "tag": "v1.3.2",
+      "publishedAt": "2026-10-29T10:27:41Z"
+    },
+    "language": "Shell",
+    "checkedAt": "2026-12-21T19:22:36.645Z"
+  },
+  "evidence": {
+    "files": 240,
+    "treeTruncated": false,
+    "skillFiles": 39,
+    "skillFolders": {
+      "skills/engineering": 20,
+      "skills/in-progress": 9,
+      "skills/productivity": 7,
+      "skills/misc": 3
+    },
+    "commandFiles": 0,
+    "agentFiles": 1,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Some skills live in an in-progress folder upstream and may change."
+}

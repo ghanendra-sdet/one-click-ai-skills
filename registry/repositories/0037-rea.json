@@ -1,0 +1,98 @@
+{
+  "id": "rea",
+  "number": 37,
+  "name": "REA: Reverse Engineer Anything",
+  "url": "https://github.com/morluto/rea",
+  "primary": "tool",
+  "secondary": [
+    "skill",
+    "mcp"
+  ],
+  "purpose": "Lets an agent inspect native, managed, Electron and JavaScript applications, explain how a feature works with evidence, and rebuild it for your project.",
+  "useCases": [
+    "Understand a compiled app's feature",
+    "inspect an Electron app"
+  ],
+  "provides": {
+    "reverse-engineering": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npx -y rea-agents@latest setup"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [
+    {
+      "name": "rea",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "rea-agents@latest",
+        "mcp"
+      ]
+    }
+  ],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      ".agents/skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "morluto/rea",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "88745e4dd54df7b07c332276ab7e1eff9084b17a",
+    "headDate": "2026-12-21T19:15:03Z",
+    "latestRelease": {
+      "tag": "rea-agents-7.2.0",
+      "publishedAt": "2026-12-17T01:59:40Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:49.702Z"
+  },
+  "evidence": {
+    "files": 11113,
+    "treeTruncated": false,
+    "skillFiles": 8,
+    "skillFolders": {
+      ".agents/skills": 7,
+      ".cursor-plugin/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json",
+      "server.json"
+    ]
+  },
+  "limitations": "Analyse only software you are allowed to inspect. Some targets need extra tools such as a disassembler."
+}

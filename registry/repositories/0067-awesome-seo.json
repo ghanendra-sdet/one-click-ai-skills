@@ -1,0 +1,71 @@
+{
+  "id": "awesome-seo",
+  "number": 67,
+  "name": "Awesome SEO",
+  "url": "https://github.com/i365dev/awesome-seo",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Short curated reference list of SEO guides, tools and official documentation for site owners.",
+  "useCases": [
+    "Find an official SEO source",
+    "learn SEO basics"
+  ],
+  "provides": {
+    "seo-reference": {
+      "strength": 3
+    },
+    "learning-roadmap": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "i365dev/awesome-seo",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "475199f37393be50ce735aba109d0d817f31afd0",
+    "headDate": "2026-12-12T02:37:21Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:05.704Z"
+  },
+  "evidence": {
+    "files": 8,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": ""
+}

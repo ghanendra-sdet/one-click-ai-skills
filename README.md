@@ -2,7 +2,7 @@
 
 [![Registry check](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml/badge.svg)](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml)
 
-**Install 108 hand-picked AI skills from 17 top repos, for every AI tool on your computer, in one step.**
+**Install 110 hand-picked AI skills from 17 top repos, for every AI tool on your computer, in one step.**
 
 ## Install
 
@@ -28,14 +28,98 @@ When it finishes, restart your AI tool and type **`/my-skills`** to see everythi
 
 ---
 
+## How to use it, step by step
+
+**Step 1. Check that you have Git and Node.js 18 or newer.** Open a terminal and run:
+
+```bash
+git --version
+node --version
+```
+
+If one is missing, install it from [git-scm.com](https://git-scm.com/downloads) or [nodejs.org](https://nodejs.org).
+
+**Step 2. Install.** This takes about two minutes and asks no questions:
+
+```bash
+npx -y github:ghanendra-sdet/one-click-ai-skills
+```
+
+**Step 3. Restart your AI tool.** Most tools only look for new skills when they start.
+
+**Step 4. Check that it worked.** Type `/my-skills` in Claude Code, Codex or Gemini CLI. In any other tool, ask *"what skills do I have?"*
+
+**Step 5. Ask for what you want, in your own words.** You don't need to know any skill names:
+
+| You want | Type this in your AI tool |
+|---|---|
+| Better writing | *Make this text sound human: …* |
+| Website visibility | *Audit the SEO of https://example.com* |
+| A diagram | *Create an architecture diagram of this project* |
+| A post | *Write a LinkedIn post about …* |
+| A video script | *Write a YouTube script about …* |
+| Better design | *Improve the look of this page* |
+
+If your AI tool doesn't pick a skill by itself, name it: *"Use the humanizer skill on this text."* If you don't know which one fits, say: *"Use the one-click-router skill to find the right skill for this."*
+
+**Step 6 (optional). Get the short command.** It makes everything else easier to type:
+
+```bash
+npm install -g github:ghanendra-sdet/one-click-ai-skills
+```
+
+| To do this | Run |
+|---|---|
+| Find the right skill or tool for a task | `oneclick route "your task"` |
+| See your installed skills | `oneclick list` |
+| Look for updates | `oneclick check` |
+| Install updates (it asks before replacing) | `oneclick install` |
+| Keep local copies of the sources, about 400 MB | `oneclick setup` |
+| Find out what is wrong | `oneclick doctor` |
+| Remove everything it added | `oneclick uninstall --all` |
+
+Something not working? See [Troubleshooting](#troubleshooting). For more commands, see the [guide](docs/guide.md).
+
+## Say what you want, get the right skill
+
+You don't have to remember which repo does what. A registry of **98 reviewed sources** and a small router pick for you:
+
+```bash
+one-click-ai-skills route "Create a complete architecture diagram of this project"
+```
+
+```text
+Plan (confidence 0.95)
+
+1. code-graph [understand]: Map relationships between modules, functions, services and dependencies of a repository
+   Use graphify (tool, freemium): already installed
+   Check: Spot-check edges against real imports
+
+2. diagram-design [do]: Draw architecture, sequence, flow, process or entity diagrams
+   Use diagram-design (skill, free): local copy ready
+   Check: Every box and arrow matches something real; the file opens and is readable
+```
+
+(Shortened: the real output also lists the files to read and related skills.)
+
+The installer adds a `one-click-router` skill to your AI tools, so they can do this themselves. It looks at your project, prefers free and already installed options, tells you what is missing, and asks before anything that costs money or leaves your computer.
+
+To also keep local copies of the sources whose licence allows it (about 400 MB), so they keep working if a repo disappears:
+
+```bash
+one-click-ai-skills setup
+```
+
+[Guide](docs/guide.md) · [All 98 sources](docs/inventory/all-98-repositories.md) · [Capabilities](docs/inventory/capabilities.md) · [Architecture](docs/architecture.md) · [Security](docs/security.md)
+
 ## What it does
 
 | | |
 |---|---|
 | **Curated registry** | [`registry.json`](registry.json) lists popular, useful repos. Each entry has a unique `id`, a **type**, **tags** and **trigger phrases** that tell an AI what the repo is for. Browse it in [docs/REGISTRY.md](docs/REGISTRY.md). |
-| **Global install** | Skills are copied into each AI tool's *global* skills folder (`~/.claude/skills`, `~/.codex/skills`, `~/.gemini/skills`, `~/.agents/skills`), not into a single project. |
+| **Global install** | Skills are copied into each AI tool's *global* skills folder (`~/.claude/skills`, `~/.codex/skills`, `~/.gemini/skills`, `~/.copilot/skills`, `~/.agents/skills`), not into a single project. |
 | **Skip / update** | Already up to date? Skipped. A newer commit upstream? It **asks first** (`new version found (a1b2c3d → e4f5a6b). Install it and remove the old one?`), then replaces the old copy and removes skills the repo no longer ships. |
-| **Respects what you already have** | Skills you already installed are kept as they are (use `--replace-existing` to swap them). |
+| **Respects what you already have** | Skills you already installed are kept as they are (use `--replace-existing` to swap them). Skills you edited after installing are kept too. |
 | **Auto-routing** | Adds a small, clearly marked block to `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md` and `~/.gemini/GEMINI.md` listing every entry's triggers. When you start an SEO task, the AI sees which SEO skills are installed and uses them. If one is missing, it offers to install it. |
 | **`/my-skills` everywhere** | Adds a `/my-skills` command to every AI tool. Type it in Claude Code, Codex or Gemini CLI to see every installed skill on the machine, grouped by the repo it came from. |
 | **Never breaks halfway** | Downloads 6 repos at a time and retries network errors. One bad repo doesn't stop the rest, and running it again continues where it stopped. |
@@ -115,15 +199,18 @@ one-click-ai-skills extras                      # other useful tools and how to 
 one-click-ai-skills list --search seo           # only matching skills (--json for scripts)
 one-click-ai-skills check                       # which installed skills have updates
 one-click-ai-skills status                      # every entry and its install state
-one-click-ai-skills route "audit my site's SEO" # which entries match a task, and how to use them
+one-click-ai-skills route "audit my site's SEO" # a short plan: which skills and tools, what is missing, how to check
+one-click-ai-skills search "accessibility"      # search capabilities and sources
+one-click-ai-skills sources check               # newer versions of the 98 sources
+one-click-ai-skills doctor                      # check registry, local copies, agents and programs
 one-click-ai-skills uninstall humanizer         # remove one entry
 one-click-ai-skills uninstall --all             # remove everything it added (your own skills stay)
 one-click-ai-skills --version                   # print the version you're running
 ```
 
-Run any of these with `npx github:ghanendra-sdet/one-click-ai-skills <command>`, or clone the repo and use `node bin/one-click-ai-skills.mjs <command>`.
+Run any of these with `npx github:ghanendra-sdet/one-click-ai-skills <command>`, install it once with `npm install -g github:ghanendra-sdet/one-click-ai-skills` (this also gives you the shorter name `oneclick`), or clone the repo and use `node bin/one-click-ai-skills.mjs <command>`.
 
-**Options:** `--with-tools` · `--replace-existing` · `--tag a,b` · `--only id,id` · `--type skill,cli` · `--providers claude,codex,gemini,agents` (default: whichever of `~/.claude`, `~/.codex`, `~/.gemini`, `~/.agents` exist) · `--yes` · `--dry-run` · `--no-routing`
+**Options:** `--with-tools` · `--replace-existing` · `--tag a,b` · `--only id,id` · `--type skill,cli` · `--providers claude,codex,gemini,copilot,cursor,windsurf,agents` (default: those whose folder exists) · `--yes` · `--dry-run` · `--no-routing`
 
 ## See your installed skills
 
@@ -163,17 +250,20 @@ No AI tool lets an outside repo *force* it to use something, so one-click-ai-ski
 1. **Skill descriptions.** Claude Code, Codex and other tools that read `SKILL.md` pick a skill when your request matches its description. This is the main mechanism and works well.
 2. **Global rules files.** The routing block in `CLAUDE.md` / `AGENTS.md` / `GEMINI.md` tells the AI to check the trigger list before each task and use, or offer to install, the matching entry.
 
-Together they make it reliable in Claude Code and best-effort in other tools.
+3. **The router skill.** `one-click-router` lets the AI ask which of the 98 sources fits. The router matches wording: on 40 casually worded test requests that were not used to tune it, its first choice was right 33 times. The skill therefore tells the AI to check the choice and correct it when needed.
+
+How well this works depends on the AI tool deciding to use the skills.
 
 ## Requirements
 
-- git, plus Node.js 18+ (the installer tells you how to get either if missing)
+- git (2.29 or newer for local copies), plus Node.js 18+ (the installer tells you how to get either if missing)
 - macOS or Linux. Windows: the `npx` command should work but hasn't been tested yet; WSL works.
 
 ## State and privacy
 
-- Cloned repos, the lock file (installed versions) and logs live in `~/.one-click-ai-skills/` (override with `ONE_CLICK_AI_SKILLS_HOME`).
+- Cloned repos, local copies of sources, the lock file (installed versions) and backups live in `~/.one-click-ai-skills/` (override with `ONE_CLICK_AI_SKILLS_HOME`).
 - Each installed skill folder gets a small `.one-click-ai-skills.json` marker so one-click-ai-skills only ever updates or removes its own copies.
+- `uninstall --all` removes that folder except `backups/`, which may hold your own edited versions.
 - **Private additions:** put extra entries (e.g. your private repos) in `~/.one-click-ai-skills/registry.local.json` using the same shape as `registry.json`: `{ "entries": [ … ] }`. It is merged in at runtime and never committed.
 
 ## Troubleshooting
@@ -197,7 +287,7 @@ Still stuck? [Open an issue](https://github.com/ghanendra-sdet/one-click-ai-skil
 2. `npm run validate:remote`, then `npm run docs`
 3. Open a pull request. The **Registry check** workflow verifies every repo is reachable, the docs are in sync, and a full install works. It also runs every Monday, so a linked repo that disappears or moves its skills is caught early.
 
-Only list repos with a clear license, and link to the original. one-click-ai-skills always installs from the source repo and never vendors copies.
+Only list repos with a clear license, and link to the original. one-click-ai-skills always installs from the source repo and never puts copies in this repo.
 
 Know a great repo but don't want to edit JSON? [Suggest it in an issue](https://github.com/ghanendra-sdet/one-click-ai-skills/issues/new?template=suggest-a-repo.yml). Full details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 

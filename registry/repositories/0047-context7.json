@@ -1,0 +1,107 @@
+{
+  "id": "context7",
+  "number": 47,
+  "name": "Context7",
+  "url": "https://github.com/upstash/context7",
+  "primary": "mcp",
+  "secondary": [
+    "tool",
+    "api",
+    "skill"
+  ],
+  "purpose": "Fetches current, version-specific library documentation and code examples into the agent's context, through an MCP server or CLI.",
+  "useCases": [
+    "Use the right API of a fast-moving library",
+    "avoid outdated code examples"
+  ],
+  "provides": {
+    "library-docs": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "mcp",
+    "command": "npx ctx7 setup"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "CONTEXT7_API_KEY",
+      "provider": "Context7",
+      "required": false
+    }
+  ],
+  "mcpServers": [
+    {
+      "name": "context7",
+      "transport": "http",
+      "url": "https://mcp.context7.com/mcp"
+    }
+  ],
+  "pricing": "freemium",
+  "offline": "no",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "upstash/context7",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "40454194c400cbd1b67711362ba0e756ce74aae4",
+    "headDate": "2026-12-21T15:19:32Z",
+    "latestRelease": {
+      "tag": "@upstash/context7-mcp@4.9.15",
+      "publishedAt": "2026-12-18T13:26:49Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:55.321Z"
+  },
+  "evidence": {
+    "files": 673,
+    "treeTruncated": false,
+    "skillFiles": 10,
+    "skillFolders": {
+      "skills": 3,
+      "packages/opencode/skills": 1,
+      "packages/pi/skills": 1,
+      "plugins/agent-plugins/context7/skills": 1,
+      "plugins/antigravity/context7/skills": 1,
+      "plugins/codex/context7/skills": 1,
+      "plugins/copilot/context7/skills": 1,
+      "plugins/cursor/context7/skills": 1
+    },
+    "commandFiles": 1,
+    "agentFiles": 2,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/marketplace.json",
+      ".env.example",
+      "server.json"
+    ]
+  },
+  "limitations": "Hosted service: it cannot work offline. A free key raises the rate limit."
+}

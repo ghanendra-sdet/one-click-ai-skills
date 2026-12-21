@@ -1,0 +1,92 @@
+{
+  "id": "harness2",
+  "number": 5,
+  "name": "Harness²",
+  "url": "https://github.com/google-research/harness2",
+  "primary": "agent",
+  "secondary": [
+    "tool",
+    "knowledge"
+  ],
+  "purpose": "Google Research framework that improves an agent's prompts, tools and memory recursively (propose, probe, compose) while the model weights stay fixed.",
+  "useCases": [
+    "Experiment with agent harness optimisation",
+    "benchmark agent set-ups"
+  ],
+  "provides": {
+    "agent-harness": {
+      "strength": 3
+    },
+    "ai-agent-testing": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "source",
+    "command": "uv pip install -e ."
+  },
+  "runtimes": [
+    "python3.12",
+    "uv",
+    "linux"
+  ],
+  "apis": [
+    {
+      "env": "HARNESS2_CODEX_API_KEY",
+      "provider": "OpenAI Codex",
+      "required": false
+    },
+    {
+      "env": "HARNESS2_JUDGE_API_KEY",
+      "provider": "LLM judge",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "google-research/harness2",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6868817518876de8fd170c6a8354daca273b6191",
+    "headDate": "2026-11-02T02:17:27Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:31.898Z"
+  },
+  "evidence": {
+    "files": 140,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      ".env.example"
+    ]
+  },
+  "limitations": "Research code; upstream documents Linux and Python 3.12 only. Benchmarks need model credentials."
+}

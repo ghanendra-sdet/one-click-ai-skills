@@ -1,0 +1,81 @@
+{
+  "id": "hallmark",
+  "number": 39,
+  "name": "Hallmark",
+  "url": "https://github.com/nutlope/hallmark",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Design skill that builds web pages from fifty themes and checks the result in a real browser against patterns that look machine-made.",
+  "useCases": [
+    "Landing page that does not look AI-generated",
+    "audit a page's design"
+  ],
+  "provides": {
+    "ui-design": {
+      "strength": 3
+    },
+    "frontend-build": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add nutlope/hallmark -g"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Nutlope/hallmark",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "headDate": "2026-11-11T11:56:04Z",
+    "latestRelease": null,
+    "language": "CSS",
+    "checkedAt": "2026-12-21T19:22:50.775Z"
+  },
+  "evidence": {
+    "files": 860,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Browser checks need puppeteer-core and Chrome. Photos it links keep their own licences."
+}

@@ -1,0 +1,68 @@
+{
+  "id": "awesome-digital-marketing",
+  "number": 68,
+  "name": "Awesome Digital Marketing",
+  "url": "https://github.com/paulbradish/awesome-digital-marketing",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Curated list of digital-marketing guides, tools and services by discipline, from ABM to SEO.",
+  "useCases": [
+    "Compare marketing tools",
+    "find reading on a channel"
+  ],
+  "provides": {
+    "marketing-reference": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "CC0-1.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "CC0-1.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "paulbradish/awesome-digital-marketing",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "cd168faa6bf1a8800c08d377c78e92f6795fdc0f",
+    "headDate": "2024-07-29T15:44:32Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:05.805Z"
+  },
+  "evidence": {
+    "files": 7,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": ""
+}

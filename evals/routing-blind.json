@@ -1,0 +1,524 @@
+{
+ "description": "Written before the vocabulary was widened, run once afterwards. Casual wording. Not used for tuning.",
+ "cases": [
+  {
+   "id": "blind-01",
+   "domain": "architecture",
+   "request": "explain me the folder structure and what each part is doing",
+   "expectedIntent": [
+    "architecture-analysis",
+    "code-graph"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ]
+  },
+  {
+   "id": "blind-02",
+   "domain": "architecture",
+   "request": "i need a picture showing request going from browser to database",
+   "expectedIntent": [
+    "diagram-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "diagram-design"
+   ]
+  },
+  {
+   "id": "blind-03",
+   "domain": "architecture",
+   "request": "how do big companies handle so many payments without double charging",
+   "expectedIntent": [
+    "system-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "system-design-primer"
+   ]
+  },
+  {
+   "id": "blind-04",
+   "domain": "engineering",
+   "request": "button click does nothing after my last change",
+   "expectedIntent": [
+    "debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "addy-agent-skills",
+    "mattpocock-skills"
+   ]
+  },
+  {
+   "id": "blind-05",
+   "domain": "engineering",
+   "request": "same code is copy pasted in five places",
+   "expectedIntent": [
+    "refactoring",
+    "minimal-code"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mattpocock-skills",
+    "addy-agent-skills",
+    "ponytail"
+   ]
+  },
+  {
+   "id": "blind-06",
+   "domain": "engineering",
+   "request": "look over what my teammate wrote and tell me problems",
+   "expectedIntent": [
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "superpowers",
+    "compound-engineering"
+   ]
+  },
+  {
+   "id": "blind-07",
+   "domain": "engineering",
+   "request": "write jest tests for this helper",
+   "expectedIntent": [
+    "unit-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "qa-skills",
+    "mattpocock-skills",
+    "addy-agent-skills"
+   ]
+  },
+  {
+   "id": "blind-08",
+   "domain": "engineering",
+   "request": "deploy should happen by itself when i merge",
+   "expectedIntent": [
+    "ci-cd"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "blind-09",
+   "domain": "engineering",
+   "request": "which version of this react hook syntax is correct now",
+   "expectedIntent": [
+    "library-docs"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "context7"
+   ]
+  },
+  {
+   "id": "blind-10",
+   "domain": "qa",
+   "request": "automate login and add to cart in playwright",
+   "expectedIntent": [
+    "e2e-testing",
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "playwright-skill",
+    "playwright-mcp"
+   ]
+  },
+  {
+   "id": "blind-11",
+   "domain": "qa",
+   "request": "what all should i test before going live",
+   "expectedIntent": [
+    "test-strategy"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "blind-12",
+   "domain": "qa",
+   "request": "validate the json response of payout api",
+   "expectedIntent": [
+    "api-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "keploy"
+   ]
+  },
+  {
+   "id": "blind-13",
+   "domain": "qa",
+   "request": "app becomes slow when many people are using it",
+   "expectedIntent": [
+    "performance-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "addy-agent-skills"
+   ]
+  },
+  {
+   "id": "blind-14",
+   "domain": "qa",
+   "request": "blind people should be able to use my site",
+   "expectedIntent": [
+    "accessibility"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "addy-agent-skills",
+    "chrome-devtools-mcp"
+   ]
+  },
+  {
+   "id": "blind-15",
+   "domain": "qa",
+   "request": "need dummy customers and transactions for testing",
+   "expectedIntent": [
+    "test-data"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "blind-16",
+   "domain": "qa",
+   "request": "check the design did not change after css update",
+   "expectedIntent": [
+    "visual-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "blind-17",
+   "domain": "security",
+   "request": "can a hacker get into my admin panel",
+   "expectedIntent": [
+    "security-audit",
+    "penetration-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix",
+    "claude-bughunter"
+   ]
+  },
+  {
+   "id": "blind-18",
+   "domain": "security",
+   "request": "how does this exe work inside",
+   "expectedIntent": [
+    "reverse-engineering"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "rea"
+   ]
+  },
+  {
+   "id": "blind-19",
+   "domain": "browser",
+   "request": "collect phone numbers of dentists in bangalore",
+   "expectedIntent": [
+    "web-scraping",
+    "lead-generation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scrapling",
+    "crawl4ai",
+    "browser-act-skills",
+    "sellbird"
+   ]
+  },
+  {
+   "id": "blind-20",
+   "domain": "browser",
+   "request": "there are red errors in the browser console",
+   "expectedIntent": [
+    "browser-debugging",
+    "debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "chrome-devtools-mcp"
+   ]
+  },
+  {
+   "id": "blind-21",
+   "domain": "design",
+   "request": "home page is too plain, give it some life",
+   "expectedIntent": [
+    "ui-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "hallmark",
+    "impeccable",
+    "ui-ux-pro-max",
+    "taste-skill"
+   ]
+  },
+  {
+   "id": "blind-22",
+   "domain": "design",
+   "request": "talk to users and find what they struggle with",
+   "expectedIntent": [
+    "ux-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "awesome-ux-skills"
+   ]
+  },
+  {
+   "id": "blind-23",
+   "domain": "seo",
+   "request": "nobody finds my website on google",
+   "expectedIntent": [
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo",
+    "illyism-seo-skills"
+   ]
+  },
+  {
+   "id": "blind-24",
+   "domain": "seo",
+   "request": "when people ask chatgpt about testing courses my site should come",
+   "expectedIntent": [
+    "ai-visibility"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo"
+   ]
+  },
+  {
+   "id": "blind-25",
+   "domain": "marketing",
+   "request": "need a punchy one liner for my app",
+   "expectedIntent": [
+    "copywriting"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-copy",
+    "marketing-skills"
+   ]
+  },
+  {
+   "id": "blind-26",
+   "domain": "marketing",
+   "request": "visitors come but nobody signs up",
+   "expectedIntent": [
+    "conversion"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills"
+   ]
+  },
+  {
+   "id": "blind-27",
+   "domain": "marketing",
+   "request": "how much should i charge for this course",
+   "expectedIntent": [
+    "pricing-strategy"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills"
+   ]
+  },
+  {
+   "id": "blind-28",
+   "domain": "content",
+   "request": "this paragraph feels like chatgpt wrote it",
+   "expectedIntent": [
+    "humanize-text"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "humanizer"
+   ]
+  },
+  {
+   "id": "blind-29",
+   "domain": "content",
+   "request": "write an article on contract testing for my blog",
+   "expectedIntent": [
+    "blog-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-blog"
+   ]
+  },
+  {
+   "id": "blind-30",
+   "domain": "content",
+   "request": "too long didnt read, just tell me the gist",
+   "expectedIntent": [
+    "summarize"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "fabric"
+   ]
+  },
+  {
+   "id": "blind-31",
+   "domain": "documentation",
+   "request": "write steps so a new developer can run this project",
+   "expectedIntent": [
+    "technical-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "article-writing-skills"
+   ]
+  },
+  {
+   "id": "blind-32",
+   "domain": "documentation",
+   "request": "make slides for tomorrows demo",
+   "expectedIntent": [
+    "presentation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ]
+  },
+  {
+   "id": "blind-33",
+   "domain": "data",
+   "request": "i have 200 word files, need them as plain text",
+   "expectedIntent": [
+    "document-conversion"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "markitdown"
+   ]
+  },
+  {
+   "id": "blind-34",
+   "domain": "data",
+   "request": "predict which customers will leave",
+   "expectedIntent": [
+    "machine-learning",
+    "data-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "tensorflow",
+    "scientific-agent-skills"
+   ]
+  },
+  {
+   "id": "blind-35",
+   "domain": "product",
+   "request": "too many feature requests, what to do first",
+   "expectedIntent": [
+    "product-management"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "pm-skills"
+   ]
+  },
+  {
+   "id": "blind-36",
+   "domain": "career",
+   "request": "suggest openings for senior sdet in bengaluru",
+   "expectedIntent": [
+    "job-search"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "career-ops"
+   ]
+  },
+  {
+   "id": "blind-37",
+   "domain": "learning",
+   "request": "i have google interview in 2 months",
+   "expectedIntent": [
+    "interview-prep"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "coding-interview-university",
+    "system-design-primer"
+   ]
+  },
+  {
+   "id": "blind-38",
+   "domain": "free",
+   "request": "need a database but i dont want to pay",
+   "expectedIntent": [
+    "free-services"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "free-for-dev"
+   ]
+  },
+  {
+   "id": "blind-39",
+   "domain": "automation",
+   "request": "whenever a google form is filled send a message on whatsapp",
+   "expectedIntent": [
+    "workflow-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "n8n-workflows"
+   ]
+  },
+  {
+   "id": "blind-40",
+   "domain": "agents",
+   "request": "claude forgets everything after some time",
+   "expectedIntent": [
+    "context-saving",
+    "session-handoff"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "context-mode",
+    "caveman",
+    "mattpocock-skills"
+   ]
+  }
+ ]
+}

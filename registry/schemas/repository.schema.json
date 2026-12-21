@@ -1,0 +1,413 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "One audited source repository",
+  "type": "object",
+  "required": [
+    "id",
+    "number",
+    "name",
+    "url",
+    "primary",
+    "secondary",
+    "purpose",
+    "useCases",
+    "provides",
+    "install",
+    "runtimes",
+    "apis",
+    "mcpServers",
+    "pricing",
+    "offline",
+    "license",
+    "preservation",
+    "compatibility",
+    "upstream",
+    "evidence",
+    "limitations"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "number": {
+      "type": "integer"
+    },
+    "name": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://github\\.com/[\\w.-]+/[\\w.-]+$"
+    },
+    "primary": {
+      "enum": [
+        "skill",
+        "tool",
+        "agent",
+        "mcp",
+        "api",
+        "knowledge",
+        "plugin"
+      ]
+    },
+    "secondary": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "skill",
+          "tool",
+          "agent",
+          "mcp",
+          "api",
+          "knowledge",
+          "plugin"
+        ]
+      }
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 40
+    },
+    "useCases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 5
+      },
+      "minItems": 1
+    },
+    "provides": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "strength"
+        ],
+        "properties": {
+          "strength": {
+            "enum": [
+              1,
+              2,
+              3
+            ]
+          },
+          "skills": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "install": {
+      "type": "object",
+      "required": [
+        "kind",
+        "command"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "skill",
+            "plugin",
+            "tool",
+            "mcp",
+            "source",
+            "manual",
+            "reference"
+          ]
+        },
+        "command": {
+          "type": "string",
+          "minLength": 4
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtimes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "apis": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "env",
+          "provider",
+          "required"
+        ],
+        "properties": {
+          "env": {
+            "type": "string",
+            "pattern": "^[A-Z][A-Z0-9_]+$"
+          },
+          "provider": {
+            "type": "string"
+          },
+          "required": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "mcpServers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "transport"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "transport": {
+            "enum": [
+              "stdio",
+              "http"
+            ]
+          },
+          "command": {
+            "type": "string"
+          },
+          "args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "headers": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[A-Z][A-Z0-9_]+$"
+            }
+          },
+          "auth": {
+            "enum": [
+              "oauth"
+            ]
+          },
+          "paid": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "pricing": {
+      "enum": [
+        "free",
+        "freemium",
+        "conditional",
+        "paid-service"
+      ]
+    },
+    "offline": {
+      "enum": [
+        "yes",
+        "no",
+        "link-only"
+      ]
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "spdx",
+        "basis",
+        "files"
+      ],
+      "properties": {
+        "spdx": {
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "ok",
+            "per-folder",
+            "source-available",
+            "claimed-only",
+            "restricted",
+            "none",
+            "none-at-root"
+          ]
+        },
+        "note": {
+          "type": "string"
+        },
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "preservation": {
+      "type": "object",
+      "required": [
+        "tier",
+        "mode",
+        "eligible",
+        "reason",
+        "include"
+      ],
+      "properties": {
+        "tier": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "skills",
+            "source",
+            "definition",
+            "metadata"
+          ]
+        },
+        "eligible": {
+          "type": "boolean"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "include": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "perFolderLicence": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "compatibility": {
+      "type": "object",
+      "required": [
+        "skills",
+        "mcp",
+        "claudePlugin",
+        "geminiExtension"
+      ],
+      "properties": {
+        "skills": {
+          "enum": [
+            "SKILL.md",
+            "none"
+          ]
+        },
+        "mcp": {
+          "type": "boolean"
+        },
+        "claudePlugin": {
+          "type": "boolean"
+        },
+        "geminiExtension": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "upstream": {
+      "type": "object",
+      "required": [
+        "status",
+        "fullName",
+        "renamed",
+        "defaultBranch",
+        "headSha",
+        "headDate",
+        "latestRelease",
+        "language",
+        "checkedAt"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "active",
+            "archived",
+            "unavailable"
+          ]
+        },
+        "fullName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "renamed": {
+          "type": "boolean"
+        },
+        "defaultBranch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "headSha": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9a-f]{40}$"
+        },
+        "headDate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "latestRelease": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checkedAt": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object"
+    },
+    "limitations": {
+      "type": "string"
+    },
+    "curatedId": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

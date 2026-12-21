@@ -1,0 +1,88 @@
+{
+  "id": "gemini-skills",
+  "number": 9,
+  "name": "Gemini API Skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Google's skills that teach coding agents the current Gemini API and SDKs, including the Live API, embeddings and RAG, and media models.",
+  "useCases": [
+    "Build an app on the Gemini API",
+    "keep an agent current on Gemini SDK usage"
+  ],
+  "provides": {
+    "gemini-development": {
+      "strength": 3
+    },
+    "llm-app-development": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add google-gemini/gemini-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "GEMINI_API_KEY",
+      "provider": "Google Gemini",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "google-gemini/gemini-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "f4f25e3c8b55af599231b0a00f97dfd56d031cb2",
+    "headDate": "2026-12-18T16:38:38Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:35.970Z"
+  },
+  "evidence": {
+    "files": 22,
+    "treeTruncated": false,
+    "skillFiles": 6,
+    "skillFolders": {
+      "skills": 6
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "The skills are free text; running the code they produce needs a Gemini API key."
+}

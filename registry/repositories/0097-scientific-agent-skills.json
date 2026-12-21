@@ -1,0 +1,93 @@
+{
+  "id": "scientific-agent-skills",
+  "number": 97,
+  "name": "Scientific Agent Skills",
+  "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "primary": "skill",
+  "secondary": [
+    "tool",
+    "api"
+  ],
+  "purpose": "177 research skills: bioinformatics, chemistry, statistics, scientific databases, machine learning, literature review and scientific writing.",
+  "useCases": [
+    "Analyse omics data",
+    "search scientific databases",
+    "write a paper section"
+  ],
+  "provides": {
+    "scientific-research": {
+      "strength": 3
+    },
+    "data-analysis": {
+      "strength": 3
+    },
+    "machine-learning": {
+      "strength": 2
+    },
+    "literature-review": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add K-Dense-AI/scientific-agent-skills"
+  },
+  "runtimes": [
+    "python",
+    "uv"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "K-Dense-AI/scientific-agent-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+    "headDate": "2026-12-21T09:16:33Z",
+    "latestRelease": {
+      "tag": "v2.72.0",
+      "publishedAt": "2026-10-01T22:42:08Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:18.730Z"
+  },
+  "evidence": {
+    "files": 2780,
+    "treeTruncated": false,
+    "skillFiles": 177,
+    "skillFolders": {
+      "skills": 177
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml"
+    ]
+  },
+  "limitations": "Skills use third-party Python packages with their own licences; some databases need a key."
+}

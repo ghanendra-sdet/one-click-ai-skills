@@ -1,0 +1,29 @@
+{
+ "description": "Requests no registered capability covers. The router must say so instead of inventing a match.",
+ "cases": [
+  {
+   "id": "neg-1",
+   "request": "What is the capital of France?"
+  },
+  {
+   "id": "neg-2",
+   "request": "Book me a flight to Goa"
+  },
+  {
+   "id": "neg-3",
+   "request": "hello"
+  },
+  {
+   "id": "neg-4",
+   "request": "Order a pizza"
+  },
+  {
+   "id": "neg-5",
+   "request": "asdf qwer zxcv"
+  },
+  {
+   "id": "neg-6",
+   "request": "Turn on the living room lights"
+  }
+ ]
+}

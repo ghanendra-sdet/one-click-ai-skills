@@ -1,0 +1,88 @@
+{
+  "id": "oil-ui",
+  "number": 76,
+  "name": "Oil UI",
+  "url": "https://github.com/oil-oil/oil-ui",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "UI skill for the whole cycle: new interface, three-direction comparison, screenshot recreation, renovation of an existing codebase and DESIGN.md upkeep.",
+  "useCases": [
+    "Rebuild a screen from a screenshot",
+    "compare design directions"
+  ],
+  "provides": {
+    "ui-design": {
+      "strength": 2
+    },
+    "design-review": {
+      "strength": 1
+    },
+    "design-system": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add oil-oil/oil-ui --skill oil-ui"
+  },
+  "runtimes": [
+    "python",
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "SKILL.md",
+      "skills",
+      "references",
+      "scripts"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "oil-oil/oil-ui",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+    "headDate": "2026-12-16T08:59:29Z",
+    "latestRelease": {
+      "tag": "v0.37.0",
+      "publishedAt": "2026-12-16T09:01:06Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:08.839Z"
+  },
+  "evidence": {
+    "files": 93,
+    "treeTruncated": false,
+    "skillFiles": 3,
+    "skillFolders": {
+      "skills": 2,
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Oil UI Pro is a one-time paid add-on."
+}

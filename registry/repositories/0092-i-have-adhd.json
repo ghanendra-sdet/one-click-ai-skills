@@ -1,0 +1,83 @@
+{
+  "id": "i-have-adhd",
+  "number": 92,
+  "name": "I Have ADHD",
+  "url": "https://github.com/ayghri/i-have-adhd",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "Output style that puts the action first, numbers the steps and drops filler, so answers are easy to act on.",
+  "useCases": [
+    "Short, ordered instructions",
+    "less wall of text"
+  ],
+  "provides": {
+    "concise-output": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add ayghri/i-have-adhd"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ayghri/i-have-adhd",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "658a9d0ff51e087300d864d8fa3569426337f997",
+    "headDate": "2026-12-10T06:09:59Z",
+    "latestRelease": {
+      "tag": "v0.5.0",
+      "publishedAt": "2026-12-06T05:08:41Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:16.182Z"
+  },
+  "evidence": {
+    "files": 90,
+    "treeTruncated": false,
+    "skillFiles": 2,
+    "skillFolders": {
+      ".cursor/skills": 1,
+      "skills": 1
+    },
+    "commandFiles": 1,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Changes answer style only."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "diagram-design",
+  "number": 42,
+  "name": "Diagram Design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Draws 54 types of diagram (architecture, sequence, flow, quadrant and more) as one self-contained HTML and SVG file in your brand colours.",
+  "useCases": [
+    "Architecture diagram",
+    "sequence diagram",
+    "process flow for a document"
+  ],
+  "provides": {
+    "diagram-design": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add cathrynlavery/diagram-design"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "cathrynlavery/diagram-design",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "95425ddeaa260935288e498ac36f1a8a7cbd90e6",
+    "headDate": "2026-12-19T23:24:46Z",
+    "latestRelease": null,
+    "language": "HTML",
+    "checkedAt": "2026-12-21T19:22:53.656Z"
+  },
+  "evidence": {
+    "files": 847,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 7,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "PNG and PDF export needs Playwright with Chromium."
+}

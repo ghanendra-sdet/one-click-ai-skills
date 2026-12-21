@@ -1,0 +1,102 @@
+{
+  "id": "agent-qa",
+  "number": 81,
+  "name": "Agent QA",
+  "url": "https://github.com/vostride/agent-qa",
+  "primary": "agent",
+  "secondary": [
+    "tool",
+    "skill",
+    "mcp"
+  ],
+  "purpose": "AI QA engineer that tests plain-language user journeys on web, Android and iOS, keeps evidence and remembers what it learned in files in your repository.",
+  "useCases": [
+    "Test a mobile or web journey without scripts",
+    "keep run evidence"
+  ],
+  "provides": {
+    "mobile-testing": {
+      "strength": 3
+    },
+    "e2e-testing": {
+      "strength": 2
+    },
+    "exploratory-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npm install -D agent-qa"
+  },
+  "runtimes": [
+    "node24"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "FSL-1.1-ALv2",
+    "basis": "source-available",
+    "files": [
+      "LICENSE.md",
+      "NOTICE.md"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "FSL-1.1-ALv2 is source-available: local use is allowed, offering it as a service is not",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "vostride/agent-qa",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "3b0776b0c7416864795a928780129db13a1c0b77",
+    "headDate": "2026-12-16T18:25:57Z",
+    "latestRelease": {
+      "tag": "v0.3.15",
+      "publishedAt": "2026-12-07T10:44:04Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:10.754Z"
+  },
+  "evidence": {
+    "files": 4352,
+    "treeTruncated": false,
+    "skillFiles": 12,
+    "skillFolders": {
+      "packages/cli/skills": 4,
+      "skills": 4,
+      "plugins/browserstack": 1,
+      "plugins/hyperbrowser": 1,
+      "plugins/kernel": 1,
+      "plugins/steel": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "limitations": "Functional Source License 1.1 (source-available; becomes Apache-2.0 after two years). Needs Node 24+ and a model."
+}

@@ -1,0 +1,73 @@
+{
+  "id": "scrapingbee-ai-web-scraper",
+  "number": 17,
+  "name": "ScrapingBee AI Web Scraper",
+  "url": "https://github.com/ScrapingBee/ai-web-scraper",
+  "primary": "api",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "README-only guide to ScrapingBee's hosted AI scraping API, which extracts structured fields from a page using a plain-language instruction.",
+  "useCases": [
+    "Extract structured data from protected pages through a hosted API"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Create a ScrapingBee account and call its HTTP API"
+  },
+  "runtimes": [],
+  "apis": [
+    {
+      "env": "SCRAPINGBEE_API_KEY",
+      "provider": "ScrapingBee",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "paid-service",
+  "offline": "no",
+  "license": {
+    "spdx": "NONE",
+    "basis": "none",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "No licence found, so all rights are reserved by the author",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ScrapingBee/ai-web-scraper",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "400312649590be8131f2a11be54d1c957a3d5281",
+    "headDate": "2026-03-13T08:41:28Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:22:40.239Z"
+  },
+  "evidence": {
+    "files": 1,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Contains one README and no code or licence. Useless without a ScrapingBee account. Its example uses a YOUR_API_KEY placeholder; SCRAPINGBEE_API_KEY is only the name this registry uses."
+}

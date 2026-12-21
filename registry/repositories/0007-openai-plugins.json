@@ -1,0 +1,91 @@
+{
+  "id": "openai-plugins",
+  "number": 7,
+  "name": "OpenAI Codex Plugins",
+  "url": "https://github.com/openai/plugins",
+  "primary": "plugin",
+  "secondary": [
+    "skill",
+    "mcp"
+  ],
+  "purpose": "OpenAI's curated examples of Codex plugins, including Figma, Notion, Vercel, Twilio, Zoom, Shopify and life-science research, each with skills and connector definitions.",
+  "useCases": [
+    "Connect Codex to a SaaS product",
+    "learn the Codex plugin format"
+  ],
+  "provides": {
+    "skill-discovery": {
+      "strength": 2
+    },
+    "skill-authoring": {
+      "strength": 1
+    },
+    "agent-integrations": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Open Codex, run /plugins and pick from the marketplace"
+  },
+  "runtimes": [
+    "codex"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "NONE",
+    "basis": "none-at-root",
+    "note": "Mixed licences per plugin, none at the repository root",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "No licence found, so all rights are reserved by the author",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "openai/plugins",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "9eb71b6f05d57134d5f7ec35875f9e6bf0338eb4",
+    "headDate": "2026-12-18T00:03:21Z",
+    "latestRelease": null,
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:35.037Z"
+  },
+  "evidence": {
+    "files": 5853,
+    "treeTruncated": false,
+    "skillFiles": 566,
+    "skillFolders": {
+      "plugins/twilio-developer-kit/skills": 55,
+      "plugins/vercel/skills": 54,
+      "plugins/life-science-research/skills": 50,
+      "plugins/zoom/skills": 27,
+      "plugins/public-equity-investing/skills": 23,
+      "plugins/codex-security/skills": 20,
+      "plugins/shopify/skills": 20,
+      "plugins/build-web-data-visualization/skills": 18,
+      "plugins/ngs-analysis/skills": 18,
+      "plugins/defense-factory/skills": 17,
+      "plugins/data-analytics/skills": 15,
+      "plugins/superpowers/skills": 14
+    },
+    "commandFiles": 42,
+    "agentFiles": 11,
+    "manifests": []
+  },
+  "limitations": "No licence at the repository root and mixed licences per plugin, so nothing is copied locally. Most plugins need an account with the named service."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "markitdown",
+  "number": 31,
+  "name": "MarkItDown",
+  "url": "https://github.com/microsoft/markitdown",
+  "primary": "tool",
+  "secondary": [
+    "mcp"
+  ],
+  "purpose": "Microsoft's Python tool that converts PDF, Word, PowerPoint, Excel, HTML, images and audio to Markdown while keeping headings, tables and links.",
+  "useCases": [
+    "Feed office documents to an LLM",
+    "convert a folder of PDFs to Markdown"
+  ],
+  "provides": {
+    "document-conversion": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "pip install \"markitdown[all]\""
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "AZURE_API_KEY",
+      "provider": "Azure Document Intelligence",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "packages/markitdown-mcp/README.md"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "microsoft/markitdown",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "3ad018d01cdd2227f8e0942c18b199df547503b5",
+    "headDate": "2026-12-14T08:12:44Z",
+    "latestRelease": {
+      "tag": "v0.1.10",
+      "publishedAt": "2026-12-03T05:00:58Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:46.383Z"
+  },
+  "evidence": {
+    "files": 203,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "Dockerfile"
+    ]
+  },
+  "limitations": "Python 3.10 to 3.14. Reads any file the current user can read, so do not pass it untrusted paths."
+}

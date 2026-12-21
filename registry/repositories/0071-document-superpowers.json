@@ -1,0 +1,72 @@
+{
+  "id": "document-superpowers",
+  "number": 71,
+  "name": "Document Superpowers",
+  "url": "https://github.com/binbinao/document-superpowers",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Document-writing workflow in stages: brainstorm the audience and message, plan, write and review.",
+  "useCases": [
+    "Write a long document in a controlled way"
+  ],
+  "provides": {
+    "technical-writing": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Follow the README in the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "MIT",
+    "basis": "claimed-only",
+    "note": "README claims MIT; no licence file",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "A licence is claimed in the README but there is no licence file",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "binbinao/document-superpowers",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "a4949cc1394f1a596f845ea40ca0d59e21cc1ca1",
+    "headDate": "2026-08-23T05:06:07Z",
+    "latestRelease": {
+      "tag": "v0.1.0",
+      "publishedAt": "2026-08-23T05:06:14Z"
+    },
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:07.369Z"
+  },
+  "evidence": {
+    "files": 13,
+    "treeTruncated": false,
+    "skillFiles": 6,
+    "skillFolders": {
+      "skills": 5,
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "The README says MIT but there is no licence file, so nothing is copied until that is settled."
+}

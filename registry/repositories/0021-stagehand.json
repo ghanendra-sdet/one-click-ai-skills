@@ -1,0 +1,100 @@
+{
+  "id": "stagehand",
+  "number": 21,
+  "name": "Stagehand",
+  "url": "https://github.com/browserbase/stagehand",
+  "primary": "tool",
+  "secondary": [
+    "agent",
+    "skill"
+  ],
+  "purpose": "SDK for browser agents that mixes code with natural-language act, observe and extract calls, for TypeScript and Python.",
+  "useCases": [
+    "Automate a site that has no API",
+    "extract typed data behind a login"
+  ],
+  "provides": {
+    "browser-automation": {
+      "strength": 2
+    },
+    "web-scraping": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npm install @browserbasehq/stagehand"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": true
+    },
+    {
+      "env": "BROWSERBASE_API_KEY",
+      "provider": "Browserbase",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "packages/cli/skills",
+      "packages/docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "browserbase/stagehand",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "ac32c0fec8a0cd1484cb4a1e66cc012c47da709d",
+    "headDate": "2026-12-19T00:11:51Z",
+    "latestRelease": {
+      "tag": "@browserbasehq/stagehand@4.5.0",
+      "publishedAt": "2026-12-16T03:02:23Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:41.625Z"
+  },
+  "evidence": {
+    "files": 1989,
+    "treeTruncated": false,
+    "skillFiles": 2,
+    "skillFolders": {
+      "packages/cli/skills": 1,
+      "packages/integrations/fx/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "pyproject.toml",
+      ".env.example"
+    ]
+  },
+  "limitations": "Runs on a local browser with your own LLM key; Browserbase cloud browsers are optional and paid."
+}

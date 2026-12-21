@@ -1,0 +1,81 @@
+{
+  "id": "nuwa-skill",
+  "number": 93,
+  "name": "Nuwa Skill",
+  "url": "https://github.com/alchaincyf/nuwa-skill",
+  "primary": "skill",
+  "secondary": [
+    "agent"
+  ],
+  "purpose": "Researches a person's public work and distils their mental models, decision rules and voice into a reusable skill, with fifteen worked examples.",
+  "useCases": [
+    "Look at a decision through a known thinker's frameworks"
+  ],
+  "provides": {
+    "persona-thinking": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add alchaincyf/nuwa-skill"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "SKILL.md",
+      "references",
+      "examples"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "alchaincyf/nuwa-skill",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "5512559b3a37f2466e28a421216c152bca2ccb5f",
+    "headDate": "2026-12-21T09:04:37Z",
+    "latestRelease": {
+      "tag": "v2.0.2",
+      "publishedAt": "2026-11-17T06:07:14Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:16.390Z"
+  },
+  "evidence": {
+    "files": 205,
+    "treeTruncated": false,
+    "skillFiles": 16,
+    "skillFolders": {
+      "examples": 15,
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "limitations": "Mostly Chinese. Output is an interpretation, not the person's words."
+}

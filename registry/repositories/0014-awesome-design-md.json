@@ -1,0 +1,73 @@
+{
+  "id": "awesome-design-md",
+  "number": 14,
+  "name": "Awesome DESIGN.md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "primary": "knowledge",
+  "secondary": [
+    "skill"
+  ],
+  "purpose": "Collection of DESIGN.md files that describe the colours, type, spacing and components of well-known developer websites so an agent can build in that visual language.",
+  "useCases": [
+    "Give an agent a visual reference",
+    "start a design system from a known style"
+  ],
+  "provides": {
+    "design-system": {
+      "strength": 2
+    },
+    "ui-design": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Copy a DESIGN.md into the project root"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "VoltAgent/awesome-design-md",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "990a5dcc995de6690a4af28ad65c2cad0b2eb475",
+    "headDate": "2026-12-21T15:13:18Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:22:37.707Z"
+  },
+  "evidence": {
+    "files": 224,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "These are analyses of other companies' sites; do not copy trademarks or pass a site off as theirs."
+}

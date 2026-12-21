@@ -1,0 +1,93 @@
+{
+  "id": "mobile-agent-testers",
+  "number": 84,
+  "name": "Mobile Agent Testers",
+  "url": "https://github.com/pierridotite/mobile-agent-testers",
+  "primary": "agent",
+  "secondary": [
+    "skill"
+  ],
+  "purpose": "Runs up to twenty AI testers in parallel on Android emulators and iOS simulators in GitHub Actions, each with its own persona, language and text size.",
+  "useCases": [
+    "Find layout and localisation bugs across devices"
+  ],
+  "provides": {
+    "mobile-testing": {
+      "strength": 3
+    },
+    "exploratory-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add pierridotite/mobile-agent-testers"
+  },
+  "runtimes": [
+    "claude",
+    "git"
+  ],
+  "apis": [
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "Anthropic",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "pierridotite/mobile-agent-testers",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6d0fb6f350fb6c457abc4981792ebb3b467f0537",
+    "headDate": "2026-12-21T18:05:12Z",
+    "latestRelease": {
+      "tag": "v0.3.1",
+      "publishedAt": "2026-12-18T22:26:26Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:12.650Z"
+  },
+  "evidence": {
+    "files": 667,
+    "treeTruncated": false,
+    "skillFiles": 2,
+    "skillFolders": {
+      "plugins/mobile-agent-testers/skills": 1,
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Upstream reports a median model cost of about $0.27 per phone. Runs on GitHub's runners."
+}

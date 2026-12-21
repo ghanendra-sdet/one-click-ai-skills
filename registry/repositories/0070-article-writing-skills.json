@@ -1,0 +1,76 @@
+{
+  "id": "article-writing-skills",
+  "number": 70,
+  "name": "Article Writing Skills",
+  "url": "https://github.com/IrtezaAsadRizvi/article-writing-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Two writing skills that model how well-known engineers and researchers explain ideas, for example a first-principles, code-forward style.",
+  "useCases": [
+    "Write a technical article in a clear teaching style"
+  ],
+  "provides": {
+    "technical-writing": {
+      "strength": 1
+    },
+    "blog-writing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Copy a skill folder into your agent's skills folder"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "*"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "IrtezaAsadRizvi/article-writing-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "a238fc4b0179150c4f31e8c9cbd02978aab939a4",
+    "headDate": "2026-12-10T11:28:49Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:07.328Z"
+  },
+  "evidence": {
+    "files": 5,
+    "treeTruncated": false,
+    "skillFiles": 2,
+    "skillFolders": {
+      ".": 2
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Small repository (two skills). Imitates a style; do not present the text as written by the person named."
+}

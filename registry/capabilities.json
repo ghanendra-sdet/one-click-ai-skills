@@ -1,0 +1,1986 @@
+{
+ "description": "What the ecosystem can do, in plain words. Repositories point here through \"provides\"; the router ranks these first and picks a source second.",
+ "capabilities": [
+  {
+   "id": "architecture-analysis",
+   "category": "software-engineering",
+   "description": "Explain how an existing codebase is built: modules, layers, entry points and data flow",
+   "terms": [
+    "architecture",
+    "how it works internally",
+    "understand codebase",
+    "explain project structure",
+    "onboarding to a repo",
+    "large codebase",
+    "code overview",
+    "modules",
+    "how the application works",
+    "project structure",
+    "folder structure",
+    "walk me through the code",
+    "explain this project",
+    "how is this built",
+    "what does this project do"
+   ],
+   "verify": "Every statement points to a file that exists"
+  },
+  {
+   "id": "code-graph",
+   "category": "software-engineering",
+   "description": "Map relationships between modules, functions, services and dependencies of a repository",
+   "terms": [
+    "dependency graph",
+    "map modules",
+    "map dependencies",
+    "call graph",
+    "knowledge graph",
+    "relationships between files",
+    "which code calls",
+    "impact analysis",
+    "services talk to each other",
+    "which files are affected",
+    "what breaks if i change",
+    "where is this used",
+    "what depends on",
+    "impact of a change",
+    "who calls"
+   ],
+   "verify": "Spot-check edges against real imports"
+  },
+  {
+   "id": "diagram-design",
+   "category": "documentation",
+   "description": "Draw architecture, sequence, flow, process or entity diagrams",
+   "terms": [
+    "diagram",
+    "draw",
+    "flowchart",
+    "sequence diagram",
+    "architecture diagram",
+    "visualise system",
+    "chart of components",
+    "er diagram",
+    "process map",
+    "schematic",
+    "flow chart",
+    "flow diagram",
+    "picture of the system",
+    "show visually",
+    "how data moves",
+    "block diagram"
+   ],
+   "pairsWith": [
+    "code-graph"
+   ],
+   "verify": "Every box and arrow matches something real; the file opens and is readable"
+  },
+  {
+   "id": "system-design",
+   "category": "software-engineering",
+   "description": "Design a large or distributed system: scaling, storage, caching, queues, consistency, trade-offs",
+   "terms": [
+    "design a system",
+    "scalable architecture",
+    "scaling",
+    "millions of users",
+    "high availability",
+    "caching",
+    "load balancer",
+    "sharding",
+    "message queue",
+    "payment gateway",
+    "backend platform",
+    "distributed",
+    "design backend",
+    "build a platform like",
+    "design the architecture for",
+    "design a booking platform",
+    "high traffic system",
+    "fault tolerant",
+    "idempotency"
+   ],
+   "pairsWith": [
+    "api-design",
+    "security-audit"
+   ],
+   "verify": "Trade-offs, failure cases and capacity numbers are written down"
+  },
+  {
+   "id": "api-design",
+   "category": "software-engineering",
+   "description": "Design clear, stable REST or GraphQL interfaces and contracts",
+   "terms": [
+    "design api",
+    "rest api",
+    "graphql schema",
+    "endpoint contract",
+    "openapi spec",
+    "request and response format",
+    "versioning"
+   ],
+   "verify": "Contract covers errors, auth and versioning"
+  },
+  {
+   "id": "code-review",
+   "category": "software-engineering",
+   "description": "Review changed or existing code for defects, risk and quality",
+   "terms": [
+    "review code",
+    "review pull request",
+    "review my changes",
+    "find bugs in code",
+    "check my diff",
+    "merge request",
+    "second opinion on code",
+    "code quality",
+    "check my code",
+    "look at my code",
+    "before pushing",
+    "before merging",
+    "is this code okay",
+    "feedback on my code",
+    "what is wrong with this code"
+   ],
+   "verify": "Every finding cites a line and a failing case"
+  },
+  {
+   "id": "debugging",
+   "category": "software-engineering",
+   "description": "Find the root cause of an error, crash or wrong result and fix it",
+   "terms": [
+    "debug",
+    "bug",
+    "error",
+    "crash",
+    "exception",
+    "stack trace",
+    "not working",
+    "broken",
+    "wrong result",
+    "fails",
+    "why does it",
+    "fix issue",
+    "regression",
+    "500 error",
+    "giving error",
+    "getting an error",
+    "stopped working",
+    "after deploy",
+    "unexpected behaviour",
+    "does not load",
+    "fails sometimes",
+    "troubleshoot"
+   ],
+   "verify": "The bug is reproduced first and gone after the fix"
+  },
+  {
+   "id": "refactoring",
+   "category": "software-engineering",
+   "description": "Improve the structure of code without changing its behaviour",
+   "terms": [
+    "refactor",
+    "clean up code",
+    "restructure",
+    "technical debt",
+    "simplify code",
+    "messy module",
+    "duplicated code",
+    "improve design of code",
+    "split file",
+    "file too long",
+    "thousand lines",
+    "huge function",
+    "reorganise code",
+    "make code readable",
+    "improve code structure",
+    "spaghetti code"
+   ],
+   "verify": "Same tests pass before and after"
+  },
+  {
+   "id": "unit-testing",
+   "category": "qa-testing",
+   "description": "Write unit tests and practise test-driven development",
+   "terms": [
+    "unit test",
+    "tdd",
+    "test driven",
+    "test coverage",
+    "add tests",
+    "jest",
+    "pytest",
+    "vitest",
+    "junit",
+    "specs for class",
+    "test a function",
+    "write tests for function",
+    "unit tests for module",
+    "missing tests",
+    "increase coverage",
+    "mock in test"
+   ],
+   "verify": "Tests fail when the code is broken"
+  },
+  {
+   "id": "minimal-code",
+   "category": "software-engineering",
+   "description": "Keep a change as small and simple as possible",
+   "terms": [
+    "minimal code",
+    "over-engineering",
+    "keep it simple",
+    "yagni",
+    "smallest change",
+    "less code",
+    "no bloat",
+    "unnecessary abstraction",
+    "too complicated",
+    "simpler solution"
+   ],
+   "verify": "Nothing can be removed without losing the requirement"
+  },
+  {
+   "id": "git-workflow",
+   "category": "software-engineering",
+   "description": "Work with branches, worktrees, commits and pull requests",
+   "terms": [
+    "git branch",
+    "commit message",
+    "worktree",
+    "rebase",
+    "merge conflict",
+    "open pull request",
+    "changelog",
+    "release branch",
+    "undo commit",
+    "resolve conflict",
+    "clean commit history"
+   ],
+   "verify": "Nothing is committed or pushed without the user's yes"
+  },
+  {
+   "id": "ci-cd",
+   "category": "software-engineering",
+   "description": "Set up continuous integration, delivery and safe releases",
+   "terms": [
+    "ci pipeline",
+    "github actions",
+    "continuous integration",
+    "deploy pipeline",
+    "release checklist",
+    "automate build",
+    "runs on every push",
+    "ship to production",
+    "launch checklist",
+    "run tests automatically",
+    "automatic deployment",
+    "auto deploy",
+    "build on commit",
+    "release pipeline"
+   ],
+   "verify": "A pipeline run is green"
+  },
+  {
+   "id": "observability",
+   "category": "software-engineering",
+   "description": "Add logging, metrics, tracing and alerts",
+   "terms": [
+    "logging",
+    "metrics",
+    "tracing",
+    "monitoring",
+    "alerts",
+    "observability",
+    "dashboards for production",
+    "instrumentation",
+    "know when it goes down",
+    "get alerts",
+    "production logs"
+   ],
+   "verify": "A test signal appears in the monitoring tool"
+  },
+  {
+   "id": "library-docs",
+   "category": "software-engineering",
+   "description": "Fetch current documentation for a library or framework version",
+   "terms": [
+    "latest docs",
+    "library documentation",
+    "api reference",
+    "framework docs",
+    "how to use this package",
+    "up to date examples",
+    "version specific",
+    "correct syntax for version",
+    "documentation for this library",
+    "new api of the framework",
+    "deprecated method",
+    "official docs"
+   ],
+   "verify": "Version matches the one in the project"
+  },
+  {
+   "id": "requirements",
+   "category": "product",
+   "description": "Clarify a vague idea into agreed requirements or a spec",
+   "terms": [
+    "clarify requirements",
+    "interview me",
+    "write a spec",
+    "specification",
+    "acceptance criteria",
+    "user stories",
+    "unclear idea",
+    "ask me questions",
+    "brainstorm",
+    "not sure what i want",
+    "help me define",
+    "what details do you need"
+   ],
+   "verify": "Each requirement can be tested"
+  },
+  {
+   "id": "project-planning",
+   "category": "software-engineering",
+   "description": "Break work into an ordered implementation plan",
+   "terms": [
+    "implementation plan",
+    "break down feature",
+    "step by step plan",
+    "task breakdown",
+    "plan before coding",
+    "roadmap for this feature",
+    "split into tickets",
+    "how to start building",
+    "plan the work",
+    "divide the work",
+    "phases",
+    "milestones",
+    "step by step"
+   ],
+   "verify": "Each step can be tested alone"
+  },
+  {
+   "id": "session-handoff",
+   "category": "ai-agents",
+   "description": "Hand unfinished work to another session or agent",
+   "terms": [
+    "handoff",
+    "continue in another session",
+    "save progress",
+    "resume later",
+    "pass work to another agent"
+   ],
+   "verify": "A new session can continue from the note alone"
+  },
+  {
+   "id": "test-strategy",
+   "category": "qa-testing",
+   "description": "Plan what to test, at which level and why",
+   "terms": [
+    "test plan",
+    "test strategy",
+    "risk based testing",
+    "qa plan",
+    "test thoroughly",
+    "what should we test",
+    "test cases",
+    "regression suite",
+    "release testing",
+    "test scenarios",
+    "what to test",
+    "write test cases",
+    "edge cases",
+    "negative cases",
+    "test coverage plan",
+    "sanity checklist",
+    "before release"
+   ],
+   "pairsWith": [
+    "e2e-testing",
+    "exploratory-testing"
+   ],
+   "verify": "Main risks each have a test"
+  },
+  {
+   "id": "e2e-testing",
+   "category": "qa-testing",
+   "description": "Automate end-to-end user journeys in a web application",
+   "terms": [
+    "end to end test",
+    "e2e",
+    "playwright test",
+    "cypress",
+    "test login",
+    "test checkout",
+    "test user journey",
+    "test the application",
+    "functional testing",
+    "automate checkout flow",
+    "automate login flow",
+    "automate test",
+    "smoke test",
+    "user flow still works",
+    "automation script",
+    "test automation script",
+    "automate signup test",
+    "ui test",
+    "selenium",
+    "test the signup page",
+    "regression automation"
+   ],
+   "pairsWith": [
+    "browser-automation"
+   ],
+   "verify": "Tests ran against the real application and the report is shown"
+  },
+  {
+   "id": "exploratory-testing",
+   "category": "qa-testing",
+   "description": "Explore an application without a script to find unexpected problems",
+   "terms": [
+    "exploratory testing",
+    "try the app",
+    "manual testing",
+    "find problems in the app",
+    "dogfood",
+    "bug bash",
+    "test my app like a user",
+    "click around and find issues",
+    "check the app like a real user"
+   ],
+   "verify": "Each problem has steps to reproduce"
+  },
+  {
+   "id": "visual-testing",
+   "category": "qa-testing",
+   "description": "Compare screenshots to detect visual changes",
+   "terms": [
+    "visual regression",
+    "screenshot comparison",
+    "compare screenshots",
+    "layout changes",
+    "pixel diff",
+    "visual testing",
+    "design changed",
+    "ui looks different after change",
+    "compare before and after look",
+    "css changes"
+   ],
+   "verify": "Baselines were reviewed by a person"
+  },
+  {
+   "id": "api-testing",
+   "category": "qa-testing",
+   "description": "Test HTTP, REST or GraphQL endpoints and contracts",
+   "terms": [
+    "api test",
+    "test endpoints",
+    "rest endpoint tests",
+    "contract testing",
+    "postman",
+    "mock dependencies",
+    "integration test",
+    "http status",
+    "status code",
+    "check api response",
+    "validate response",
+    "api returns",
+    "verify the api",
+    "request and response",
+    "swagger tests",
+    "payload"
+   ],
+   "verify": "Status, body and error cases are asserted"
+  },
+  {
+   "id": "performance-testing",
+   "category": "qa-testing",
+   "description": "Measure and improve speed, load capacity and memory",
+   "terms": [
+    "load test",
+    "stress test",
+    "performance",
+    "slow page",
+    "slow",
+    "core web vitals",
+    "lcp",
+    "latency",
+    "traffic spike",
+    "memory leak",
+    "optimise speed",
+    "throughput",
+    "concurrent users",
+    "thousand users at the same time",
+    "many users",
+    "handle traffic",
+    "app is slow",
+    "response time",
+    "scalability test",
+    "heavy load"
+   ],
+   "verify": "Numbers before and after under the same conditions"
+  },
+  {
+   "id": "mobile-testing",
+   "category": "qa-testing",
+   "description": "Test Android and iOS applications on devices, emulators and simulators",
+   "terms": [
+    "test mobile app",
+    "android app",
+    "ios app",
+    "iphone",
+    "emulator",
+    "simulator",
+    "screen sizes",
+    "appium",
+    "tablet",
+    "samsung",
+    "pixel phone",
+    "on phones",
+    "real devices",
+    "apk",
+    "ipa",
+    "mobile app"
+   ],
+   "verify": "Evidence per device and OS version"
+  },
+  {
+   "id": "accessibility",
+   "category": "qa-testing",
+   "description": "Check and fix accessibility for people using assistive technology",
+   "terms": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "screen reader",
+    "keyboard navigation",
+    "colour contrast",
+    "aria",
+    "accessible",
+    "disabled users",
+    "blind users",
+    "deaf",
+    "contrast issues",
+    "usable by everyone",
+    "voiceover"
+   ],
+   "verify": "Findings name the WCAG criterion; keyboard use was tried"
+  },
+  {
+   "id": "test-data",
+   "category": "qa-testing",
+   "description": "Create and manage safe test data",
+   "terms": [
+    "test data",
+    "seed data",
+    "fixtures",
+    "fake data",
+    "synthetic data",
+    "anonymise data",
+    "dummy data",
+    "sample records",
+    "mock users",
+    "fake users",
+    "sample transactions",
+    "generate records"
+   ],
+   "verify": "No real personal data is used"
+  },
+  {
+   "id": "ai-agent-testing",
+   "category": "qa-testing",
+   "description": "Evaluate AI agents and LLM applications",
+   "terms": [
+    "evaluate ai agent",
+    "llm evaluation",
+    "evals",
+    "benchmark agent",
+    "test chatbot",
+    "hallucination check",
+    "quality of an agent",
+    "prompt regression"
+   ],
+   "verify": "A metric and a pass mark were set before running"
+  },
+  {
+   "id": "testing-reference",
+   "category": "qa-testing",
+   "description": "Reference lists of testing tools and reading",
+   "terms": [
+    "list of testing tools",
+    "choose a testing tool",
+    "ai testing tools",
+    "compare test frameworks"
+   ],
+   "verify": "Licence and price confirmed on the tool's page"
+  },
+  {
+   "id": "browser-automation",
+   "category": "browser-automation",
+   "description": "Operate a web browser: click, type, navigate, take screenshots",
+   "terms": [
+    "automate browser",
+    "fill form",
+    "click through",
+    "take screenshots",
+    "web form",
+    "navigate site",
+    "headless browser",
+    "log in automatically",
+    "operate a website",
+    "log in and download",
+    "download report from portal",
+    "go to the site and click",
+    "repeat task in browser",
+    "book automatically",
+    "portal"
+   ],
+   "verify": "The final page state was checked"
+  },
+  {
+   "id": "browser-debugging",
+   "category": "browser-automation",
+   "description": "Inspect a live page: console, network, performance traces and memory",
+   "terms": [
+    "devtools",
+    "console error",
+    "network requests",
+    "inspect page",
+    "page loading slowly",
+    "debug front end in the browser",
+    "cookies",
+    "console errors",
+    "red errors in console",
+    "failed requests in network tab",
+    "browser developer tools"
+   ],
+   "verify": "The trace or console output is attached"
+  },
+  {
+   "id": "web-scraping",
+   "category": "browser-automation",
+   "description": "Collect and extract structured data from websites",
+   "terms": [
+    "scrape",
+    "crawl",
+    "extract data from website",
+    "collect listings",
+    "product prices",
+    "web page to json",
+    "spider",
+    "harvest data",
+    "pull from a web page",
+    "download all pages",
+    "get all names",
+    "get ratings from page",
+    "list of restaurants",
+    "copy data from site",
+    "collect data from website",
+    "fetch prices",
+    "collect phone numbers",
+    "grab all"
+   ],
+   "verify": "Row count and a hand-checked sample match the site"
+  },
+  {
+   "id": "api-reverse-engineering",
+   "category": "browser-automation",
+   "description": "Work out a website's private API from its traffic and generate a client",
+   "terms": [
+    "undocumented api",
+    "no public api",
+    "capture network traffic",
+    "har file",
+    "generate api client from site",
+    "private api"
+   ],
+   "verify": "A generated call returns real data"
+  },
+  {
+   "id": "reverse-engineering",
+   "category": "security",
+   "description": "Inspect compiled, packaged or Electron software to learn how it works",
+   "terms": [
+    "reverse engineer",
+    "decompile",
+    "disassemble",
+    "binary",
+    "inspect app internals",
+    "electron app",
+    "desktop app feature",
+    "how does this exe work",
+    "inside an app file",
+    "dll",
+    "apk internals"
+   ],
+   "verify": "Conclusions cite the evidence found"
+  },
+  {
+   "id": "security-audit",
+   "category": "security",
+   "description": "Find and fix security weaknesses in code and configuration",
+   "terms": [
+    "security",
+    "vulnerability",
+    "vulnerabilities",
+    "owasp",
+    "leaked secrets",
+    "sql injection",
+    "xss",
+    "unsafe input",
+    "authentication flaw",
+    "secure code",
+    "hardening",
+    "hack my app",
+    "threat model",
+    "security hole",
+    "api keys committed",
+    "exposed keys",
+    "is it safe",
+    "secure the login",
+    "hacker",
+    "data leak",
+    "unauthorised access",
+    "admin panel security",
+    "password storage"
+   ],
+   "verify": "Each finding has a proof and a severity"
+  },
+  {
+   "id": "penetration-testing",
+   "category": "security",
+   "description": "Attack an authorised target to prove weaknesses",
+   "terms": [
+    "penetration test",
+    "pentest",
+    "red team",
+    "ethical hacking",
+    "bug bounty",
+    "exploit",
+    "attack my server",
+    "offensive security",
+    "try to break into",
+    "attack my app",
+    "hack test"
+   ],
+   "verify": "Written permission and scope exist; findings have a proof of concept"
+  },
+  {
+   "id": "compliance",
+   "category": "business",
+   "description": "Prepare for standards, regulation and audits",
+   "terms": [
+    "compliance",
+    "iso 27001",
+    "soc 2",
+    "gdpr",
+    "hipaa",
+    "regulatory audit",
+    "policy documents",
+    "risk register",
+    "quality management",
+    "rbi guidelines",
+    "pci dss",
+    "audit readiness",
+    "legal requirements",
+    "data protection law"
+   ],
+   "verify": "A qualified person reviews the result"
+  },
+  {
+   "id": "web-research",
+   "category": "research",
+   "description": "Research a topic across sources and compare options",
+   "terms": [
+    "research",
+    "find information",
+    "compare options",
+    "which one should i use",
+    "investigate technology",
+    "market overview",
+    "sources",
+    "pros and cons",
+    "which is better",
+    "best tool for",
+    "difference between",
+    "find out about",
+    "gather information",
+    "look up"
+   ],
+   "verify": "Claims cite sources that were opened"
+  },
+  {
+   "id": "trend-research",
+   "category": "research",
+   "description": "Find what is new and what people say now",
+   "terms": [
+    "latest developments",
+    "recent news",
+    "trending",
+    "what people are saying",
+    "reddit",
+    "hacker news",
+    "this month",
+    "lately",
+    "what changed",
+    "last 30 days",
+    "public opinion",
+    "what is new in",
+    "new features this month",
+    "recent updates",
+    "currently popular",
+    "latest version news"
+   ],
+   "verify": "Every item has a date and a link"
+  },
+  {
+   "id": "literature-review",
+   "category": "research",
+   "description": "Find, read and synthesise academic papers",
+   "terms": [
+    "literature review",
+    "academic papers",
+    "systematic review",
+    "citations",
+    "pubmed",
+    "arxiv",
+    "research papers"
+   ],
+   "verify": "Every cited paper exists and says what is claimed"
+  },
+  {
+   "id": "scientific-research",
+   "category": "research",
+   "description": "Work on biology, chemistry, physics or medical research questions",
+   "terms": [
+    "bioinformatics",
+    "chemistry",
+    "genomics",
+    "protein",
+    "molecule",
+    "clinical",
+    "lab data",
+    "scientific analysis",
+    "drug discovery",
+    "physics simulation"
+   ],
+   "verify": "Methods and data sources are stated"
+  },
+  {
+   "id": "data-analysis",
+   "category": "data-processing",
+   "description": "Analyse, clean and visualise data",
+   "terms": [
+    "analyse csv",
+    "data analysis",
+    "statistics",
+    "find trends in data",
+    "outliers",
+    "plot",
+    "chart data",
+    "pandas",
+    "dataset",
+    "sales numbers",
+    "spreadsheet analysis",
+    "highest sales",
+    "show in graph",
+    "make graph",
+    "which month",
+    "top customers",
+    "average",
+    "compare numbers",
+    "analyse data",
+    "percentage",
+    "analyse excel",
+    "report from data"
+   ],
+   "verify": "Key numbers were recomputed another way"
+  },
+  {
+   "id": "machine-learning",
+   "category": "data-processing",
+   "description": "Train, evaluate and deploy machine-learning models",
+   "terms": [
+    "train model",
+    "neural network",
+    "deep learning",
+    "classify images",
+    "prediction model",
+    "tensorflow",
+    "pytorch",
+    "fine tune",
+    "predict",
+    "forecast",
+    "which customers will leave",
+    "churn prediction",
+    "recommend items",
+    "ai model from data",
+    "classification"
+   ],
+   "verify": "Score measured on data the model never saw"
+  },
+  {
+   "id": "document-conversion",
+   "category": "data-processing",
+   "description": "Convert documents to Markdown or text",
+   "terms": [
+    "convert pdf to markdown",
+    "pdf to text",
+    "docx to markdown",
+    "extract text from document",
+    "ocr",
+    "scanned documents",
+    "parse document",
+    "pdf as text",
+    "word files to text",
+    "plain text from files",
+    "read this pdf",
+    "convert files"
+   ],
+   "verify": "Headings, tables and page count compared with the original"
+  },
+  {
+   "id": "document-files",
+   "category": "documentation",
+   "description": "Create or edit Word, PDF and Excel files",
+   "terms": [
+    "word document",
+    "docx",
+    "create pdf",
+    "excel",
+    "xlsx",
+    "spreadsheet file",
+    "fill in template",
+    "edit pdf",
+    "merge pdf",
+    "excel sheet",
+    "create excel",
+    "word file",
+    "make pdf",
+    "google sheet",
+    "download as excel",
+    "sheet with all"
+   ],
+   "verify": "The file opens in its application"
+  },
+  {
+   "id": "presentation",
+   "category": "documentation",
+   "description": "Create slide decks",
+   "terms": [
+    "powerpoint",
+    "pptx",
+    "slides",
+    "slide deck",
+    "presentation",
+    "pitch deck",
+    "keynote",
+    "make slides",
+    "ppt",
+    "demo slides",
+    "deck for client"
+   ],
+   "verify": "Every slide was rendered and looked at"
+  },
+  {
+   "id": "technical-writing",
+   "category": "documentation",
+   "description": "Write technical documents, guides, READMEs and decision records",
+   "terms": [
+    "technical document",
+    "documentation",
+    "readme",
+    "write docs",
+    "user guide",
+    "setup guide",
+    "tutorial",
+    "adr",
+    "runbook",
+    "api docs",
+    "contributor guide",
+    "user manual",
+    "steps to run this project",
+    "how to run guide",
+    "instructions for developers",
+    "installation steps",
+    "help document",
+    "write documentation for"
+   ],
+   "verify": "Commands and links in it were run"
+  },
+  {
+   "id": "summarize",
+   "category": "content",
+   "description": "Summarise articles, videos, meetings or documents",
+   "terms": [
+    "summarize",
+    "summarise",
+    "summary",
+    "tl;dr",
+    "key points",
+    "extract insights",
+    "notes from video",
+    "long article",
+    "transcript",
+    "main points",
+    "gist",
+    "in short",
+    "too long to read",
+    "important points",
+    "short version",
+    "what does this say"
+   ],
+   "verify": "Every point can be found in the source"
+  },
+  {
+   "id": "blog-writing",
+   "category": "content",
+   "description": "Research and write blog posts and articles",
+   "terms": [
+    "blog post",
+    "write article",
+    "write a post about",
+    "newsletter article",
+    "long form content",
+    "content draft",
+    "article for my blog",
+    "write an article on",
+    "medium article",
+    "write a blog"
+   ],
+   "verify": "Facts have sources"
+  },
+  {
+   "id": "humanize-text",
+   "category": "content",
+   "description": "Rewrite text so it sounds natural and human",
+   "terms": [
+    "humanize",
+    "sound human",
+    "sounds like ai",
+    "remove ai tone",
+    "rewrite naturally",
+    "reads naturally",
+    "polish my writing",
+    "robotic text",
+    "feels like chatgpt wrote it",
+    "sounds robotic",
+    "make it natural",
+    "looks ai generated",
+    "ai written text"
+   ],
+   "verify": "Facts and meaning are unchanged"
+  },
+  {
+   "id": "copywriting",
+   "category": "marketing-seo",
+   "description": "Write persuasive marketing copy",
+   "terms": [
+    "marketing copy",
+    "sales copy",
+    "headline",
+    "tagline",
+    "slogan",
+    "landing page copy",
+    "ad copy",
+    "call to action",
+    "product description",
+    "pricing page",
+    "one liner",
+    "catchy line",
+    "punchy text",
+    "sales text",
+    "words for my website",
+    "ad text",
+    "persuade"
+   ],
+   "verify": "Every claim is true"
+  },
+  {
+   "id": "content-quality",
+   "category": "marketing-seo",
+   "description": "Check content for quality, trust and originality",
+   "terms": [
+    "content audit",
+    "e-e-a-t",
+    "thin content",
+    "content score",
+    "improve article quality",
+    "content refresh",
+    "content gaps"
+   ],
+   "verify": "Score lists its reasons"
+  },
+  {
+   "id": "content-operations",
+   "category": "marketing-seo",
+   "description": "Run content production, approval and publishing for one or more sites",
+   "terms": [
+    "content calendar",
+    "content pipeline",
+    "publish to many sites",
+    "editorial workflow",
+    "content platform"
+   ],
+   "verify": "A person approves before publishing"
+  },
+  {
+   "id": "video-creation",
+   "category": "content",
+   "description": "Create explainer, animated or promotional videos",
+   "terms": [
+    "make a video",
+    "explainer video",
+    "animated video",
+    "animated clip",
+    "youtube short",
+    "motion graphics",
+    "promo video",
+    "render mp4",
+    "second video",
+    "video for youtube",
+    "reel",
+    "video on",
+    "shorts video",
+    "narrated video"
+   ],
+   "verify": "The file plays and sound matches"
+  },
+  {
+   "id": "ui-design",
+   "category": "design",
+   "description": "Design attractive, usable interfaces and pages",
+   "terms": [
+    "ui design",
+    "improve ui",
+    "landing page",
+    "make it look better",
+    "ugly",
+    "modern design",
+    "redesign",
+    "web page design",
+    "dashboard design",
+    "beautiful interface",
+    "visual polish",
+    "looks boring",
+    "looks plain",
+    "look premium",
+    "looks old",
+    "make it attractive",
+    "make it stylish",
+    "home page design",
+    "portfolio design",
+    "clean look",
+    "eye catching",
+    "better looking"
+   ],
+   "verify": "Checked in a real browser at phone and desktop width"
+  },
+  {
+   "id": "design-review",
+   "category": "design",
+   "description": "Critique an interface against usability and craft rules",
+   "terms": [
+    "design critique",
+    "review ui",
+    "heuristic evaluation",
+    "usability review",
+    "audit design",
+    "design feedback"
+   ],
+   "verify": "Findings refer to a visible element"
+  },
+  {
+   "id": "design-system",
+   "category": "design",
+   "description": "Create colours, typography, tokens and component rules",
+   "terms": [
+    "design system",
+    "design tokens",
+    "color palette",
+    "colour palette",
+    "font pairing",
+    "typography",
+    "style guide",
+    "component library",
+    "theme",
+    "suggest colors",
+    "good colors",
+    "good fonts",
+    "colors and fonts",
+    "which fonts go together",
+    "consistent look"
+   ],
+   "verify": "Contrast passes and tokens are used in code"
+  },
+  {
+   "id": "brand",
+   "category": "design",
+   "description": "Define or apply brand identity",
+   "terms": [
+    "brand identity",
+    "brand guidelines",
+    "logo usage",
+    "brand voice",
+    "visual identity",
+    "brand colours",
+    "logo",
+    "brand name",
+    "brand style"
+   ],
+   "verify": "Matches the owner's approved brand"
+  },
+  {
+   "id": "frontend-build",
+   "category": "software-engineering",
+   "description": "Build web pages and components in code",
+   "terms": [
+    "build website",
+    "react component",
+    "html css",
+    "tailwind",
+    "frontend",
+    "shadcn",
+    "mockup to code",
+    "build landing page",
+    "web app interface",
+    "next.js page",
+    "html page",
+    "code this design",
+    "responsive page",
+    "build ui"
+   ],
+   "verify": "Runs without console errors"
+  },
+  {
+   "id": "ux-research",
+   "category": "design",
+   "description": "Plan and analyse user research",
+   "terms": [
+    "user research",
+    "user interviews",
+    "personas",
+    "journey map",
+    "usability test",
+    "survey users",
+    "empathy map",
+    "talk to users",
+    "what users struggle with",
+    "understand users",
+    "user pain points",
+    "feedback from users"
+   ],
+   "verify": "Conclusions cite participants, not opinions"
+  },
+  {
+   "id": "seo-audit",
+   "category": "marketing-seo",
+   "description": "Audit and fix a website's search visibility",
+   "terms": [
+    "seo",
+    "technical seo",
+    "search ranking",
+    "rank higher",
+    "google indexing",
+    "not showing in google",
+    "search results",
+    "crawlability",
+    "sitemap",
+    "website audit",
+    "meta tags",
+    "page 5 of google",
+    "first page of google",
+    "nobody finds my site",
+    "google ranking",
+    "website not found on google",
+    "bring my site up",
+    "organic traffic"
+   ],
+   "verify": "Each issue lists the affected URL"
+  },
+  {
+   "id": "structured-data",
+   "category": "marketing-seo",
+   "description": "Create and validate schema.org markup",
+   "terms": [
+    "schema markup",
+    "structured data",
+    "json-ld",
+    "rich results",
+    "rich snippets"
+   ],
+   "verify": "Passes a validator"
+  },
+  {
+   "id": "ai-visibility",
+   "category": "marketing-seo",
+   "description": "Be found and cited by AI search and assistants",
+   "terms": [
+    "geo",
+    "generative engine optimization",
+    "ai overviews",
+    "cited by chatgpt",
+    "llms.txt",
+    "answer engine",
+    "perplexity",
+    "ai search visibility",
+    "aeo",
+    "when people ask chatgpt",
+    "recommended by ai",
+    "show up in ai answers",
+    "mentioned by chatgpt"
+   ],
+   "verify": "Prompts asked and answers received are recorded"
+  },
+  {
+   "id": "keyword-research",
+   "category": "marketing-seo",
+   "description": "Find and group search keywords",
+   "terms": [
+    "keyword research",
+    "find keywords",
+    "search volume",
+    "keyword clustering",
+    "keyword gap",
+    "search terms",
+    "keyword difficulty",
+    "what should i write about",
+    "topics to rank for",
+    "what people search for",
+    "traffic from google",
+    "topic ideas for search"
+   ],
+   "verify": "Volumes name their data source"
+  },
+  {
+   "id": "competitor-research",
+   "category": "marketing-seo",
+   "description": "Study competitors and their positioning",
+   "terms": [
+    "competitor analysis",
+    "competitors",
+    "competitive landscape",
+    "compare with competitors",
+    "rival products"
+   ],
+   "verify": "Facts link to a source"
+  },
+  {
+   "id": "link-building",
+   "category": "marketing-seo",
+   "description": "Study and earn backlinks and improve internal links",
+   "terms": [
+    "backlinks",
+    "link building",
+    "who links to",
+    "internal linking",
+    "outreach for links",
+    "referring domains"
+   ],
+   "verify": "Prospects were opened and are relevant"
+  },
+  {
+   "id": "seo-reference",
+   "category": "marketing-seo",
+   "description": "Reference reading for SEO",
+   "terms": [
+    "seo guide",
+    "learn seo",
+    "seo resources",
+    "list of seo tools"
+   ],
+   "verify": "Official source preferred"
+  },
+  {
+   "id": "marketing-strategy",
+   "category": "marketing-seo",
+   "description": "Plan marketing, launches and growth",
+   "terms": [
+    "marketing plan",
+    "product launch",
+    "launch campaign",
+    "go to market",
+    "growth ideas",
+    "marketing strategy",
+    "campaign",
+    "promote my app",
+    "get more users",
+    "get customers",
+    "reach more people",
+    "advertise plan",
+    "spread the word"
+   ],
+   "verify": "One goal and one number to measure it"
+  },
+  {
+   "id": "marketing-reference",
+   "category": "marketing-seo",
+   "description": "Reference lists of marketing tools and reading",
+   "terms": [
+    "marketing tools list",
+    "marketing resources",
+    "learn digital marketing"
+   ],
+   "verify": "Current price checked on the vendor's page"
+  },
+  {
+   "id": "conversion",
+   "category": "marketing-seo",
+   "description": "Raise the share of visitors who sign up or buy",
+   "terms": [
+    "conversion rate",
+    "cro",
+    "a/b test",
+    "ab testing",
+    "signup page",
+    "funnel",
+    "checkout drop off",
+    "increase signups",
+    "visitors do not sign up",
+    "nobody signs up",
+    "visitors leave",
+    "people do not buy",
+    "low signups",
+    "more registrations",
+    "landing page not converting"
+   ],
+   "verify": "A test has a hypothesis and enough visitors"
+  },
+  {
+   "id": "social-media",
+   "category": "marketing-seo",
+   "description": "Plan and write social media posts",
+   "terms": [
+    "social media",
+    "linkedin post",
+    "tweet",
+    "twitter thread",
+    "x posts",
+    "instagram caption",
+    "content for social",
+    "schedule posts",
+    "post about my project",
+    "post on linkedin",
+    "instagram post",
+    "reel caption",
+    "twitter post"
+   ],
+   "verify": "Nothing is posted without approval"
+  },
+  {
+   "id": "email-marketing",
+   "category": "marketing-seo",
+   "description": "Write newsletters and email sequences",
+   "terms": [
+    "email sequence",
+    "newsletter",
+    "drip campaign",
+    "welcome email",
+    "email marketing",
+    "lifecycle email",
+    "mail to subscribers",
+    "email to users",
+    "promotional mail"
+   ],
+   "verify": "Unsubscribe and consent are handled"
+  },
+  {
+   "id": "ads",
+   "category": "marketing-seo",
+   "description": "Plan and write paid advertising",
+   "terms": [
+    "google ads",
+    "facebook ads",
+    "meta ads",
+    "ppc",
+    "ad campaign",
+    "ad creative",
+    "paid advertising"
+   ],
+   "verify": "Spending starts only with approval"
+  },
+  {
+   "id": "pricing-strategy",
+   "category": "business",
+   "description": "Choose prices and plans",
+   "terms": [
+    "pricing strategy",
+    "set prices",
+    "pricing tiers",
+    "how much should i charge",
+    "subscription plans",
+    "how much to charge",
+    "what price",
+    "price my course",
+    "price for my service"
+   ],
+   "verify": "Assumptions are listed"
+  },
+  {
+   "id": "sales-outreach",
+   "category": "business",
+   "description": "Write to and follow up with potential customers",
+   "terms": [
+    "cold email",
+    "outreach",
+    "sales email",
+    "potential customers",
+    "follow up with leads",
+    "sales pitch",
+    "prospecting",
+    "message to clients",
+    "approach companies",
+    "pitch to client",
+    "mail to prospects"
+   ],
+   "verify": "Sent only after approval and within the law"
+  },
+  {
+   "id": "lead-generation",
+   "category": "business",
+   "description": "Find potential customers and contact details",
+   "terms": [
+    "find leads",
+    "lead list",
+    "find companies",
+    "business contacts",
+    "local businesses",
+    "prospect list",
+    "get clients list",
+    "contact numbers of businesses",
+    "phone numbers of shops",
+    "list of companies"
+   ],
+   "verify": "Contacts were checked and lawful to use"
+  },
+  {
+   "id": "product-management",
+   "category": "product",
+   "description": "Discover, prioritise and specify products",
+   "terms": [
+    "prd",
+    "product requirements",
+    "prioritise backlog",
+    "product strategy",
+    "product discovery",
+    "north star metric",
+    "what to build next",
+    "okr",
+    "feature prioritisation",
+    "roadmap for product",
+    "too many feature requests",
+    "what to do first",
+    "which feature first",
+    "mvp scope",
+    "product idea",
+    "what to build"
+   ],
+   "verify": "Decision criteria are written down"
+  },
+  {
+   "id": "project-management",
+   "category": "product",
+   "description": "Run projects: status, risks, sprints and stakeholders",
+   "terms": [
+    "project status",
+    "sprint planning",
+    "project plan",
+    "stakeholder update",
+    "risk log",
+    "gantt",
+    "retrospective",
+    "jira",
+    "track progress",
+    "deadline",
+    "status report",
+    "weekly update for manager"
+   ],
+   "verify": "Owners and dates are set"
+  },
+  {
+   "id": "corporate-operations",
+   "category": "business",
+   "description": "Finance, HR, legal, procurement and other company work",
+   "terms": [
+    "financial model",
+    "vendor evaluation",
+    "compare vendors",
+    "procurement",
+    "contract review",
+    "hr policy",
+    "budget",
+    "invoice",
+    "payroll",
+    "legal document",
+    "supplier",
+    "choose a supplier",
+    "company policy",
+    "expense report",
+    "employee",
+    "hiring process",
+    "invoice format"
+   ],
+   "verify": "A qualified person reviews the result"
+  },
+  {
+   "id": "job-search",
+   "category": "career",
+   "description": "Find jobs and tailor applications",
+   "terms": [
+    "find jobs",
+    "job search",
+    "tailor resume",
+    "cv",
+    "cover letter",
+    "job application",
+    "remote jobs",
+    "resume",
+    "update my cv",
+    "openings for",
+    "new job",
+    "apply for job",
+    "job vacancies",
+    "switch job",
+    "linkedin jobs",
+    "hiring"
+   ],
+   "verify": "Every line in the CV is true"
+  },
+  {
+   "id": "interview-prep",
+   "category": "learning",
+   "description": "Prepare for technical interviews",
+   "terms": [
+    "coding interview",
+    "interview preparation",
+    "prepare for interview",
+    "data structures and algorithms",
+    "system design interview",
+    "leetcode",
+    "have an interview",
+    "interview questions",
+    "mock interview",
+    "crack interview",
+    "dsa practice",
+    "google interview"
+   ],
+   "verify": "Weak topics were found by practice"
+  },
+  {
+   "id": "learning-roadmap",
+   "category": "learning",
+   "description": "Decide what to learn and in what order",
+   "terms": [
+    "learn from scratch",
+    "learning path",
+    "roadmap to become",
+    "where do i start",
+    "study plan",
+    "learn programming",
+    "teach me",
+    "skills to learn",
+    "become an engineer",
+    "tell me the path",
+    "how to become",
+    "what to learn next",
+    "course plan",
+    "beginner to advanced",
+    "career path"
+   ],
+   "verify": "Order and prerequisites are explained"
+  },
+  {
+   "id": "free-services",
+   "category": "reference",
+   "description": "Find free tiers of hosting, databases and other services",
+   "terms": [
+    "free hosting",
+    "host for free",
+    "free tier",
+    "free database",
+    "zero cost",
+    "free saas",
+    "free cloud",
+    "no credit card",
+    "do not want to pay",
+    "without paying",
+    "free server",
+    "free of cost",
+    "cheap hosting",
+    "no budget"
+   ],
+   "verify": "Limits confirmed on the provider's page"
+  },
+  {
+   "id": "prompt-library",
+   "category": "ai-agents",
+   "description": "Find ready-made prompts",
+   "terms": [
+    "prompt library",
+    "example prompts",
+    "prompt for chatgpt",
+    "ready made prompt",
+    "system prompt examples",
+    "find a prompt"
+   ],
+   "verify": "Tried on a real example"
+  },
+  {
+   "id": "persona-thinking",
+   "category": "content",
+   "description": "Look at a question through a known person's way of thinking",
+   "terms": [
+    "think like",
+    "what would steve jobs do",
+    "mental models of",
+    "perspective of a famous person",
+    "distill how someone thinks"
+   ],
+   "verify": "Marked as an interpretation"
+  },
+  {
+   "id": "workflow-automation",
+   "category": "automation",
+   "description": "Connect apps and automate processes without much code",
+   "terms": [
+    "automate workflow",
+    "n8n",
+    "zapier",
+    "connect apps",
+    "no code automation",
+    "move data between apps",
+    "without code",
+    "trigger when",
+    "whenever this happens send",
+    "form is filled send a message",
+    "automatically send",
+    "sync two apps",
+    "whatsapp message automation",
+    "google sheets automation",
+    "notify me when"
+   ],
+   "verify": "A test run is shown end to end"
+  },
+  {
+   "id": "agent-integrations",
+   "category": "ai-agents",
+   "description": "Connect an agent to SaaS applications",
+   "terms": [
+    "connect agent to slack",
+    "connect to notion",
+    "gmail integration",
+    "saas connector",
+    "app integration for agent",
+    "composio"
+   ],
+   "verify": "Least access needed was granted"
+  },
+  {
+   "id": "agent-orchestration",
+   "category": "ai-agents",
+   "description": "Coordinate several agents or sub-agents",
+   "terms": [
+    "multiple agents",
+    "several ai agents",
+    "multi agent",
+    "sub-agents",
+    "coordinate agents",
+    "parallel agents",
+    "team of agents",
+    "orchestrate",
+    "agents work together",
+    "agents in parallel",
+    "divide work between agents",
+    "three agents",
+    "many agents"
+   ],
+   "verify": "Each agent has one owner task and a budget"
+  },
+  {
+   "id": "agent-harness",
+   "category": "ai-agents",
+   "description": "Build or tune the system around an agent",
+   "terms": [
+    "agent harness",
+    "improve my agent setup",
+    "agent framework",
+    "hooks and commands",
+    "configure claude code"
+   ],
+   "verify": "Measured on the same tasks before and after"
+  },
+  {
+   "id": "personal-assistant",
+   "category": "ai-agents",
+   "description": "Run a personal AI assistant",
+   "terms": [
+    "personal assistant",
+    "chat with agent from phone",
+    "telegram bot assistant",
+    "remembers my preferences"
+   ],
+   "verify": "Access list was reviewed"
+  },
+  {
+   "id": "desktop-control",
+   "category": "automation",
+   "description": "Control a computer by voice or by clicking the screen",
+   "terms": [
+    "control my computer",
+    "voice control",
+    "click on desktop",
+    "operate desktop app",
+    "hands free"
+   ],
+   "verify": "Watched the first run"
+  },
+  {
+   "id": "context-saving",
+   "category": "ai-agents",
+   "description": "Use fewer tokens and keep long sessions working",
+   "terms": [
+    "context window",
+    "running out of context",
+    "reduce tokens",
+    "token usage",
+    "long session",
+    "compress context",
+    "save tokens",
+    "claude forgets",
+    "forgets earlier messages",
+    "session too long",
+    "hits the limit",
+    "token limit",
+    "usage limit"
+   ],
+   "verify": "Token use before and after"
+  },
+  {
+   "id": "concise-output",
+   "category": "ai-agents",
+   "description": "Make answers short and easy to act on",
+   "terms": [
+    "shorter answers",
+    "answer shorter",
+    "be concise",
+    "too long",
+    "no essays",
+    "less verbose",
+    "brief replies",
+    "wall of text",
+    "reply in short",
+    "answer in one line",
+    "stop explaining so much",
+    "keep answers short"
+   ],
+   "verify": "Nothing needed was dropped"
+  },
+  {
+   "id": "llm-app-development",
+   "category": "ai-agents",
+   "description": "Build applications on language models: RAG, chatbots, agents",
+   "terms": [
+    "build chatbot",
+    "rag",
+    "llm app",
+    "ai app",
+    "vector search app",
+    "agent template",
+    "langchain",
+    "build an ai agent",
+    "chatbot for my website",
+    "ai feature in my app",
+    "chat with my documents",
+    "ai assistant for my product"
+   ],
+   "verify": "Tested on real questions"
+  },
+  {
+   "id": "gemini-development",
+   "category": "ai-agents",
+   "description": "Use the Gemini API and SDK",
+   "terms": [
+    "gemini api",
+    "gemini sdk",
+    "google genai",
+    "gemini live api"
+   ],
+   "verify": "Model and SDK names match current docs"
+  },
+  {
+   "id": "mcp-building",
+   "category": "ai-agents",
+   "description": "Build an MCP server",
+   "terms": [
+    "build mcp server",
+    "create mcp server",
+    "expose api through mcp",
+    "mcp tools for my api"
+   ],
+   "verify": "Tools listed and called from a client"
+  },
+  {
+   "id": "mcp-discovery",
+   "category": "ai-agents",
+   "description": "Find an existing MCP server",
+   "terms": [
+    "which mcp server",
+    "find mcp server",
+    "mcp for database",
+    "mcp server list",
+    "mcp server can connect",
+    "connect claude to",
+    "mcp for",
+    "tool to connect"
+   ],
+   "verify": "Source and permissions of the server were read"
+  },
+  {
+   "id": "skill-discovery",
+   "category": "ai-agents",
+   "description": "Find an existing agent skill",
+   "terms": [
+    "find a skill",
+    "which skill",
+    "skill for this",
+    "browse skills",
+    "list of agent skills",
+    "plugin for",
+    "is there a skill",
+    "any skill for",
+    "plugin available"
+   ],
+   "verify": "The SKILL.md was read before use"
+  },
+  {
+   "id": "skill-authoring",
+   "category": "ai-agents",
+   "description": "Write or improve agent skills and plugins",
+   "terms": [
+    "create a skill",
+    "write skill.md",
+    "new skill",
+    "build plugin",
+    "claude code plugin",
+    "improve my skill"
+   ],
+   "verify": "The skill loads on a natural request"
+  },
+  {
+   "id": "enterprise-search",
+   "category": "research",
+   "description": "Search and ask questions over a company's own documents",
+   "terms": [
+    "company knowledge base",
+    "search internal documents",
+    "enterprise search",
+    "ask questions about our docs",
+    "internal wiki",
+    "search our documents",
+    "ask our company documents"
+   ],
+   "verify": "Answers link to the document"
+  }
+ ]
+}

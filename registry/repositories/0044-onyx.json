@@ -1,0 +1,97 @@
+{
+  "id": "onyx",
+  "number": 44,
+  "name": "Onyx",
+  "url": "https://github.com/onyx-dot-app/onyx",
+  "primary": "tool",
+  "secondary": [
+    "knowledge",
+    "agent"
+  ],
+  "purpose": "Self-hosted team assistant that indexes 50+ workplace apps with their permissions and answers questions over that knowledge.",
+  "useCases": [
+    "Company-wide search",
+    "private chat over internal documents"
+  ],
+  "provides": {
+    "enterprise-search": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://onyx.app/install_onyx.sh | bash"
+  },
+  "runtimes": [
+    "docker"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "note": "\"ee\" folders use the Onyx Enterprise License",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "onyx-dot-app/onyx",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "00b299e1078e42d2651ff084faae66d9474d869e",
+    "headDate": "2026-12-21T19:04:51Z",
+    "latestRelease": {
+      "tag": "v5.2.9",
+      "publishedAt": "2026-12-17T22:43:12Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:54.116Z"
+  },
+  "evidence": {
+    "files": 12693,
+    "treeTruncated": false,
+    "skillFiles": 17,
+    "skillFolders": {
+      ".agents/skills": 7,
+      ".agents/skills/greptile/skills": 3,
+      ".agents/skills/greptile/plugins/greptile/skills": 2,
+      "backend/onyx/skills/builtin": 2,
+      "backend/onyx/skills/builtin/deep-research/skills": 1,
+      "cli/internal": 1,
+      "extensions/agent-plugin/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 3,
+    "manifests": [
+      "package.json",
+      "pyproject.toml",
+      ".mcp.json"
+    ]
+  },
+  "limitations": "MIT except the \"ee\" folders, which use the Onyx Enterprise License and are never copied. Full mode is heavy; Lite mode cannot index documents."
+}

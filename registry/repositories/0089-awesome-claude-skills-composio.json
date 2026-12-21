@@ -1,0 +1,89 @@
+{
+  "id": "awesome-claude-skills-composio",
+  "number": 89,
+  "name": "Awesome Claude Skills (Composio)",
+  "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+  "primary": "skill",
+  "secondary": [
+    "knowledge",
+    "plugin",
+    "api"
+  ],
+  "purpose": "Directory of Claude skills that also holds around 30 general skills and more than 800 app-connection skills for Composio's gateway.",
+  "useCases": [
+    "Connect an agent to a SaaS app",
+    "find a practical skill"
+  ],
+  "provides": {
+    "skill-discovery": {
+      "strength": 2
+    },
+    "agent-integrations": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "See the connect-apps quick start in the README"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "COMPOSIO_API_KEY",
+      "provider": "Composio",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "per-folder",
+    "note": "README claims Apache-2.0; licence files only in some skill folders",
+    "files": []
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Only folders that carry their own licence file",
+    "include": [
+      "*"
+    ],
+    "perFolderLicence": true
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ComposioHQ/awesome-claude-skills",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+    "headDate": "2026-07-24T07:48:01Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:14.834Z"
+  },
+  "evidence": {
+    "files": 1142,
+    "treeTruncated": false,
+    "skillFiles": 864,
+    "skillFolders": {
+      "composio-skills": 832,
+      ".": 28,
+      "document-skills": 4
+    },
+    "commandFiles": 1,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "README states Apache-2.0 but there is no root licence file; only skill folders with their own licence file are preserved. App actions need a Composio account."
+}

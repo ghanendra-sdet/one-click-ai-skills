@@ -1,0 +1,132 @@
+{
+  "id": "claude-seo",
+  "number": 60,
+  "name": "Claude SEO",
+  "url": "https://github.com/AgriciDaniel/claude-seo",
+  "primary": "skill",
+  "secondary": [
+    "agent",
+    "plugin"
+  ],
+  "purpose": "Full SEO audit suite: technical checks, content quality, schema, images, sitemaps, local and AI-search visibility, with parallel sub-agents and a prioritised action plan.",
+  "useCases": [
+    "Audit a website",
+    "fix schema markup",
+    "check Core Web Vitals",
+    "prepare for AI Overviews"
+  ],
+  "provides": {
+    "seo-audit": {
+      "strength": 3,
+      "skills": [
+        "seo-audit",
+        "seo-technical",
+        "seo"
+      ]
+    },
+    "ai-visibility": {
+      "strength": 3,
+      "skills": [
+        "seo-geo"
+      ]
+    },
+    "keyword-research": {
+      "strength": 2,
+      "skills": [
+        "seo-cluster"
+      ]
+    },
+    "content-quality": {
+      "strength": 2,
+      "skills": [
+        "seo-content"
+      ]
+    },
+    "structured-data": {
+      "strength": 3,
+      "skills": [
+        "seo-schema"
+      ]
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add AgriciDaniel/claude-seo"
+  },
+  "runtimes": [
+    "python",
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "DATAFORSEO_API_KEY",
+      "provider": "DataForSEO",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "extensions"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "AgriciDaniel/claude-seo",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
+    "headDate": "2026-12-16T00:40:46Z",
+    "latestRelease": {
+      "tag": "v3.0.0",
+      "publishedAt": "2026-12-14T23:42:24Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:02.234Z"
+  },
+  "evidence": {
+    "files": 646,
+    "treeTruncated": false,
+    "skillFiles": 38,
+    "skillFolders": {
+      "skills": 30,
+      "extensions/banana/skills": 1,
+      "extensions/bing-webmaster/skills": 1,
+      "extensions/dataforseo/skills": 1,
+      "extensions/firecrawl/skills": 1,
+      "extensions/matomo/skills": 1,
+      "extensions/posthog/skills": 1,
+      "extensions/shopify/skills": 1,
+      "extensions/unlighthouse/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 24,
+    "manifests": [
+      "pyproject.toml",
+      "requirements.txt",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Works without keys; Google, Moz and DataForSEO data are optional extensions."
+}

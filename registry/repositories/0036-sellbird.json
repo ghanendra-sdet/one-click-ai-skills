@@ -1,0 +1,98 @@
+{
+  "id": "sellbird",
+  "number": 36,
+  "name": "Sellbird",
+  "url": "https://github.com/ethanplusai/sellbird",
+  "primary": "agent",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "Sales-outreach platform run by your coding agent: finds matching companies, finds and checks the contact, writes personal cold emails, sends after approval and handles replies.",
+  "useCases": [
+    "B2B prospecting",
+    "personalised cold email with approval"
+  ],
+  "provides": {
+    "sales-outreach": {
+      "strength": 3
+    },
+    "lead-generation": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "Clone the repository, then pip install -e ."
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "SMTP_PASSWORD",
+      "provider": "Your mailbox",
+      "required": true
+    },
+    {
+      "env": "INSTANTLY_API_KEY",
+      "provider": "Instantly",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "AGPL-3.0 allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ethanplusai/sellbird",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "b9787e43dd06f75fb000b42aab8cd611fd93abb4",
+    "headDate": "2026-12-11T07:23:39Z",
+    "latestRelease": {
+      "tag": "v0.5.0",
+      "publishedAt": "2026-11-25T08:37:30Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:49.037Z"
+  },
+  "evidence": {
+    "files": 325,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      "requirements.txt",
+      "Dockerfile",
+      "docker-compose.yml",
+      ".env.example"
+    ]
+  },
+  "limitations": "AGPL-3.0. Needs a Claude or ChatGPT plan and a mailbox. Cold email is regulated: follow the law where recipients live."
+}

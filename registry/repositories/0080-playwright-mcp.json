@@ -1,0 +1,92 @@
+{
+  "id": "playwright-mcp",
+  "number": 80,
+  "name": "Playwright MCP",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "primary": "mcp",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "Microsoft's MCP server that lets an agent operate a browser through accessibility snapshots instead of screenshots.",
+  "useCases": [
+    "Drive a site from an agent",
+    "explore an app before writing tests"
+  ],
+  "provides": {
+    "browser-automation": {
+      "strength": 3
+    },
+    "e2e-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "mcp",
+    "command": "npx @playwright/mcp@latest"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [
+    {
+      "name": "playwright",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest"
+      ]
+    }
+  ],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": true,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "microsoft/playwright-mcp",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "d999f6290b793329fb243f2c3f2a7313439a4264",
+    "headDate": "2026-12-21T14:50:52Z",
+    "latestRelease": {
+      "tag": "v0.0.88",
+      "publishedAt": "2026-12-17T23:28:40Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:23:10.478Z"
+  },
+  "evidence": {
+    "files": 45,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "Dockerfile",
+      "server.json"
+    ]
+  },
+  "limitations": "Upstream says coding agents may do better with the Playwright CLI and skills, which use fewer tokens."
+}

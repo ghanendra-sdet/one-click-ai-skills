@@ -1,0 +1,1031 @@
+{
+ "description": "Development set. expectedIntent: any of these may rank first. mustInclude: at least one of each group must be selected. expectedSources: at least one must be selected or offered.",
+ "cases": [
+  {
+   "id": "dev-01",
+   "domain": "architecture",
+   "request": "Create a complete architecture diagram of this project",
+   "expectedIntent": [
+    "diagram-design",
+    "architecture-analysis",
+    "code-graph"
+   ],
+   "mustInclude": [
+    [
+     "diagram-design"
+    ],
+    [
+     "code-graph",
+     "architecture-analysis"
+    ]
+   ],
+   "expectedSources": [
+    "graphify",
+    "diagram-design"
+   ],
+   "verification": "boxes match real modules"
+  },
+  {
+   "id": "dev-02",
+   "domain": "architecture",
+   "request": "Create a diagram of this codebase",
+   "expectedIntent": [
+    "diagram-design",
+    "code-graph",
+    "architecture-analysis"
+   ],
+   "mustInclude": [
+    [
+     "diagram-design"
+    ]
+   ],
+   "expectedSources": [
+    "diagram-design",
+    "graphify"
+   ],
+   "verification": "boxes match real modules"
+  },
+  {
+   "id": "dev-03",
+   "domain": "architecture",
+   "request": "Show me how this application works internally",
+   "expectedIntent": [
+    "architecture-analysis",
+    "code-graph"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ],
+   "verification": "claims cite files"
+  },
+  {
+   "id": "dev-04",
+   "domain": "architecture",
+   "request": "Map all modules and dependencies",
+   "expectedIntent": [
+    "code-graph",
+    "architecture-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ],
+   "verification": "claims cite files"
+  },
+  {
+   "id": "dev-05",
+   "domain": "architecture",
+   "request": "Understand this large codebase",
+   "expectedIntent": [
+    "code-graph",
+    "architecture-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ],
+   "verification": "claims cite files"
+  },
+  {
+   "id": "dev-06",
+   "domain": "architecture",
+   "request": "Design a complete payment gateway",
+   "expectedIntent": [
+    "system-design"
+   ],
+   "mustInclude": [
+    [
+     "api-design",
+     "security-audit"
+    ]
+   ],
+   "expectedSources": [
+    "system-design-primer",
+    "addy-agent-skills"
+   ],
+   "verification": "trade-offs stated"
+  },
+  {
+   "id": "dev-07",
+   "domain": "engineering",
+   "request": "Find bugs in this code",
+   "expectedIntent": [
+    "code-review",
+    "debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "addy-agent-skills",
+    "compound-engineering",
+    "mattpocock-skills",
+    "ponytail"
+   ],
+   "verification": "each finding reproduced"
+  },
+  {
+   "id": "dev-08",
+   "domain": "engineering",
+   "request": "Review my pull request before I merge it",
+   "expectedIntent": [
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "compound-engineering",
+    "superpowers"
+   ],
+   "verification": "findings cite lines"
+  },
+  {
+   "id": "dev-09",
+   "domain": "engineering",
+   "request": "The app crashes on startup, figure out why",
+   "expectedIntent": [
+    "debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "addy-agent-skills",
+    "mattpocock-skills"
+   ],
+   "verification": "root cause shown"
+  },
+  {
+   "id": "dev-10",
+   "domain": "engineering",
+   "request": "Refactor this messy module without changing behaviour",
+   "expectedIntent": [
+    "refactoring"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mattpocock-skills",
+    "addy-agent-skills",
+    "ponytail"
+   ],
+   "verification": "tests still pass"
+  },
+  {
+   "id": "dev-11",
+   "domain": "engineering",
+   "request": "Add unit tests for the utils folder",
+   "expectedIntent": [
+    "unit-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "qa-skills",
+    "mattpocock-skills",
+    "addy-agent-skills"
+   ],
+   "verification": "tests fail without the code"
+  },
+  {
+   "id": "dev-12",
+   "domain": "engineering",
+   "request": "Design a REST API for orders",
+   "expectedIntent": [
+    "api-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills"
+   ],
+   "verification": "contract reviewed"
+  },
+  {
+   "id": "dev-13",
+   "domain": "engineering",
+   "request": "Set up a CI pipeline that runs on every push",
+   "expectedIntent": [
+    "ci-cd"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "qa-skills"
+   ],
+   "verification": "pipeline run is green"
+  },
+  {
+   "id": "dev-14",
+   "domain": "engineering",
+   "request": "Stop over-engineering and keep this change small",
+   "expectedIntent": [
+    "minimal-code"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "ponytail"
+   ],
+   "verification": "diff is minimal"
+  },
+  {
+   "id": "dev-15",
+   "domain": "engineering",
+   "request": "Get the latest docs for Next.js routing",
+   "expectedIntent": [
+    "library-docs"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "context7"
+   ],
+   "verification": "version matches project"
+  },
+  {
+   "id": "dev-16",
+   "domain": "qa",
+   "request": "Test this application thoroughly",
+   "expectedIntent": [
+    "test-strategy",
+    "e2e-testing",
+    "exploratory-testing"
+   ],
+   "mustInclude": [
+    [
+     "e2e-testing"
+    ]
+   ],
+   "expectedSources": [
+    "qa-skills",
+    "playwright-mcp"
+   ],
+   "verification": "report shows real runs"
+  },
+  {
+   "id": "dev-17",
+   "domain": "qa",
+   "request": "Test the login functionality",
+   "expectedIntent": [
+    "e2e-testing",
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "playwright-skill",
+    "playwright-mcp"
+   ],
+   "verification": "report shows real runs"
+  },
+  {
+   "id": "dev-18",
+   "domain": "qa",
+   "request": "Automate the checkout process",
+   "expectedIntent": [
+    "e2e-testing",
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "playwright-skill",
+    "playwright-mcp",
+    "qa-skills"
+   ],
+   "verification": "report shows real runs"
+  },
+  {
+   "id": "dev-19",
+   "domain": "qa",
+   "request": "Write a test plan for the next release",
+   "expectedIntent": [
+    "test-strategy"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ],
+   "verification": "risks mapped to tests"
+  },
+  {
+   "id": "dev-20",
+   "domain": "qa",
+   "request": "Check our REST endpoints with automated tests",
+   "expectedIntent": [
+    "api-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "keploy",
+    "qa-skills"
+   ],
+   "verification": "status and body asserted"
+  },
+  {
+   "id": "dev-21",
+   "domain": "qa",
+   "request": "Test my Android app on different screen sizes",
+   "expectedIntent": [
+    "mobile-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "agent-qa",
+    "mobile-agent-testers",
+    "qa-skills"
+   ],
+   "verification": "evidence per device"
+  },
+  {
+   "id": "dev-22",
+   "domain": "qa",
+   "request": "Load test the search endpoint",
+   "expectedIntent": [
+    "performance-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ],
+   "verification": "numbers recorded"
+  },
+  {
+   "id": "dev-23",
+   "domain": "qa",
+   "request": "Is my website accessible for screen readers?",
+   "expectedIntent": [
+    "accessibility"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "chrome-devtools-mcp",
+    "addy-agent-skills"
+   ],
+   "verification": "WCAG items cited"
+  },
+  {
+   "id": "dev-24",
+   "domain": "qa",
+   "request": "How do I evaluate the quality of an AI agent?",
+   "expectedIntent": [
+    "ai-agent-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "awesome-ai-agent-testing",
+    "qa-skills"
+   ],
+   "verification": "metric defined"
+  },
+  {
+   "id": "dev-25",
+   "domain": "browser",
+   "request": "Fill in this web form automatically every day",
+   "expectedIntent": [
+    "browser-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "playwright-skill",
+    "playwright-mcp",
+    "stagehand"
+   ],
+   "verification": "final state checked"
+  },
+  {
+   "id": "dev-26",
+   "domain": "browser",
+   "request": "Scrape this website",
+   "expectedIntent": [
+    "web-scraping"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scrapling",
+    "crawl4ai"
+   ],
+   "verification": "row count and sample checked"
+  },
+  {
+   "id": "dev-27",
+   "domain": "browser",
+   "request": "Extract product prices from an online shop into JSON",
+   "expectedIntent": [
+    "web-scraping"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scrapling",
+    "crawl4ai",
+    "scrapegraph-ai"
+   ],
+   "verification": "row count and sample checked"
+  },
+  {
+   "id": "dev-28",
+   "domain": "browser",
+   "request": "Why is my page loading so slowly in Chrome?",
+   "expectedIntent": [
+    "performance-testing",
+    "browser-debugging"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "chrome-devtools-mcp",
+    "addy-agent-skills",
+    "qa-skills"
+   ],
+   "verification": "before and after numbers"
+  },
+  {
+   "id": "dev-29",
+   "domain": "browser",
+   "request": "Build a client for this site, it has no public API",
+   "expectedIntent": [
+    "api-reverse-engineering"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "reverse-api-engineer"
+   ],
+   "verification": "client call returns data"
+  },
+  {
+   "id": "dev-30",
+   "domain": "security",
+   "request": "Find security vulnerabilities",
+   "expectedIntent": [
+    "security-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix"
+   ],
+   "verification": "each finding has a proof"
+  },
+  {
+   "id": "dev-31",
+   "domain": "security",
+   "request": "Do an authorised penetration test of my staging server",
+   "expectedIntent": [
+    "penetration-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "strix",
+    "claude-bughunter"
+   ],
+   "verification": "proof of concept and scope"
+  },
+  {
+   "id": "dev-32",
+   "domain": "security",
+   "request": "Check this repo for leaked secrets and unsafe input handling",
+   "expectedIntent": [
+    "security-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix"
+   ],
+   "verification": "each finding has a proof"
+  },
+  {
+   "id": "dev-33",
+   "domain": "security",
+   "request": "Reverse engineer this desktop app feature",
+   "expectedIntent": [
+    "reverse-engineering"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "rea"
+   ],
+   "verification": "evidence attached"
+  },
+  {
+   "id": "dev-34",
+   "domain": "research",
+   "request": "Research this technology",
+   "expectedIntent": [
+    "web-research",
+    "trend-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "last30days"
+   ],
+   "verification": "sources cited"
+  },
+  {
+   "id": "dev-35",
+   "domain": "research",
+   "request": "What are people saying about Bun on Reddit this month?",
+   "expectedIntent": [
+    "trend-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "last30days"
+   ],
+   "verification": "sources dated and cited"
+  },
+  {
+   "id": "dev-36",
+   "domain": "research",
+   "request": "Do a literature review on protein folding",
+   "expectedIntent": [
+    "literature-review",
+    "scientific-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scientific-agent-skills"
+   ],
+   "verification": "papers exist"
+  },
+  {
+   "id": "dev-37",
+   "domain": "design",
+   "request": "Improve the UI of this page",
+   "expectedIntent": [
+    "ui-design",
+    "design-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "impeccable",
+    "hallmark",
+    "ui-ux-pro-max"
+   ],
+   "verification": "checked in a browser"
+  },
+  {
+   "id": "dev-38",
+   "domain": "design",
+   "request": "Build a modern landing page",
+   "expectedIntent": [
+    "ui-design",
+    "frontend-build"
+   ],
+   "mustInclude": [
+    [
+     "frontend-build",
+     "ui-design"
+    ]
+   ],
+   "expectedSources": [
+    "hallmark",
+    "ui-ux-pro-max",
+    "impeccable",
+    "taste-skill",
+    "anthropic-skills"
+   ],
+   "verification": "checked in a browser"
+  },
+  {
+   "id": "dev-39",
+   "domain": "design",
+   "request": "Pick a colour palette and font pairing for a fintech product",
+   "expectedIntent": [
+    "design-system",
+    "ui-design",
+    "brand"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "ui-ux-pro-max"
+   ],
+   "verification": "contrast checked"
+  },
+  {
+   "id": "dev-40",
+   "domain": "design",
+   "request": "Plan user interviews for a new feature",
+   "expectedIntent": [
+    "ux-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "awesome-ux-skills"
+   ],
+   "verification": "questions map to goals"
+  },
+  {
+   "id": "dev-41",
+   "domain": "design",
+   "request": "Create a design system with reusable tokens",
+   "expectedIntent": [
+    "design-system"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "ui-ux-pro-max",
+    "awesome-design-md",
+    "stitch-skills"
+   ],
+   "verification": "tokens used in code"
+  },
+  {
+   "id": "dev-42",
+   "domain": "seo",
+   "request": "Analyze the technical SEO of my website",
+   "expectedIntent": [
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo"
+   ],
+   "verification": "issues cite URLs"
+  },
+  {
+   "id": "dev-43",
+   "domain": "seo",
+   "request": "Improve my website SEO",
+   "expectedIntent": [
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo",
+    "illyism-seo-skills"
+   ],
+   "verification": "issues cite URLs"
+  },
+  {
+   "id": "dev-44",
+   "domain": "seo",
+   "request": "Find keywords my competitors rank for",
+   "expectedIntent": [
+    "keyword-research",
+    "competitor-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "open-seo"
+   ],
+   "verification": "volumes have a source"
+  },
+  {
+   "id": "dev-45",
+   "domain": "seo",
+   "request": "Get my brand cited by ChatGPT and AI Overviews",
+   "expectedIntent": [
+    "ai-visibility"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo"
+   ],
+   "verification": "prompts and answers recorded"
+  },
+  {
+   "id": "dev-46",
+   "domain": "marketing",
+   "request": "Write copy for our pricing page",
+   "expectedIntent": [
+    "copywriting"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills",
+    "marketing-copy"
+   ],
+   "verification": "claims are true"
+  },
+  {
+   "id": "dev-47",
+   "domain": "marketing",
+   "request": "Plan a product launch campaign",
+   "expectedIntent": [
+    "marketing-strategy"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills"
+   ],
+   "verification": "goal and metric set"
+  },
+  {
+   "id": "dev-48",
+   "domain": "marketing",
+   "request": "Write a cold email to potential customers",
+   "expectedIntent": [
+    "sales-outreach"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "sellbird",
+    "marketing-skills"
+   ],
+   "verification": "claims are true"
+  },
+  {
+   "id": "dev-49",
+   "domain": "marketing",
+   "request": "Increase the conversion rate of our signup page",
+   "expectedIntent": [
+    "conversion"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills"
+   ],
+   "verification": "test has a hypothesis"
+  },
+  {
+   "id": "dev-50",
+   "domain": "content",
+   "request": "Write a blog post about test automation",
+   "expectedIntent": [
+    "blog-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-blog"
+   ],
+   "verification": "sources cited"
+  },
+  {
+   "id": "dev-51",
+   "domain": "content",
+   "request": "Make this text sound less like AI",
+   "expectedIntent": [
+    "humanize-text"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "humanizer"
+   ],
+   "verification": "facts unchanged"
+  },
+  {
+   "id": "dev-52",
+   "domain": "content",
+   "request": "Make an explainer video about how DNS works",
+   "expectedIntent": [
+    "video-creation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "explainer-video"
+   ],
+   "verification": "video plays"
+  },
+  {
+   "id": "dev-53",
+   "domain": "content",
+   "request": "Summarize this long article",
+   "expectedIntent": [
+    "summarize"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "fabric"
+   ],
+   "verification": "points traceable"
+  },
+  {
+   "id": "dev-54",
+   "domain": "documentation",
+   "request": "Write a detailed technical document",
+   "expectedIntent": [
+    "technical-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "article-writing-skills",
+    "anthropic-skills"
+   ],
+   "verification": "commands were run"
+  },
+  {
+   "id": "dev-55",
+   "domain": "documentation",
+   "request": "Turn these meeting notes into a Word document",
+   "expectedIntent": [
+    "document-files"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ],
+   "verification": "file opens"
+  },
+  {
+   "id": "dev-56",
+   "domain": "documentation",
+   "request": "Make a PowerPoint deck for the board",
+   "expectedIntent": [
+    "presentation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ],
+   "verification": "slides rendered"
+  },
+  {
+   "id": "dev-57",
+   "domain": "data",
+   "request": "Convert a folder of PDFs to Markdown",
+   "expectedIntent": [
+    "document-conversion"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "markitdown"
+   ],
+   "verification": "headings and tables kept"
+  },
+  {
+   "id": "dev-58",
+   "domain": "data",
+   "request": "Analyse this CSV and find trends",
+   "expectedIntent": [
+    "data-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scientific-agent-skills"
+   ],
+   "verification": "numbers recomputed"
+  },
+  {
+   "id": "dev-59",
+   "domain": "data",
+   "request": "Train a neural network to classify images",
+   "expectedIntent": [
+    "machine-learning"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "tensorflow",
+    "scientific-agent-skills"
+   ],
+   "verification": "held-out score"
+  },
+  {
+   "id": "dev-60",
+   "domain": "product",
+   "request": "Write a PRD for a referral feature",
+   "expectedIntent": [
+    "product-management"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "pm-skills"
+   ],
+   "verification": "goals measurable"
+  },
+  {
+   "id": "dev-61",
+   "domain": "product",
+   "request": "Prioritise my product backlog",
+   "expectedIntent": [
+    "product-management"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "pm-skills"
+   ],
+   "verification": "criteria stated"
+  },
+  {
+   "id": "dev-62",
+   "domain": "product",
+   "request": "Break this feature into a step by step implementation plan",
+   "expectedIntent": [
+    "project-planning"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "compound-engineering",
+    "addy-agent-skills"
+   ],
+   "verification": "steps testable"
+  },
+  {
+   "id": "dev-63",
+   "domain": "learning",
+   "request": "I want to learn DevOps from scratch, where do I start?",
+   "expectedIntent": [
+    "learning-roadmap"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "developer-roadmap"
+   ],
+   "verification": "order explained"
+  },
+  {
+   "id": "dev-64",
+   "domain": "learning",
+   "request": "Help me prepare for a coding interview",
+   "expectedIntent": [
+    "interview-prep"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "coding-interview-university",
+    "system-design-primer"
+   ],
+   "verification": "gaps listed"
+  },
+  {
+   "id": "dev-65",
+   "domain": "automation",
+   "request": "Automate moving new leads from a form to Slack without code",
+   "expectedIntent": [
+    "workflow-automation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "n8n-workflows"
+   ],
+   "verification": "test run shown"
+  },
+  {
+   "id": "dev-66",
+   "domain": "automation",
+   "request": "Coordinate several AI agents on one project",
+   "expectedIntent": [
+    "agent-orchestration"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "paperclip",
+    "superpowers"
+   ],
+   "verification": "budgets and owners set"
+  },
+  {
+   "id": "dev-67",
+   "domain": "agents",
+   "request": "Which MCP server can connect to Postgres?",
+   "expectedIntent": [
+    "mcp-discovery"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "awesome-mcp-servers"
+   ],
+   "verification": "server source checked"
+  },
+  {
+   "id": "dev-68",
+   "domain": "agents",
+   "request": "Create a new skill for my agent",
+   "expectedIntent": [
+    "skill-authoring"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ],
+   "verification": "skill triggers"
+  },
+  {
+   "id": "dev-69",
+   "domain": "agents",
+   "request": "My agent keeps running out of context window",
+   "expectedIntent": [
+    "context-saving"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "context-mode",
+    "caveman"
+   ],
+   "verification": "usage before and after"
+  },
+  {
+   "id": "dev-70",
+   "domain": "career",
+   "request": "Find me remote QA jobs and tailor my resume",
+   "expectedIntent": [
+    "job-search"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "career-ops"
+   ],
+   "verification": "facts from the CV"
+  },
+  {
+   "id": "dev-71",
+   "domain": "free",
+   "request": "Where can I host a small app for free?",
+   "expectedIntent": [
+    "free-services"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "free-for-dev"
+   ],
+   "verification": "tier confirmed"
+  }
+ ]
+}

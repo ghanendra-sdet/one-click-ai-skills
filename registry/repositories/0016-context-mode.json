@@ -1,0 +1,89 @@
+{
+  "id": "context-mode",
+  "number": 16,
+  "name": "Context Mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "primary": "plugin",
+  "secondary": [
+    "mcp",
+    "tool"
+  ],
+  "purpose": "Local plugin that keeps large tool output (logs, test runs, page snapshots) out of the agent's context window and makes it searchable on demand.",
+  "useCases": [
+    "Long sessions that run out of context",
+    "reading large logs"
+  ],
+  "provides": {
+    "context-saving": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "npm i -g context-mode"
+  },
+  "runtimes": [
+    "node24"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "Elastic-2.0",
+    "basis": "source-available",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Elastic-2.0 is source-available: local use is allowed, offering it as a service is not",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "mksglu/context-mode",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "08a3988631ecbcda0e440df94cc5b1bb95736962",
+    "headDate": "2026-12-21T18:49:50Z",
+    "latestRelease": {
+      "tag": "v2.2.23",
+      "publishedAt": "2026-12-21T04:56:30Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:39.603Z"
+  },
+  "evidence": {
+    "files": 890,
+    "treeTruncated": false,
+    "skillFiles": 13,
+    "skillFolders": {
+      "plugins/claude-code/codex/skills": 3,
+      "plugins/claude-code/pi/skills": 3,
+      "plugins/claude-code/skills": 3,
+      "skills": 3,
+      ".claude/skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Elastic License 2.0 (source-available, not open source). The hosted Context Mode Gateway is a paid, separate product."
+}

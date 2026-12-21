@@ -1,0 +1,115 @@
+{
+  "id": "stitch-skills",
+  "number": 15,
+  "name": "Google Stitch Skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "primary": "skill",
+  "secondary": [
+    "mcp",
+    "api"
+  ],
+  "purpose": "Google Labs skills for the Stitch design tool: generate screens, manage design systems, extract DESIGN.md and convert designs to React, React Native or shadcn/ui code.",
+  "useCases": [
+    "Generate UI screens with Stitch",
+    "turn a Stitch design into React code"
+  ],
+  "provides": {
+    "ui-design": {
+      "strength": 2,
+      "skills": [
+        "generate-design"
+      ]
+    },
+    "design-system": {
+      "strength": 2,
+      "skills": [
+        "manage-design-system",
+        "design-md"
+      ]
+    },
+    "frontend-build": {
+      "strength": 1,
+      "skills": [
+        "react-components",
+        "shadcn-ui"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add google-labs-code/stitch-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "STITCH_API_KEY",
+      "provider": "Google Stitch",
+      "required": true
+    }
+  ],
+  "mcpServers": [
+    {
+      "name": "stitch",
+      "transport": "http",
+      "url": "https://stitch.googleapis.com/mcp",
+      "headers": {
+        "X-Goog-Api-Key": "STITCH_API_KEY"
+      },
+      "paid": false
+    }
+  ],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "plugins"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "google-labs-code/stitch-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "10b1e077b1f59054af29a3bce87988741f4784e3",
+    "headDate": "2026-12-16T22:04:54Z",
+    "latestRelease": {
+      "tag": "v1.0",
+      "publishedAt": "2026-05-18T18:02:32Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:38.632Z"
+  },
+  "evidence": {
+    "files": 111,
+    "treeTruncated": false,
+    "skillFiles": 16,
+    "skillFolders": {
+      "plugins/stitch-design/skills": 6,
+      "plugins/stitch-build/skills": 5,
+      "plugins/stitch-utilities/skills": 5
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Needs the remote Stitch MCP server and a Stitch API key or Google Cloud sign-in."
+}

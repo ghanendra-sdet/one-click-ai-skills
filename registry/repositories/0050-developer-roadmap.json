@@ -1,0 +1,74 @@
+{
+  "id": "developer-roadmap",
+  "number": 50,
+  "name": "roadmap.sh",
+  "url": "https://github.com/kamranahmedse/developer-roadmap",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Source of roadmap.sh: interactive learning roadmaps, best practices and questions for developer roles and technologies.",
+  "useCases": [
+    "Plan what to learn next",
+    "see the skills for a role"
+  ],
+  "provides": {
+    "learning-roadmap": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read https://roadmap.sh"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "LicenseRef-roadmap.sh",
+    "basis": "restricted",
+    "note": "Personal use only; republishing not allowed",
+    "files": [
+      "license"
+    ]
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "The licence restricts copying the content",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "nilbuild/developer-roadmap",
+    "renamed": true,
+    "defaultBranch": "master",
+    "headSha": "f9106ff1782df6bbe9a6182ed24066ea8d1d51b0",
+    "headDate": "2026-12-21T17:29:47Z",
+    "latestRelease": {
+      "tag": "4.0",
+      "publishedAt": "2023-01-05T18:38:46Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:57.011Z"
+  },
+  "evidence": {
+    "files": 11507,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "limitations": "Own licence: personal use only, content may not be republished, so it is linked, not copied. GitHub now redirects this repository to nilbuild/developer-roadmap."
+}

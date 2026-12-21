@@ -47,6 +47,10 @@
 
 4. Open a pull request. The **Registry check** workflow re-runs these checks plus a full clean install.
 
+## Correct a record or improve the router
+
+The 98 source records in `registry/repositories/` are generated. Edit `inventory/curation.json` or `registry/capabilities.json`, then run `npm run records`, `npm run docs`, `npm test` and `npm run eval`. If a request was routed badly, add it to `evals/routing-casual.json` with the capability you expected. Leave the held-out and blind files alone: they show how the router does on requests it was not tuned for.
+
 ## Rules for listed repos
 
 - A clear open-source license, and linked to the original: we never copy other people's code into this repo.

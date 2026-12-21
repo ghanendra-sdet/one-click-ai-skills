@@ -1,0 +1,69 @@
+{
+  "id": "voltagent-claude-code-skills",
+  "number": 88,
+  "name": "VoltAgent Agent Skills List",
+  "url": "https://github.com/VoltAgent/claude-code-skills",
+  "primary": "knowledge",
+  "secondary": [
+    "skill"
+  ],
+  "purpose": "Hand-picked directory of agent skills published by known engineering teams and the community, with install paths for each agent.",
+  "useCases": [
+    "Find an official skill from a vendor"
+  ],
+  "provides": {
+    "skill-discovery": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "VoltAgent/claude-code-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "ce4763dc3ae92b1b6d1afb95ac8fc3d3fcdabdad",
+    "headDate": "2026-12-21T15:05:40Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:14.829Z"
+  },
+  "evidence": {
+    "files": 6,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "A list of links: it holds no skills itself."
+}

@@ -1,0 +1,66 @@
+{
+  "id": "free-for-dev",
+  "number": 28,
+  "name": "free-for.dev",
+  "url": "https://github.com/ripienaar/free-for-dev",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Curated list of SaaS, PaaS and IaaS products that have a real free tier for developers.",
+  "useCases": [
+    "Find free hosting, databases, email or monitoring",
+    "plan a zero-cost stack"
+  ],
+  "provides": {
+    "free-services": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read https://free-for.dev"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "link-only",
+  "license": {
+    "spdx": "NONE",
+    "basis": "none",
+    "files": []
+  },
+  "preservation": {
+    "tier": "D",
+    "mode": "metadata",
+    "eligible": false,
+    "reason": "No licence found, so all rights are reserved by the author",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ripienaar/free-for-dev",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "56340977603897d21c901875ad6e9d82caa301df",
+    "headDate": "2026-12-21T15:01:50Z",
+    "latestRelease": null,
+    "language": "HTML",
+    "checkedAt": "2026-12-21T19:22:44.987Z"
+  },
+  "evidence": {
+    "files": 10,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "No licence in the repository, so it is linked, not copied. Free tiers change; confirm on the provider's page."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "caveman",
+  "number": 91,
+  "name": "Caveman",
+  "url": "https://github.com/JuliusBrussee/caveman",
+  "primary": "skill",
+  "secondary": [
+    "plugin",
+    "tool"
+  ],
+  "purpose": "Makes agents answer in very short form to cut output tokens, with extras for terse commits, reviews and context compression.",
+  "useCases": [
+    "Reduce token use",
+    "get blunt, short answers"
+  ],
+  "provides": {
+    "concise-output": {
+      "strength": 3
+    },
+    "context-saving": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add JuliusBrussee/caveman -g"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE",
+      "LICENSE-MIT",
+      "NOTICE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "JuliusBrussee/caveman",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
+    "headDate": "2026-12-08T11:03:31Z",
+    "latestRelease": {
+      "tag": "v5.1.0",
+      "publishedAt": "2026-11-30T05:32:43Z"
+    },
+    "language": "Go",
+    "checkedAt": "2026-12-21T19:23:16.174Z"
+  },
+  "evidence": {
+    "files": 1950,
+    "treeTruncated": false,
+    "skillFiles": 28,
+    "skillFolders": {
+      "skills": 22,
+      "plugins/caveman/skills": 6
+    },
+    "commandFiles": 16,
+    "agentFiles": 6,
+    "manifests": [
+      "package.json",
+      "go.mod",
+      "Dockerfile",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "The separate Caveman Code app is optional."
+}

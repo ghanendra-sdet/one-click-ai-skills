@@ -1,0 +1,86 @@
+{
+  "id": "taste-skill",
+  "number": 75,
+  "name": "Taste Skill",
+  "url": "https://github.com/Leonxlnx/taste-skill",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "Front-end design skill that picks a layout, writes copy, builds the page and checks it in a browser, with sub-skills for styles and redesigns.",
+  "useCases": [
+    "Build a portfolio or landing page",
+    "redesign a dashboard"
+  ],
+  "provides": {
+    "ui-design": {
+      "strength": 2
+    },
+    "frontend-build": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Leonxlnx/taste-skill",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+    "headDate": "2026-12-17T22:29:58Z",
+    "latestRelease": {
+      "tag": "v2.6.0",
+      "publishedAt": "2026-12-17T20:32:50Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:23:08.824Z"
+  },
+  "evidence": {
+    "files": 3822,
+    "treeTruncated": false,
+    "skillFiles": 17,
+    "skillFolders": {
+      "skills/taste-skill/subskills": 15,
+      "skills": 2
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Scripts need Node 22+ and a Chromium browser."
+}

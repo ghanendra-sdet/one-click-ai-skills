@@ -1,0 +1,91 @@
+{
+  "id": "freefall",
+  "number": 27,
+  "name": "Freefall",
+  "url": "https://github.com/walidboulanouar/freefall",
+  "primary": "agent",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "Voice and screen agent for the desktop: you speak, it watches the screen and clicks. Works with hosted models or a local one.",
+  "useCases": [
+    "Hands-free computer control",
+    "automate desktop apps with no API"
+  ],
+  "provides": {
+    "desktop-control": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://walidboulanouar.github.io/freefall/install.sh | sh"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    },
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "walidboulanouar/freefall",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "67d375713405aab12cea4bc5eadab121d822af71",
+    "headDate": "2026-12-18T07:10:24Z",
+    "latestRelease": {
+      "tag": "v0.3.0",
+      "publishedAt": "2026-12-17T06:43:31Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:44.937Z"
+  },
+  "evidence": {
+    "files": 770,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml",
+      ".env.example"
+    ]
+  },
+  "limitations": "macOS 14+ on Apple silicon; Windows and Linux are previews. Needs screen-recording and accessibility permission."
+}

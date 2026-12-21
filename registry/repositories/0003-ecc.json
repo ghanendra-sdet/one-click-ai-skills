@@ -1,0 +1,113 @@
+{
+  "id": "ecc",
+  "number": 3,
+  "name": "ECC",
+  "url": "https://github.com/affaan-m/ecc",
+  "primary": "plugin",
+  "secondary": [
+    "skill",
+    "agent"
+  ],
+  "purpose": "A large cross-agent engineering harness: hundreds of skills plus sub-agents, commands and hooks for planning, reviewing, testing and securing code in Claude Code, Codex, Cursor and others.",
+  "useCases": [
+    "Set up a full engineering workflow for an agent",
+    "language-specific review and testing guidance"
+  ],
+  "provides": {
+    "code-review": {
+      "strength": 1
+    },
+    "security-audit": {
+      "strength": 1
+    },
+    "unit-testing": {
+      "strength": 1
+    },
+    "agent-orchestration": {
+      "strength": 1
+    },
+    "skill-discovery": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "npx ecc-universal@2.2.3 setup"
+  },
+  "runtimes": [
+    "node",
+    "git"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "freemium",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "agents",
+      "commands"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "affaan-m/ECC",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "2cf567c031dc11b42375b90924b6bbeed6bed43e",
+    "headDate": "2026-12-21T17:24:16Z",
+    "latestRelease": {
+      "tag": "v2.2.3",
+      "publishedAt": "2026-10-01T23:00:36Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:31.896Z"
+  },
+  "evidence": {
+    "files": 5263,
+    "treeTruncated": false,
+    "skillFiles": 1143,
+    "skillFolders": {
+      "skills": 329,
+      "docs/ja-JP/skills": 228,
+      "docs/zh-CN/skills": 183,
+      "pi/core/skills": 139,
+      ".agents/skills": 49,
+      "plugins/devin/skills": 49,
+      ".kiro/skills": 43,
+      "docs/es/skills": 38,
+      "docs/tr/skills": 38,
+      "docs/ko-KR/skills": 18,
+      "docs/zh-TW/skills": 16,
+      ".cursor/skills": 13
+    },
+    "commandFiles": 477,
+    "agentFiles": 395,
+    "manifests": [
+      "package.json",
+      "pyproject.toml",
+      ".mcp.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json",
+      ".env.example"
+    ]
+  },
+  "limitations": "The hosted ECC Pro service for private repositories is paid. The full install adds hooks, so review it first."
+}

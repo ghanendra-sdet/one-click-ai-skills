@@ -1,0 +1,160 @@
+{
+  "id": "qa-skills",
+  "number": 78,
+  "name": "QA Skills (petrkindlmann)",
+  "url": "https://github.com/petrkindlmann/qa-skills",
+  "primary": "skill",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "50 QA skills: Playwright and Cypress, API, mobile, contract, visual, performance, accessibility and security testing, test strategy, bug triage and release readiness.",
+  "useCases": [
+    "Plan a test strategy",
+    "automate end-to-end tests",
+    "test payments or email flows"
+  ],
+  "provides": {
+    "test-strategy": {
+      "strength": 3,
+      "skills": [
+        "test-strategy",
+        "risk-based-testing",
+        "test-planning"
+      ]
+    },
+    "e2e-testing": {
+      "strength": 3,
+      "skills": [
+        "playwright-automation"
+      ]
+    },
+    "api-testing": {
+      "strength": 3,
+      "skills": [
+        "api-testing",
+        "contract-testing"
+      ]
+    },
+    "mobile-testing": {
+      "strength": 2,
+      "skills": [
+        "mobile-testing"
+      ]
+    },
+    "performance-testing": {
+      "strength": 3,
+      "skills": [
+        "performance-testing"
+      ]
+    },
+    "accessibility": {
+      "strength": 3,
+      "skills": [
+        "accessibility-testing"
+      ]
+    },
+    "security-audit": {
+      "strength": 1,
+      "skills": [
+        "security-testing"
+      ]
+    },
+    "unit-testing": {
+      "strength": 2,
+      "skills": [
+        "unit-testing"
+      ]
+    },
+    "ai-agent-testing": {
+      "strength": 2,
+      "skills": [
+        "ai-system-testing"
+      ]
+    },
+    "ci-cd": {
+      "strength": 1,
+      "skills": [
+        "ci-cd-integration"
+      ]
+    },
+    "visual-testing": {
+      "strength": 3,
+      "skills": [
+        "visual-testing"
+      ]
+    },
+    "exploratory-testing": {
+      "strength": 3,
+      "skills": [
+        "exploratory-testing"
+      ]
+    },
+    "test-data": {
+      "strength": 3,
+      "skills": [
+        "test-data-management"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add petrkindlmann/qa-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "petrkindlmann/qa-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "5087a3461d49da76b1e794d9b0bfbd23f38dc75b",
+    "headDate": "2026-11-16T14:53:15Z",
+    "latestRelease": {
+      "tag": "v3.6.0",
+      "publishedAt": "2026-11-15T19:37:49Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:23:09.922Z"
+  },
+  "evidence": {
+    "files": 1184,
+    "treeTruncated": false,
+    "skillFiles": 50,
+    "skillFolders": {
+      "skills": 50
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "limitations": ""
+}

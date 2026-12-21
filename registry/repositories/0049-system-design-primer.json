@@ -1,0 +1,72 @@
+{
+  "id": "system-design-primer",
+  "number": 49,
+  "name": "System Design Primer",
+  "url": "https://github.com/donnemartin/system-design-primer",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Organised course on designing large-scale systems: scalability, caching, databases, consistency, plus worked interview questions and flashcards.",
+  "useCases": [
+    "Learn system design",
+    "prepare for a design interview",
+    "check a trade-off"
+  ],
+  "provides": {
+    "system-design": {
+      "strength": 3
+    },
+    "interview-prep": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the repository"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE.txt"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "CC-BY-4.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "donnemartin/system-design-primer",
+    "renamed": false,
+    "defaultBranch": "master",
+    "headSha": "ae9bbd7b02d90b9866215de185217d33f39ab733",
+    "headDate": "2026-03-20T01:52:18Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:56.731Z"
+  },
+  "evidence": {
+    "files": 139,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "CC BY 4.0: keep the attribution when reusing."
+}

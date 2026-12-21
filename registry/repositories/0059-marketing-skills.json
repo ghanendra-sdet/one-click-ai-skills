@@ -1,0 +1,145 @@
+{
+  "id": "marketing-skills",
+  "number": 59,
+  "name": "Marketing Skills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "53 marketing skills for founders: conversion optimisation, copy, SEO, analytics, ads, email, pricing, launch and growth.",
+  "useCases": [
+    "Improve a landing page's conversion",
+    "plan a launch",
+    "write an email sequence"
+  ],
+  "provides": {
+    "marketing-strategy": {
+      "strength": 3,
+      "skills": [
+        "marketing-plan",
+        "marketing-ideas",
+        "launch"
+      ]
+    },
+    "copywriting": {
+      "strength": 3,
+      "skills": [
+        "copywriting",
+        "copy-editing"
+      ]
+    },
+    "conversion": {
+      "strength": 3,
+      "skills": [
+        "cro",
+        "ab-testing"
+      ]
+    },
+    "seo-audit": {
+      "strength": 1,
+      "skills": [
+        "seo-audit"
+      ]
+    },
+    "sales-outreach": {
+      "strength": 2,
+      "skills": [
+        "cold-email",
+        "prospecting"
+      ]
+    },
+    "social-media": {
+      "strength": 2,
+      "skills": [
+        "social"
+      ]
+    },
+    "email-marketing": {
+      "strength": 3,
+      "skills": [
+        "emails"
+      ]
+    },
+    "competitor-research": {
+      "strength": 2,
+      "skills": [
+        "competitor-profiling",
+        "competitors"
+      ]
+    },
+    "pricing-strategy": {
+      "strength": 3,
+      "skills": [
+        "pricing"
+      ]
+    },
+    "ads": {
+      "strength": 3,
+      "skills": [
+        "ads",
+        "ad-creative"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add coreyhaines31/marketingskills"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "coreyhaines31/marketingskills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+    "headDate": "2026-12-17T20:00:02Z",
+    "latestRelease": {
+      "tag": "v2.14.64",
+      "publishedAt": "2026-12-17T20:00:16Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:23:01.802Z"
+  },
+  "evidence": {
+    "files": 957,
+    "treeTruncated": false,
+    "skillFiles": 53,
+    "skillFolders": {
+      "skills": 53
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}

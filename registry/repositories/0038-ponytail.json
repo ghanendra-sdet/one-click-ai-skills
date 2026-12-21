@@ -1,0 +1,99 @@
+{
+  "id": "ponytail",
+  "number": 38,
+  "name": "Ponytail",
+  "url": "https://github.com/dietrichgebert/ponytail",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "Makes an agent write the smallest change that fully solves the task, with companion skills for review, audit and a technical-debt list.",
+  "useCases": [
+    "Stop over-engineering",
+    "review a change for needless code"
+  ],
+  "provides": {
+    "minimal-code": {
+      "strength": 3,
+      "skills": [
+        "ponytail"
+      ]
+    },
+    "code-review": {
+      "strength": 2,
+      "skills": [
+        "ponytail-review"
+      ]
+    },
+    "refactoring": {
+      "strength": 2,
+      "skills": [
+        "ponytail-audit",
+        "ponytail-debt"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add DietrichGebert/ponytail"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "DietrichGebert/ponytail",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+    "headDate": "2026-12-14T17:44:57Z",
+    "latestRelease": {
+      "tag": "v5.4.0",
+      "publishedAt": "2026-12-12T04:23:21Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:50.310Z"
+  },
+  "evidence": {
+    "files": 234,
+    "treeTruncated": false,
+    "skillFiles": 14,
+    "skillFolders": {
+      ".openclaw/skills": 7,
+      "skills": 7
+    },
+    "commandFiles": 7,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}

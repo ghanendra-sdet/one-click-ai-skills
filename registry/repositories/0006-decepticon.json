@@ -1,0 +1,103 @@
+{
+  "id": "decepticon",
+  "number": 6,
+  "name": "Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "primary": "agent",
+  "secondary": [
+    "skill",
+    "tool"
+  ],
+  "purpose": "Autonomous red-team agent that plans and runs attack chains from reconnaissance to exploitation inside a Docker Compose lab, with several hundred offensive-security playbooks.",
+  "useCases": [
+    "Authorised red-team exercises",
+    "adversary emulation in a lab"
+  ],
+  "provides": {
+    "penetration-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "curl -fsSL https://decepticon.red/install | bash"
+  },
+  "runtimes": [
+    "docker",
+    "python"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": true
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "no",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "BitterSecurity/Decepticon",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6d251a58dff945d44e1ca593f5671dd3654065ea",
+    "headDate": "2026-12-21T16:16:48Z",
+    "latestRelease": {
+      "tag": "v2.2.2",
+      "publishedAt": "2026-10-28T05:56:43Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:31.900Z"
+  },
+  "evidence": {
+    "files": 3252,
+    "treeTruncated": false,
+    "skillFiles": 332,
+    "skillFolders": {
+      "packages/decepticon/decepticon/skills/standard/exploit/web": 42,
+      "packages/decepticon/decepticon/skills/standard/analyst": 31,
+      "packages/decepticon/decepticon/skills/shared/adversary-emulation": 22,
+      "packages/decepticon/decepticon/skills/standard/reverser": 21,
+      "packages/decepticon/decepticon/skills/standard/cloud": 16,
+      "packages/decepticon/decepticon/skills/plugins/llm-redteam": 15,
+      "packages/decepticon/decepticon/skills/standard": 13,
+      "packages/decepticon/decepticon/skills/standard/post-exploit": 13,
+      "packages/decepticon/decepticon/skills/standard/ad": 12,
+      "packages/decepticon/decepticon/skills/standard/iot": 12,
+      "packages/decepticon/decepticon/skills/standard/exploit": 11,
+      "packages/decepticon/decepticon/skills/standard/phisher": 11
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "pyproject.toml",
+      "docker-compose.yml",
+      ".env.example"
+    ]
+  },
+  "limitations": "Offensive tool: use only on systems you are authorised to test. Its exploit playbooks are not copied by default. The installer is a piped shell script, so read it first."
+}

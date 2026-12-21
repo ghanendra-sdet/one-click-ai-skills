@@ -1,0 +1,79 @@
+{
+  "id": "marketing-copy",
+  "number": 73,
+  "name": "Marketing Copy Techniques",
+  "url": "https://github.com/dcaste/marketing-copy",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "63 named rhetorical and persuasion techniques that an agent filters by funnel stage and channel, then uses to write labelled copy variants.",
+  "useCases": [
+    "Headlines and taglines",
+    "ad variants",
+    "email subject lines"
+  ],
+  "provides": {
+    "copywriting": {
+      "strength": 3
+    },
+    "ads": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "manual",
+    "command": "Copy the skill folder into your agent's skills folder"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "*"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "dcaste/marketing-copy",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "4d0a968cd70d4ae9800129c99eafad3245272639",
+    "headDate": "2026-12-08T11:14:51Z",
+    "latestRelease": {
+      "tag": "v1.1.0",
+      "publishedAt": "2026-07-17T07:59:48Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:08.034Z"
+  },
+  "evidence": {
+    "files": 16,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 3,
+    "manifests": []
+  },
+  "limitations": "Runs only when you call it by name."
+}

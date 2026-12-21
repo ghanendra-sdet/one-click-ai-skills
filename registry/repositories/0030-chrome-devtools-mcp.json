@@ -1,0 +1,114 @@
+{
+  "id": "chrome-devtools-mcp",
+  "number": 30,
+  "name": "Chrome DevTools MCP",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "primary": "mcp",
+  "secondary": [
+    "tool",
+    "skill"
+  ],
+  "purpose": "Google's MCP server and CLI that let an agent drive a live Chrome: performance traces, network and console inspection, screenshots and input, with skills for LCP, memory leaks and accessibility.",
+  "useCases": [
+    "Find why a page is slow",
+    "debug a front-end error in the real browser"
+  ],
+  "provides": {
+    "browser-debugging": {
+      "strength": 3
+    },
+    "performance-testing": {
+      "strength": 2,
+      "skills": [
+        "debug-optimize-lcp",
+        "memory-leak-debugging"
+      ]
+    },
+    "accessibility": {
+      "strength": 2,
+      "skills": [
+        "a11y-debugging"
+      ]
+    },
+    "browser-automation": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "mcp",
+    "command": "npx -y chrome-devtools-mcp@latest"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [
+    {
+      "name": "chrome-devtools",
+      "transport": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--no-usage-statistics"
+      ]
+    }
+  ],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "BSD-3-Clause",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "BSD-3-Clause allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": true,
+    "claudePlugin": true,
+    "geminiExtension": true
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "ChromeDevTools/chrome-devtools-mcp",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "db3c3b2d1782632410a174621f7a3b146d3ce263",
+    "headDate": "2026-12-21T12:59:06Z",
+    "latestRelease": {
+      "tag": "chrome-devtools-mcp-v1.17.0",
+      "publishedAt": "2026-12-17T15:50:49Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:45.660Z"
+  },
+  "evidence": {
+    "files": 452,
+    "treeTruncated": false,
+    "skillFiles": 8,
+    "skillFolders": {
+      "skills": 8
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      "gemini-extension.json",
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json",
+      "server.json"
+    ]
+  },
+  "limitations": "Needs Chrome. Usage statistics are on by default; this registry's config turns them off. The agent can read any page open in that browser."
+}

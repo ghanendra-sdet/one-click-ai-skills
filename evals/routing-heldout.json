@@ -1,0 +1,494 @@
+{
+ "description": "Held-out set, written before the router. Do not tune the lexicon against these; report the score as is.",
+ "cases": [
+  {
+   "id": "held-01",
+   "domain": "architecture",
+   "request": "Draw how the services in this repo talk to each other",
+   "expectedIntent": [
+    "diagram-design",
+    "code-graph",
+    "architecture-analysis"
+   ],
+   "mustInclude": [
+    [
+     "diagram-design"
+    ]
+   ],
+   "expectedSources": [
+    "diagram-design",
+    "graphify"
+   ]
+  },
+  {
+   "id": "held-02",
+   "domain": "architecture",
+   "request": "I just joined this team and the repo is huge, help me get my head around it",
+   "expectedIntent": [
+    "architecture-analysis",
+    "code-graph"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "graphify"
+   ]
+  },
+  {
+   "id": "held-03",
+   "domain": "architecture",
+   "request": "How should I scale a chat service to ten million users?",
+   "expectedIntent": [
+    "system-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "system-design-primer"
+   ]
+  },
+  {
+   "id": "held-04",
+   "domain": "engineering",
+   "request": "Something is off with this function, it returns the wrong total",
+   "expectedIntent": [
+    "debugging",
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "addy-agent-skills",
+    "mattpocock-skills"
+   ]
+  },
+  {
+   "id": "held-05",
+   "domain": "engineering",
+   "request": "Clean up duplicated logic in the billing service",
+   "expectedIntent": [
+    "refactoring",
+    "minimal-code"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mattpocock-skills",
+    "addy-agent-skills",
+    "ponytail"
+   ]
+  },
+  {
+   "id": "held-06",
+   "domain": "engineering",
+   "request": "Give me a second pair of eyes on these changes",
+   "expectedIntent": [
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "compound-engineering",
+    "superpowers"
+   ]
+  },
+  {
+   "id": "held-07",
+   "domain": "engineering",
+   "request": "Cover this class with specs",
+   "expectedIntent": [
+    "unit-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "superpowers",
+    "qa-skills",
+    "mattpocock-skills",
+    "addy-agent-skills"
+   ]
+  },
+  {
+   "id": "held-08",
+   "domain": "qa",
+   "request": "Make sure users can still buy something after this release",
+   "expectedIntent": [
+    "e2e-testing",
+    "test-strategy",
+    "exploratory-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "playwright-skill",
+    "playwright-mcp"
+   ]
+  },
+  {
+   "id": "held-09",
+   "domain": "qa",
+   "request": "Compare screenshots to catch layout changes",
+   "expectedIntent": [
+    "visual-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills"
+   ]
+  },
+  {
+   "id": "held-10",
+   "domain": "qa",
+   "request": "Will the server survive Black Friday traffic?",
+   "expectedIntent": [
+    "performance-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "qa-skills",
+    "addy-agent-skills"
+   ]
+  },
+  {
+   "id": "held-11",
+   "domain": "qa",
+   "request": "Try the iPhone build with large text and Arabic",
+   "expectedIntent": [
+    "mobile-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mobile-agent-testers",
+    "agent-qa"
+   ]
+  },
+  {
+   "id": "held-12",
+   "domain": "browser",
+   "request": "Pull all job listings from this careers page into a spreadsheet",
+   "expectedIntent": [
+    "web-scraping"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scrapling",
+    "crawl4ai",
+    "scrapegraph-ai"
+   ]
+  },
+  {
+   "id": "held-13",
+   "domain": "browser",
+   "request": "Click through the signup wizard for me and take screenshots",
+   "expectedIntent": [
+    "browser-automation",
+    "e2e-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "playwright-skill",
+    "playwright-mcp"
+   ]
+  },
+  {
+   "id": "held-14",
+   "domain": "security",
+   "request": "Could someone hack my web app?",
+   "expectedIntent": [
+    "security-audit",
+    "penetration-testing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "strix",
+    "addy-agent-skills",
+    "claude-bughunter"
+   ]
+  },
+  {
+   "id": "held-15",
+   "domain": "security",
+   "request": "Is it safe to put user input into this SQL query?",
+   "expectedIntent": [
+    "security-audit",
+    "code-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "strix"
+   ]
+  },
+  {
+   "id": "held-16",
+   "domain": "research",
+   "request": "What changed in the Rust ecosystem lately?",
+   "expectedIntent": [
+    "trend-research",
+    "web-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "last30days"
+   ]
+  },
+  {
+   "id": "held-17",
+   "domain": "research",
+   "request": "Compare vector databases and tell me which one to use",
+   "expectedIntent": [
+    "web-research",
+    "trend-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "last30days"
+   ]
+  },
+  {
+   "id": "held-18",
+   "domain": "design",
+   "request": "This dashboard looks ugly, make it nicer",
+   "expectedIntent": [
+    "ui-design",
+    "design-review"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "impeccable",
+    "hallmark",
+    "ui-ux-pro-max"
+   ]
+  },
+  {
+   "id": "held-19",
+   "domain": "design",
+   "request": "Turn this mockup into React components",
+   "expectedIntent": [
+    "frontend-build",
+    "ui-design"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "stitch-skills",
+    "anthropic-skills",
+    "hallmark",
+    "magic-mcp",
+    "addy-agent-skills",
+    "taste-skill"
+   ]
+  },
+  {
+   "id": "held-20",
+   "domain": "seo",
+   "request": "Google is not showing my pages in search results",
+   "expectedIntent": [
+    "seo-audit"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-seo"
+   ]
+  },
+  {
+   "id": "held-21",
+   "domain": "seo",
+   "request": "Who links to my competitor's site?",
+   "expectedIntent": [
+    "link-building",
+    "competitor-research"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "open-seo"
+   ]
+  },
+  {
+   "id": "held-22",
+   "domain": "marketing",
+   "request": "Come up with a catchy tagline for a coffee brand",
+   "expectedIntent": [
+    "copywriting",
+    "brand"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-copy",
+    "marketing-skills"
+   ]
+  },
+  {
+   "id": "held-23",
+   "domain": "marketing",
+   "request": "Schedule a month of LinkedIn and X posts",
+   "expectedIntent": [
+    "social-media"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "marketing-skills",
+    "aaron-marketing-skills"
+   ]
+  },
+  {
+   "id": "held-24",
+   "domain": "content",
+   "request": "Rewrite this so it reads naturally",
+   "expectedIntent": [
+    "humanize-text"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "humanizer"
+   ]
+  },
+  {
+   "id": "held-25",
+   "domain": "content",
+   "request": "Create a short animated clip that explains our product",
+   "expectedIntent": [
+    "video-creation"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "explainer-video"
+   ]
+  },
+  {
+   "id": "held-26",
+   "domain": "documentation",
+   "request": "Write a README and setup guide for new contributors",
+   "expectedIntent": [
+    "technical-writing"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "addy-agent-skills",
+    "article-writing-skills"
+   ]
+  },
+  {
+   "id": "held-27",
+   "domain": "documentation",
+   "request": "Fill in this Excel template with last quarter's figures",
+   "expectedIntent": [
+    "document-files",
+    "data-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ]
+  },
+  {
+   "id": "held-28",
+   "domain": "data",
+   "request": "Find outliers in our sales numbers and plot them",
+   "expectedIntent": [
+    "data-analysis"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "scientific-agent-skills"
+   ]
+  },
+  {
+   "id": "held-29",
+   "domain": "data",
+   "request": "Get the text out of these scanned documents",
+   "expectedIntent": [
+    "document-conversion",
+    "document-files"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "markitdown",
+    "anthropic-skills"
+   ]
+  },
+  {
+   "id": "held-30",
+   "domain": "product",
+   "request": "What should we build next quarter?",
+   "expectedIntent": [
+    "product-management"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "pm-skills"
+   ]
+  },
+  {
+   "id": "held-31",
+   "domain": "product",
+   "request": "Interview me until the requirements are clear",
+   "expectedIntent": [
+    "requirements"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "mattpocock-skills",
+    "addy-agent-skills",
+    "superpowers"
+   ]
+  },
+  {
+   "id": "held-32",
+   "domain": "business",
+   "request": "Compare three vendors for our new payroll system",
+   "expectedIntent": [
+    "corporate-operations"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "corporate-skills"
+   ]
+  },
+  {
+   "id": "held-33",
+   "domain": "business",
+   "request": "Prepare us for an ISO 27001 audit",
+   "expectedIntent": [
+    "compliance"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "claude-skills-alirezarezvani"
+   ]
+  },
+  {
+   "id": "held-34",
+   "domain": "learning",
+   "request": "Teach me how databases and caching fit together in big systems",
+   "expectedIntent": [
+    "system-design",
+    "learning-roadmap"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "system-design-primer"
+   ]
+  },
+  {
+   "id": "held-35",
+   "domain": "agents",
+   "request": "Answer shorter, I do not want essays",
+   "expectedIntent": [
+    "concise-output"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "caveman",
+    "i-have-adhd"
+   ]
+  },
+  {
+   "id": "held-36",
+   "domain": "agents",
+   "request": "Build an MCP server for our internal API",
+   "expectedIntent": [
+    "mcp-building"
+   ],
+   "mustInclude": [],
+   "expectedSources": [
+    "anthropic-skills"
+   ]
+  }
+ ]
+}

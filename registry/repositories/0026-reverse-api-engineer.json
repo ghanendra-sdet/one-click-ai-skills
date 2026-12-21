@@ -1,0 +1,91 @@
+{
+  "id": "reverse-api-engineer",
+  "number": 26,
+  "name": "Reverse API Engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "primary": "tool",
+  "secondary": [
+    "agent",
+    "skill"
+  ],
+  "purpose": "Captures a site's browser traffic to a HAR file and has a model write a typed client for the endpoints it uses, in ten languages.",
+  "useCases": [
+    "Get a client for a site with no public API",
+    "document an internal web API"
+  ],
+  "provides": {
+    "api-reverse-engineering": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "uv tool install reverse-api-engineer"
+  },
+  "runtimes": [
+    "python",
+    "uv",
+    "node"
+  ],
+  "apis": [
+    {
+      "env": "ANTHROPIC_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "kalil0321/reverse-api-engineer",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "328823bebceb6a199b29fe28f2536619d6706b47",
+    "headDate": "2026-12-21T16:39:59Z",
+    "latestRelease": {
+      "tag": "v0.18.0",
+      "publishedAt": "2026-12-21T12:55:45Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:44.415Z"
+  },
+  "evidence": {
+    "files": 269,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "pyproject.toml"
+    ]
+  },
+  "limitations": "Needs a model through an agent subscription or key. Check the site's terms first."
+}

@@ -1,16 +1,38 @@
 {
   "name": "one-click-ai-skills",
-  "version": "0.1.0",
-  "description": "One-click installer for curated AI agent skills and tools across Claude Code, Codex, Gemini CLI and .agents",
+  "version": "0.2.0",
+  "description": "One registry of audited AI skills, tools, agents and MCP servers, with a plain-language router, for Claude Code, Codex, Gemini CLI, Copilot, Cursor and Windsurf",
   "type": "module",
-  "bin": { "one-click-ai-skills": "bin/one-click-ai-skills.mjs" },
-  "files": ["bin", "registry.json"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "one-click-ai-skills": "bin/one-click-ai-skills.mjs",
+    "oneclick": "bin/one-click-ai-skills.mjs"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "registry",
+    "inventory",
+    "registry.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
+    "test": "node --test test/*.test.mjs",
     "validate": "node bin/one-click-ai-skills.mjs validate",
     "validate:remote": "node bin/one-click-ai-skills.mjs validate --remote",
-    "docs": "node bin/one-click-ai-skills.mjs docs"
+    "docs": "node bin/one-click-ai-skills.mjs docs",
+    "eval": "node scripts/eval-routing.mjs --failures",
+    "records": "node scripts/build-records.mjs"
   },
-  "keywords": ["claude-code", "agent-skills", "codex", "gemini-cli", "mcp", "skills", "installer"],
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "codex",
+    "gemini-cli",
+    "mcp",
+    "skills",
+    "installer"
+  ],
   "license": "MIT"
 }

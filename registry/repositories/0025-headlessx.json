@@ -1,0 +1,100 @@
+{
+  "id": "headlessx",
+  "number": 25,
+  "name": "HeadlessX",
+  "url": "https://github.com/saifyxpro/HeadlessX",
+  "primary": "tool",
+  "secondary": [
+    "mcp",
+    "skill"
+  ],
+  "purpose": "Self-hosted server and dashboard for web extraction and search, with a queue, API keys and an MCP endpoint, based on the Camoufox browser.",
+  "useCases": [
+    "Run a private scraping service",
+    "give agents a self-hosted search and extract endpoint"
+  ],
+  "provides": {
+    "web-scraping": {
+      "strength": 2
+    },
+    "web-research": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npm install -g @headlessx-cli/core@latest"
+  },
+  "runtimes": [
+    "node",
+    "docker"
+  ],
+  "apis": [
+    {
+      "env": "TAVILY_API_KEY",
+      "provider": "Tavily",
+      "required": false
+    },
+    {
+      "env": "EXA_API_KEY",
+      "provider": "Exa",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "AGPL-3.0",
+    "basis": "ok",
+    "note": "Parts under MPL-2.0",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "AGPL-3.0 allows copying with the licence text kept",
+    "include": [
+      "skills",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "saifyxpro/HeadlessX",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "18446bd26350a7a307b7b00cfe7eb9c54d8d1f4a",
+    "headDate": "2026-12-19T21:20:05Z",
+    "latestRelease": {
+      "tag": "v2.2.0",
+      "publishedAt": "2026-12-15T17:18:14Z"
+    },
+    "language": "TypeScript",
+    "checkedAt": "2026-12-21T19:22:43.753Z"
+  },
+  "evidence": {
+    "files": 447,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json",
+      ".env.example"
+    ]
+  },
+  "limitations": "AGPL-3.0 (its headfox-js part is MPL-2.0). Needs Postgres and Redis. A redesign is in progress upstream."
+}

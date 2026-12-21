@@ -1,0 +1,110 @@
+{
+  "id": "aaron-marketing-skills",
+  "number": 62,
+  "name": "Aaron Marketing Skills",
+  "url": "https://github.com/aaron-he-zhu/aaron-marketing-skills",
+  "primary": "skill",
+  "secondary": [
+    "agent",
+    "plugin"
+  ],
+  "purpose": "120 marketing skills in seven disciplines (narrative, search, social, ads, lifecycle and more) sharing one hand-over contract and scoring gates.",
+  "useCases": [
+    "Run a full campaign",
+    "score content before release",
+    "keyword research"
+  ],
+  "provides": {
+    "marketing-strategy": {
+      "strength": 2
+    },
+    "keyword-research": {
+      "strength": 2,
+      "skills": [
+        "keyword-research"
+      ]
+    },
+    "ads": {
+      "strength": 2
+    },
+    "social-media": {
+      "strength": 2
+    },
+    "email-marketing": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add aaron-he-zhu/aaron-marketing-skills"
+  },
+  "runtimes": [
+    "python"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Apache-2.0 allows copying with the licence text kept",
+    "include": [
+      "*"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "aaron-he-zhu/aaron-marketing-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "f1a9d5cd02c49a62e22649051e6c4488b96753c5",
+    "headDate": "2026-12-21T14:01:05Z",
+    "latestRelease": {
+      "tag": "v20.2.0",
+      "publishedAt": "2026-10-29T14:57:45Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:23:03.254Z"
+  },
+  "evidence": {
+    "files": 961,
+    "treeTruncated": false,
+    "skillFiles": 120,
+    "skillFolders": {
+      "protocol": 8,
+      "ad/activate": 4,
+      "ad/orchestrate": 4,
+      "ad/research": 4,
+      "ad/scale": 4,
+      "email/deliver": 4,
+      "email/engage": 4,
+      "email/nurture": 4,
+      "email/setup": 4,
+      "influencer/activate": 4,
+      "influencer/report": 4,
+      "influencer/scout": 4
+    },
+    "commandFiles": 8,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Every skill works with data you paste in; connectors are optional."
+}

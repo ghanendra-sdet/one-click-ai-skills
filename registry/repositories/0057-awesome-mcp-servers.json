@@ -1,0 +1,71 @@
+{
+  "id": "awesome-mcp-servers",
+  "number": 57,
+  "name": "Awesome MCP Servers",
+  "url": "https://github.com/punkpeye/awesome-mcp-servers",
+  "primary": "knowledge",
+  "secondary": [
+    "mcp"
+  ],
+  "purpose": "Large categorised list of Model Context Protocol servers you can install and run yourself.",
+  "useCases": [
+    "Find an MCP server for a database, cloud or app"
+  ],
+  "provides": {
+    "mcp-discovery": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "README.md"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "punkpeye/awesome-mcp-servers",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "b4ccec3f1ba09659fc6603605aa5fc3b5e168393",
+    "headDate": "2026-12-16T21:59:06Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:00.356Z"
+  },
+  "evidence": {
+    "files": 13,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Listed servers are third-party and not reviewed: check each one before use."
+}

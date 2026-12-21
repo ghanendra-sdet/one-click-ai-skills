@@ -1,0 +1,136 @@
+{
+  "id": "anthropic-skills",
+  "number": 52,
+  "name": "Anthropic Skills",
+  "url": "https://github.com/anthropics/skills",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "Anthropic's own skills: create and edit Word, PDF, PowerPoint and Excel files, build MCP servers and web artifacts, test web apps, design front ends and write new skills.",
+  "useCases": [
+    "Produce a .docx, .pdf, .pptx or .xlsx file",
+    "build an MCP server",
+    "write a skill"
+  ],
+  "provides": {
+    "document-files": {
+      "strength": 3,
+      "skills": [
+        "docx",
+        "pdf",
+        "pptx",
+        "xlsx"
+      ]
+    },
+    "skill-authoring": {
+      "strength": 3,
+      "skills": [
+        "skill-creator"
+      ]
+    },
+    "mcp-building": {
+      "strength": 3,
+      "skills": [
+        "mcp-builder"
+      ]
+    },
+    "frontend-build": {
+      "strength": 2,
+      "skills": [
+        "frontend-design",
+        "web-artifacts-builder"
+      ]
+    },
+    "ui-design": {
+      "strength": 2,
+      "skills": [
+        "frontend-design"
+      ]
+    },
+    "e2e-testing": {
+      "strength": 1,
+      "skills": [
+        "webapp-testing"
+      ]
+    },
+    "presentation": {
+      "strength": 3,
+      "skills": [
+        "pptx"
+      ]
+    },
+    "technical-writing": {
+      "strength": 1,
+      "skills": [
+        "docx"
+      ]
+    },
+    "brand": {
+      "strength": 1,
+      "skills": [
+        "brand-guidelines"
+      ]
+    }
+  },
+  "install": {
+    "kind": "plugin",
+    "command": "/plugin marketplace add anthropics/skills"
+  },
+  "runtimes": [
+    "python",
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "Apache-2.0",
+    "basis": "per-folder",
+    "note": "Licence file in each skill folder, none at the root",
+    "files": []
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "Only folders that carry their own licence file",
+    "include": [
+      "skills"
+    ],
+    "perFolderLicence": true
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "anthropics/skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "headDate": "2026-12-04T17:28:56Z",
+    "latestRelease": null,
+    "language": "Python",
+    "checkedAt": "2026-12-21T19:22:59.125Z"
+  },
+  "evidence": {
+    "files": 469,
+    "treeTruncated": false,
+    "skillFiles": 20,
+    "skillFolders": {
+      "skills": 19,
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 3,
+    "manifests": [
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "No root licence; each skill folder carries its own licence file and only those with one are preserved."
+}

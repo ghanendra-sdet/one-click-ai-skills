@@ -1,0 +1,71 @@
+{
+  "id": "awesome-ai-agent-testing",
+  "number": 87,
+  "name": "Awesome AI Agent Testing",
+  "url": "https://github.com/chaosync-org/awesome-ai-agent-testing",
+  "primary": "knowledge",
+  "secondary": [],
+  "purpose": "Curated list of papers, benchmarks, frameworks and practices for testing autonomous AI agents.",
+  "useCases": [
+    "Plan how to evaluate an AI agent",
+    "find a benchmark"
+  ],
+  "provides": {
+    "ai-agent-testing": {
+      "strength": 3
+    },
+    "testing-reference": {
+      "strength": 1
+    }
+  },
+  "install": {
+    "kind": "reference",
+    "command": "Read the list"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "CC0-1.0",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "CC0-1.0 allows copying with the licence text kept",
+    "include": []
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "chaosync-org/awesome-ai-agent-testing",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "e900935e5acc60b8cc1650199fcd2bf586c31120",
+    "headDate": "2025-05-28T21:56:26Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-21T19:23:14.583Z"
+  },
+  "evidence": {
+    "files": 5,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": ""
+}

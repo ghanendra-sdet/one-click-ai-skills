@@ -1,0 +1,89 @@
+{
+  "id": "fabric",
+  "number": 58,
+  "name": "Fabric",
+  "url": "https://github.com/danielmiessler/fabric",
+  "primary": "tool",
+  "secondary": [
+    "knowledge"
+  ],
+  "purpose": "Command-line framework with a library of prompts (patterns) for real tasks such as summarising, extracting insights and improving writing, usable with many model providers.",
+  "useCases": [
+    "Summarise a video or article",
+    "run a standard prompt from the shell"
+  ],
+  "provides": {
+    "prompt-library": {
+      "strength": 3
+    },
+    "summarize": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "brew install fabric-ai"
+  },
+  "runtimes": [
+    "go"
+  ],
+  "apis": [
+    {
+      "env": "OPENAI_API_KEY",
+      "provider": "LLM provider",
+      "required": false
+    }
+  ],
+  "mcpServers": [],
+  "pricing": "conditional",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "C",
+    "mode": "definition",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "data/patterns",
+      "docs"
+    ]
+  },
+  "compatibility": {
+    "skills": "none",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "danielmiessler/Fabric",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "4fab6a022c1c071fe730cc8b8aa000e5bf769163",
+    "headDate": "2026-12-21T05:06:37Z",
+    "latestRelease": {
+      "tag": "v1.4.622",
+      "publishedAt": "2026-12-21T05:24:55Z"
+    },
+    "language": "Go",
+    "checkedAt": "2026-12-21T19:23:01.117Z"
+  },
+  "evidence": {
+    "files": 966,
+    "treeTruncated": false,
+    "skillFiles": 0,
+    "skillFolders": {},
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "go.mod"
+    ]
+  },
+  "limitations": "Needs a model provider; Ollama works locally. The pattern files are readable without the tool."
+}

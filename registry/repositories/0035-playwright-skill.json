@@ -1,0 +1,86 @@
+{
+  "id": "playwright-skill",
+  "number": 35,
+  "name": "Playwright Skill",
+  "url": "https://github.com/lackeyjb/playwright-skill",
+  "primary": "skill",
+  "secondary": [
+    "tool"
+  ],
+  "purpose": "Lets an agent write and run Playwright scripts on the fly for page checks and multi-step browser flows, with a visible browser by default.",
+  "useCases": [
+    "Check a page works",
+    "automate a form",
+    "take screenshots at several sizes"
+  ],
+  "provides": {
+    "browser-automation": {
+      "strength": 3
+    },
+    "e2e-testing": {
+      "strength": 2
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add lackeyjb/playwright-skill --skill playwright-skill"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "lackeyjb/playwright-skill",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "dd47a6a023e249eb1b36e9e943eab89d0900865d",
+    "headDate": "2026-08-14T13:51:33Z",
+    "latestRelease": {
+      "tag": "v5.0.0",
+      "publishedAt": "2026-08-11T13:10:22Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:48.796Z"
+  },
+  "evidence": {
+    "files": 24,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      "skills": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Downloads a Playwright browser on first use."
+}

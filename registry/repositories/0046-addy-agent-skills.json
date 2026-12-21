@@ -1,0 +1,179 @@
+{
+  "id": "addy-agent-skills",
+  "number": 46,
+  "name": "Addy Osmani Agent Skills",
+  "url": "https://github.com/addyosmani/agent-skills",
+  "primary": "skill",
+  "secondary": [
+    "plugin"
+  ],
+  "purpose": "26 engineering skills across the whole cycle, from idea and spec to build, test, review and release, each ending with required evidence.",
+  "useCases": [
+    "Spec-driven development",
+    "performance work",
+    "release checklist",
+    "security hardening"
+  ],
+  "provides": {
+    "code-review": {
+      "strength": 3,
+      "skills": [
+        "code-review-and-quality"
+      ]
+    },
+    "debugging": {
+      "strength": 2,
+      "skills": [
+        "debugging-and-error-recovery"
+      ]
+    },
+    "unit-testing": {
+      "strength": 2,
+      "skills": [
+        "test-driven-development"
+      ]
+    },
+    "performance-testing": {
+      "strength": 2,
+      "skills": [
+        "performance-optimization"
+      ]
+    },
+    "security-audit": {
+      "strength": 2,
+      "skills": [
+        "security-and-hardening"
+      ]
+    },
+    "api-design": {
+      "strength": 3,
+      "skills": [
+        "api-and-interface-design"
+      ]
+    },
+    "technical-writing": {
+      "strength": 2,
+      "skills": [
+        "documentation-and-adrs"
+      ]
+    },
+    "project-planning": {
+      "strength": 2,
+      "skills": [
+        "planning-and-task-breakdown"
+      ]
+    },
+    "requirements": {
+      "strength": 2,
+      "skills": [
+        "interview-me",
+        "spec-driven-development"
+      ]
+    },
+    "ci-cd": {
+      "strength": 3,
+      "skills": [
+        "ci-cd-and-automation",
+        "shipping-and-launch"
+      ]
+    },
+    "frontend-build": {
+      "strength": 2,
+      "skills": [
+        "frontend-ui-engineering"
+      ]
+    },
+    "accessibility": {
+      "strength": 2,
+      "skills": [
+        "accessibility-engineering"
+      ]
+    },
+    "git-workflow": {
+      "strength": 2,
+      "skills": [
+        "git-workflow-and-versioning"
+      ]
+    },
+    "refactoring": {
+      "strength": 2,
+      "skills": [
+        "code-simplification"
+      ]
+    },
+    "observability": {
+      "strength": 2,
+      "skills": [
+        "observability-and-instrumentation"
+      ]
+    },
+    "browser-debugging": {
+      "strength": 1,
+      "skills": [
+        "browser-testing-with-devtools"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add addyosmani/agent-skills"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "addyosmani/agent-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+    "headDate": "2026-12-19T18:46:24Z",
+    "latestRelease": {
+      "tag": "0.6.20",
+      "publishedAt": "2026-12-19T18:46:27Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-21T19:22:54.453Z"
+  },
+  "evidence": {
+    "files": 293,
+    "treeTruncated": false,
+    "skillFiles": 26,
+    "skillFolders": {
+      "skills": 26
+    },
+    "commandFiles": 30,
+    "agentFiles": 5,
+    "manifests": [
+      ".claude-plugin/plugin.json",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": ""
+}
