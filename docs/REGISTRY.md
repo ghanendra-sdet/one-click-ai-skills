@@ -40,6 +40,7 @@ _Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by ha
 | `rea` | [REA (Reverse Engineer Anything)](https://github.com/morluto/rea) | skill | coding, reverse-engineering, mcp | reverse engineer, decompile, inspect binary, inspect electron app, clone app feature |
 | `onyx` | [Onyx](https://github.com/onyx-dot-app/onyx) | app | rag, knowledge-base, self-hosted | onyx, enterprise rag, company knowledge base, self-hosted chat |
 | `awesome-llm-apps` | [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | skill | llm, agents, coding | rag template, multi-agent example, llm app starter, mcp agent example, commit history, dependency problems, scope creep, first read of a codebase |
+| `security-audit` | [Cloudflare Security Audit](https://github.com/cloudflare/security-audit-skill) | skill | security, code-review, audit | security audit, security review, vulnerability scan, threat model, find security bugs |
 
 ## video
 
@@ -79,6 +80,7 @@ _Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by ha
 | ID | Repo | Type | Tags | Triggers |
 |---|---|---|---|---|
 | `google-maps-scraper` | [Google Maps Scraper](https://github.com/gosom/google-maps-scraper) | skill | scraping, leads, maps | scrape google maps, local business leads, extract places, maps scraper |
+| `scrapling` | [Scrapling](https://github.com/D4Vinci/Scrapling) | skill | scraping, crawler, data | scrape website, web scraping, crawl website, extract data from website, bypass anti-bot |
 | `prism-download-manager` | [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager) | app | downloads, desktop | download manager, idm alternative, torrent downloader |
 | `clipit-cli` | [ClipIt (Web-to-Markdown CLI)](https://github.com/vladiliescu/clipit) | cli | scraping, markdown | clip webpage, url to markdown, scrape page to markdown |
 | `clipit-linux` | [ClipIt (Linux Clipboard Manager)](https://github.com/CristianHenzel/ClipIt) | app | clipboard, linux, desktop | linux clipboard manager, gtk clipboard |

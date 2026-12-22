@@ -2,7 +2,7 @@
 
 [![Registry check](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml/badge.svg)](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml)
 
-**Install 110 hand-picked AI skills from 17 top repos, for every AI tool on your computer, in one step.**
+**Install 112 hand-picked AI skills from 19 top repos, for every AI tool on your computer, in one step.**
 
 ## Install
 

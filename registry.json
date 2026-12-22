@@ -376,6 +376,29 @@
       ]
     },
     {
+      "id": "security-audit",
+      "name": "Cloudflare Security Audit",
+      "repo": "cloudflare/security-audit-skill",
+      "type": "skill",
+      "category": "coding",
+      "tags": [
+        "security",
+        "code-review",
+        "audit"
+      ],
+      "triggers": [
+        "security audit",
+        "security review",
+        "vulnerability scan",
+        "threat model",
+        "find security bugs"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "license": "MIT"
+    },
+    {
       "id": "hyperframes",
       "name": "HyperFrames",
       "repo": "heygen-com/hyperframes",
@@ -687,6 +710,29 @@
       ],
       "notes": "The skill drives the scraper binary/Docker image; see the repo README for running it.",
       "license": "MIT"
+    },
+    {
+      "id": "scrapling",
+      "name": "Scrapling",
+      "repo": "D4Vinci/Scrapling",
+      "type": "skill",
+      "category": "data",
+      "tags": [
+        "scraping",
+        "crawler",
+        "data"
+      ],
+      "triggers": [
+        "scrape website",
+        "web scraping",
+        "crawl website",
+        "extract data from website",
+        "bypass anti-bot"
+      ],
+      "skillPaths": [
+        "agent-skill/*"
+      ],
+      "license": "BSD-3-Clause"
     },
     {
       "id": "prism-download-manager",
