@@ -10,6 +10,23 @@ _Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by ha
 | `app` | Self-hosted / desktop app. Never auto-installed; clone or deploy only when the user asks. |
 | `reference` | Curated list. Never installed; read its README when the user asks for ideas or resources. |
 
+## Roles
+
+Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
+
+| Role | ID | For | Entries |
+|---|---|---|---|
+| Developer | `developer` | Write, review, simplify and secure code; build AI apps. | ponytail, rea, awesome-llm-apps, security-audit, front-end-checklist, hallmark, ui-ux-pro-max, diagram-design, onyx, build-your-own-x, public-apis, free-for-dev, free-programming-books, app-ideas |
+| Tester / QA | `tester` | Find bugs, audit security and accessibility, check sites and apps. | front-end-checklist, security-audit, ponytail, rea, scrapling, claude-seo, librecrawl |
+| Blogger / Writer | `blogger` | Research, write and polish posts that rank and read like a human. | humanizer, last30days, claude-seo, open-seo, marketingskills, diagram-design, linkedin-agent-skill, blog-template, edge-tts |
+| SEO / Digital Marketing | `seo` | SEO audits, keywords, backlinks, local SEO, AI search visibility. | claude-seo, open-seo, marketingskills, google-maps-scraper, last30days, scrapling, librecrawl, rankme-fast, awesome-seo-tools |
+| Marketing / Growth | `marketing` | Copy, ads, emails, launches, pricing, social and growth. | marketingskills, linkedin-agent-skill, youtube-agent-skill, humanizer, last30days, google-maps-scraper |
+| Video Creator / YouTuber | `video` | Scripts, storyboards, animated and programmatic video, voice and subtitles. | hyperframes, stickman-video-director, youtube-agent-skill, humanizer, ffmpeg, whisper, edge-tts, cap, freevideo, vibevoice |
+| Designer | `designer` | UI/UX, design systems, polished pages, diagrams. | ui-ux-pro-max, hallmark, diagram-design, front-end-checklist, design-resources, awesome-web-design |
+| Job Seeker / Career | `career` | Find jobs, tailor resumes, prepare interviews, improve LinkedIn. | ai-job-search, linkedin-agent-skill, humanizer |
+| Researcher / Data | `research` | Trends, scraping, leads and data from the web. | last30days, scrapling, google-maps-scraper, awesome-llm-apps, clipit-cli, prism-download-manager |
+| Desktop AI Helpers | `desktop` | Voice and screen assistants for your computer (apps: shown, never installed for you). | jarvis, opensky, open-skydive, roamies, clipit-linux |
+
 ## seo
 
 | ID | Repo | Type | Tags | Triggers |
@@ -68,6 +85,7 @@ _Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by ha
 | `humanizer` | [Humanizer](https://github.com/blader/humanizer) | skill | writing, editing | humanize, remove ai tone, sound human, rewrite naturally |
 | `youtube-agent-skill` | [YouTube Agent Skill](https://github.com/Jakeschincariol/youtube-agent-skill) | skill | youtube, social, video | youtube script, youtube hook, video title, thumbnail idea, youtube retention, youtube chapters |
 | `linkedin-agent-skill` | [LinkedIn Agent Skill](https://github.com/Jakeschincariol/linkedin-agent-skill) | skill | linkedin, social | linkedin post, linkedin hook, linkedin profile, linkedin content, linkedin carousel |
+| `marketingskills` | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | skill | marketing, copywriting, growth, cro | marketing plan, copywriting, conversion rate optimization, landing page copy, cold email, pricing page, launch plan, ab test |
 
 ## career
 
@@ -95,3 +113,12 @@ _Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by ha
 | `free-programming-books` | [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) | reference | reference, learning | free programming book, coding course |
 | `free-for-dev` | [Free for Dev](https://github.com/ripienaar/free-for-dev) | reference | reference, hosting | free hosting, free tier saas, free cloud |
 | `app-ideas` | [App Ideas](https://github.com/florinpop17/app-ideas) | reference | reference, ideas | project ideas, coding practice app |
+
+## desktop-agent
+
+| ID | Repo | Type | Tags | Triggers |
+|---|---|---|---|---|
+| `jarvis` | [Jarvis](https://github.com/EricTechPro/jarvis) | app | voice, computer-use, desktop | jarvis, talk to my computer, voice assistant for desktop, ai that sees my screen |
+| `opensky` | [Opensky](https://github.com/saadkamal/opensky) | app | voice, computer-use, desktop, offline | control my computer by voice, skydive alternative, desktop ai agent, offline voice control |
+| `roamies` | [Roamies](https://github.com/KenKaiii/Roamies) | app | desktop, companion, reminders | desktop pet, ai sidekick on screen, desktop companion, remind me on screen |
+| `open-skydive` | [Open Skydive](https://github.com/Anil-matcha/open-skydive) | app | voice, computer-use, macos | open skydive, voice screen agent, say it and my mac does it |

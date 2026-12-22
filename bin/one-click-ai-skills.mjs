@@ -67,6 +67,7 @@ function parseArgs(argv) {
     else if (a === '--no-routing') out.routing = false;
     else if (a === '--tag' || a === '--tags') out.tags = argv[++i].split(',');
     else if (a === '--only') out.only = argv[++i].split(',');
+    else if (a === '--role' || a === '--roles') out.roles = argv[++i].split(',').map((x) => x.trim().toLowerCase()).filter(Boolean);
     else if (a === '--type' || a === '--types') out.types = argv[++i].split(',');
     else if (a === '--providers') out.providers = argv[++i].split(',');
     else if (a === '--registry') out.registry = argv[++i];
@@ -119,6 +120,13 @@ function select(reg, opts, defaultTypes) {
     const missing = opts.only.filter((id) => !list.some((e) => e.id === id));
     if (missing.length) throw new Error(`Unknown id(s): ${missing.join(', ')}`);
     return list.filter((e) => opts.only.includes(e.id));
+  }
+  if (opts.roles) {
+    const roles = reg.roles || [];
+    const missing = opts.roles.filter((r) => !roles.some((x) => x.id === r));
+    if (missing.length) throw new Error(`Unknown role(s): ${missing.join(', ')}. See: one-click-ai-skills roles`);
+    const want = new Set(roles.filter((x) => opts.roles.includes(x.id)).flatMap((x) => x.entries));
+    list = list.filter((e) => want.has(e.id));
   }
   if (opts.tags) list = list.filter((e) => opts.tags.some((t) => e.tags.includes(t) || e.category === t));
   const types = opts.types || defaultTypes;
@@ -305,12 +313,57 @@ function removeManaged(id, providers, keepNames = new Set()) {
   return removed;
 }
 
+// ---------- roles ----------
+// Role = a category of user (Developer, Tester, Blogger, ...). Each lists registry entries; skills install for every agent,
+// apps, CLIs and lists are shown with how to get them.
+function roleLines(reg) {
+  const byId = new Map(reg.entries.map((e) => [e.id, e]));
+  const out = [];
+  for (const [i, r] of (reg.roles || []).entries()) {
+    const es = r.entries.map((id) => byId.get(id)).filter(Boolean);
+    const skills = es.filter((e) => e.type === 'skill').map((e) => e.id);
+    const extra = es.filter((e) => e.type !== 'skill').map((e) => `${e.id} (${e.type})`);
+    out.push(`${bold(String(i + 1).padStart(2) + '. ' + r.label)} ${dim('[' + r.id + ']')}  ${r.description}`);
+    out.push(`    skills: ${skills.join(', ') || dim('none')}`);
+    if (extra.length) out.push(dim(`    also:   ${extra.join(', ')}`));
+  }
+  return out;
+}
+function cmdRoles(opts) {
+  const reg = loadRegistry(opts);
+  if (opts.json) return console.log(JSON.stringify(reg.roles || [], null, 2));
+  if (!reg.roles?.length) return console.log('This registry has no roles. Install everything with: one-click-ai-skills install --all');
+  console.log(bold('One-Click AI Skills: pick what fits you') + '\n');
+  for (const l of roleLines(reg)) console.log(l);
+  console.log(`\nInstall for every AI tool on this computer (Claude Code, Codex, Gemini, Copilot, .agents):`);
+  console.log(`  one-click-ai-skills install --role ${reg.roles.slice(0, 2).map((r) => r.id).join(',')}   ${dim('(one or more roles)')}`);
+  console.log(`  one-click-ai-skills install --all              ${dim('(everything)')}`);
+}
+// install with no choice: a person gets a menu, an AI agent gets the list and must ask its user first.
+async function chooseRoles(reg, opts) {
+  if (!reg.roles?.length || opts.only || opts.roles || opts.tags || opts.types || opts.all || opts.yes) return true;
+  if (!process.stdin.isTTY) {
+    cmdRoles(opts);
+    console.log(yellow('\nNothing installed yet.') + ' Show this list to the user, ask which roles they want (or all), then run the command with --role or --all.');
+    return false;
+  }
+  for (const l of roleLines(reg)) console.log(l);
+  rl ??= readline.createInterface({ input: process.stdin, output: process.stdout });
+  const ans = (await rl.question(`\nWhich do you want? Numbers or names, comma-separated (e.g. 1,3), or Enter for ${bold('all')}: `)).trim().toLowerCase();
+  if (!ans || ans === 'all') return true;
+  const picked = ans.split(/[\s,]+/).filter(Boolean).map((x) => (/^\d+$/.test(x) ? reg.roles[Number(x) - 1]?.id : x));
+  if (picked.some((x) => !x || !reg.roles.some((r) => r.id === x))) throw new Error(`Unknown choice in "${ans}". See: one-click-ai-skills roles`);
+  opts.roles = [...new Set(picked)];
+  return true;
+}
+
 // ---------- commands ----------
 async function cmdInstall(opts) {
   if (run('git', ['--version'], { allowFail: true }).status !== 0) {
     throw new Error('git is not installed. Install it first:\n  macOS:   xcode-select --install\n  Linux:   sudo apt-get install git\n  Windows: https://git-scm.com/download/win');
   }
   const reg = loadRegistry(opts);
+  if (!(await chooseRoles(reg, opts))) return false;
   const entries = select(reg, opts, opts.withTools ? ['skill', 'setup', 'cli'] : ['skill']);
   const providers = detectProviders({ ...opts, fallback: true });
   const lock = readJSON(LOCK_FILE, { installed: {} });
@@ -354,6 +407,11 @@ async function cmdInstall(opts) {
   }
   console.log(green(bold(`✔ Done. ${total} skills ready in ${labels}.`)) + dim(` (${summary.installed.length} new, ${summary.updated.length} updated, ${summary.skipped.length} already up to date)`));
   console.log(`  Restart your AI tool, then type ${bold('/my-skills')} to see everything installed.`);
+  if (opts.roles) {
+    const byId = new Map(reg.entries.map((e) => [e.id, e]));
+    const extra = [...new Set(reg.roles.filter((r) => opts.roles.includes(r.id)).flatMap((r) => r.entries))].map((id) => byId.get(id)).filter((e) => e && e.type !== 'skill');
+    if (extra.length) console.log(dim(`  Also useful for your role(s), not installed: ${extra.map((e) => e.id).join(', ')}. See: one-click-ai-skills extras`));
+  }
   if (!opts.withTools && !opts.types && !opts.only) console.log(dim('  Optional extras (ffmpeg, whisper, edge-tts, …): add --with-tools'));
   if (summary.failed.length) process.exitCode = 1;
 }
@@ -802,7 +860,9 @@ function cmdDocs(opts) {
   const byCat = new Map();
   for (const e of reg.entries) (byCat.get(e.category) || byCat.set(e.category, []).get(e.category)).push(e);
   const out = ['# Registry', '', '_Generated from `registry.json` by `one-click-ai-skills docs`. Do not edit by hand._', '',
-    '| Type | Meaning |', '|---|---|', ...Object.entries(reg.types).map(([k, v]) => `| \`${k}\` | ${v} |`), ''];
+    '| Type | Meaning |', '|---|---|', ...Object.entries(reg.types).map(([k, v]) => `| \`${k}\` | ${v} |`), '',
+    ...(reg.roles?.length ? ['## Roles', '', 'Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.', '', '| Role | ID | For | Entries |', '|---|---|---|---|',
+      ...reg.roles.map((r) => `| ${r.label} | \`${r.id}\` | ${r.description} | ${r.entries.join(', ')} |`), ''] : [])];
   for (const [cat, list] of byCat) {
     out.push(`## ${cat}`, '', '| ID | Repo | Type | Tags | Triggers |', '|---|---|---|---|---|');
     for (const e of list) out.push(`| \`${e.id}\` | [${e.name}](https://github.com/${e.repo}) | ${e.type} | ${e.tags.join(', ')} | ${e.triggers.join(', ')} |`);
@@ -839,6 +899,13 @@ function cmdValidate(opts) {
     if (e.type === 'skill' && !e.skillPaths?.length) errors.push(`${where}: skill entries need skillPaths`);
     if ((e.type === 'cli' || e.type === 'setup') && !installCmdFor(e) && !e.install) errors.push(`${where}: ${e.type} entries need install.cmd`);
   }
+  const roleIds = new Set();
+  for (const r of reg.roles || []) {
+    if (!r.id || !/^[a-z0-9-]+$/.test(r.id) || roleIds.has(r.id)) errors.push(`role ${r.id}: id must be unique lowercase kebab-case`);
+    roleIds.add(r.id);
+    if (!r.label || !r.description || !r.entries?.length) errors.push(`role ${r.id}: needs label, description and entries`);
+    for (const id of r.entries || []) if (!ids.has(id)) errors.push(`role ${r.id}: unknown entry "${id}"`);
+  }
   if (opts._.includes('--remote')) {
     for (const e of reg.entries) if (!remoteHead(e)) errors.push(`${e.id}: repo unreachable (${e.repo})`);
   }
@@ -858,7 +925,8 @@ function help() {
 ${bold('Usage')}  one-click-ai-skills <command> [options]
 
 ${bold('Commands')}
-  install            (default) Install every skill for every AI tool on this machine
+  install            (default) Pick roles (Developer, Tester, Blogger, …) and install their skills for every AI tool
+  roles              List the roles and what each one installs
   list               List every installed skill across all AI tools, grouped by source
   add-commands       Only add the /my-skills command to every AI tool
   extras             Show the other useful tools (apps, CLIs, lists) and how to install each
@@ -884,6 +952,8 @@ ${bold('Commands')}
 ${bold('Options')}
   --tag seo,design   Only entries with these tags or categories
   --only id,id       Only these entries (any type)
+  --role r,r         Only the entries of these roles (see: roles)
+  --all              Everything, without asking
   --with-tools       Also install CLI tools & setups (ffmpeg, whisper, rea, …), asking before each
   --replace-existing Replace skills you already had (default: keep yours)
   --type skill,cli   Only these types
@@ -903,14 +973,14 @@ State lives in ${SF_HOME} (override with ONE_CLICK_AI_SKILLS_HOME).`);
 }
 
 async function cmdSetup(opts) {
-  await cmdInstall({ ...opts, _: ['install'] });
+  if ((await cmdInstall({ ...opts, _: ['install'] })) === false) return;
   console.log(bold('\nKeeping local copies of eligible sources'));
   await universal.cmdSources({ ...opts, _: ['sources', 'sync'], only: undefined, all: true }, { confirm });
 }
 
 // ---------- main ----------
 const opts = parseArgs(process.argv.slice(2));
-const commands = { install: cmdInstall, list: cmdList, ls: cmdList, 'add-commands': cmdAddCommands, extras: cmdExtras, check: cmdCheck, status: cmdStatus, uninstall,
+const commands = { install: cmdInstall, roles: cmdRoles, list: cmdList, ls: cmdList, 'add-commands': cmdAddCommands, extras: cmdExtras, check: cmdCheck, status: cmdStatus, uninstall,
   route: (o) => universal.cmdRoute(o, curatedMatches), search: universal.cmdSearch, capabilities: universal.cmdCapabilities, inventory: universal.cmdInventory,
   sources: (o) => universal.cmdSources(o, { confirm }), skills: (o) => universal.cmdSkills(o, { confirm, listInstalled: cmdList }), tools: (o) => universal.cmdTools(o, { confirm }),
   agents: (o) => universal.cmdAgents(o, { installRouter }), mcp: (o) => universal.cmdMcp(o, { confirm }), knowledge: universal.cmdKnowledge, doctor: universal.cmdDoctor, setup: cmdSetup,

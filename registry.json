@@ -7,6 +7,153 @@
     "app": "Self-hosted / desktop app. Never auto-installed; clone or deploy only when the user asks.",
     "reference": "Curated list. Never installed; read its README when the user asks for ideas or resources."
   },
+  "roles": [
+    {
+      "id": "developer",
+      "label": "Developer",
+      "description": "Write, review, simplify and secure code; build AI apps.",
+      "entries": [
+        "ponytail",
+        "rea",
+        "awesome-llm-apps",
+        "security-audit",
+        "front-end-checklist",
+        "hallmark",
+        "ui-ux-pro-max",
+        "diagram-design",
+        "onyx",
+        "build-your-own-x",
+        "public-apis",
+        "free-for-dev",
+        "free-programming-books",
+        "app-ideas"
+      ]
+    },
+    {
+      "id": "tester",
+      "label": "Tester / QA",
+      "description": "Find bugs, audit security and accessibility, check sites and apps.",
+      "entries": [
+        "front-end-checklist",
+        "security-audit",
+        "ponytail",
+        "rea",
+        "scrapling",
+        "claude-seo",
+        "librecrawl"
+      ]
+    },
+    {
+      "id": "blogger",
+      "label": "Blogger / Writer",
+      "description": "Research, write and polish posts that rank and read like a human.",
+      "entries": [
+        "humanizer",
+        "last30days",
+        "claude-seo",
+        "open-seo",
+        "marketingskills",
+        "diagram-design",
+        "linkedin-agent-skill",
+        "blog-template",
+        "edge-tts"
+      ]
+    },
+    {
+      "id": "seo",
+      "label": "SEO / Digital Marketing",
+      "description": "SEO audits, keywords, backlinks, local SEO, AI search visibility.",
+      "entries": [
+        "claude-seo",
+        "open-seo",
+        "marketingskills",
+        "google-maps-scraper",
+        "last30days",
+        "scrapling",
+        "librecrawl",
+        "rankme-fast",
+        "awesome-seo-tools"
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing / Growth",
+      "description": "Copy, ads, emails, launches, pricing, social and growth.",
+      "entries": [
+        "marketingskills",
+        "linkedin-agent-skill",
+        "youtube-agent-skill",
+        "humanizer",
+        "last30days",
+        "google-maps-scraper"
+      ]
+    },
+    {
+      "id": "video",
+      "label": "Video Creator / YouTuber",
+      "description": "Scripts, storyboards, animated and programmatic video, voice and subtitles.",
+      "entries": [
+        "hyperframes",
+        "stickman-video-director",
+        "youtube-agent-skill",
+        "humanizer",
+        "ffmpeg",
+        "whisper",
+        "edge-tts",
+        "cap",
+        "freevideo",
+        "vibevoice"
+      ]
+    },
+    {
+      "id": "designer",
+      "label": "Designer",
+      "description": "UI/UX, design systems, polished pages, diagrams.",
+      "entries": [
+        "ui-ux-pro-max",
+        "hallmark",
+        "diagram-design",
+        "front-end-checklist",
+        "design-resources",
+        "awesome-web-design"
+      ]
+    },
+    {
+      "id": "career",
+      "label": "Job Seeker / Career",
+      "description": "Find jobs, tailor resumes, prepare interviews, improve LinkedIn.",
+      "entries": [
+        "ai-job-search",
+        "linkedin-agent-skill",
+        "humanizer"
+      ]
+    },
+    {
+      "id": "research",
+      "label": "Researcher / Data",
+      "description": "Trends, scraping, leads and data from the web.",
+      "entries": [
+        "last30days",
+        "scrapling",
+        "google-maps-scraper",
+        "awesome-llm-apps",
+        "clipit-cli",
+        "prism-download-manager"
+      ]
+    },
+    {
+      "id": "desktop",
+      "label": "Desktop AI Helpers",
+      "description": "Voice and screen assistants for your computer (apps: shown, never installed for you).",
+      "entries": [
+        "jarvis",
+        "opensky",
+        "open-skydive",
+        "roamies",
+        "clipit-linux"
+      ]
+    }
+  ],
   "entries": [
     {
       "id": "claude-seo",
@@ -880,6 +1027,116 @@
         "project ideas",
         "coding practice app"
       ]
+    },
+    {
+      "id": "marketingskills",
+      "name": "Marketing Skills",
+      "repo": "coreyhaines31/marketingskills",
+      "type": "skill",
+      "category": "content",
+      "tags": [
+        "marketing",
+        "copywriting",
+        "growth",
+        "cro"
+      ],
+      "triggers": [
+        "marketing plan",
+        "copywriting",
+        "conversion rate optimization",
+        "landing page copy",
+        "cold email",
+        "pricing page",
+        "launch plan",
+        "ab test"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "skillExclude": [
+        "seo-audit"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "jarvis",
+      "name": "Jarvis",
+      "repo": "EricTechPro/jarvis",
+      "type": "app",
+      "category": "desktop-agent",
+      "tags": [
+        "voice",
+        "computer-use",
+        "desktop"
+      ],
+      "triggers": [
+        "jarvis",
+        "talk to my computer",
+        "voice assistant for desktop",
+        "ai that sees my screen"
+      ],
+      "howto": "macOS/Linux: curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh | bash (read the script first). Windows: see the README",
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": "opensky",
+      "name": "Opensky",
+      "repo": "saadkamal/opensky",
+      "type": "app",
+      "category": "desktop-agent",
+      "tags": [
+        "voice",
+        "computer-use",
+        "desktop",
+        "offline"
+      ],
+      "triggers": [
+        "control my computer by voice",
+        "skydive alternative",
+        "desktop ai agent",
+        "offline voice control"
+      ],
+      "howto": "Download the installer for macOS, Windows or Linux from https://github.com/saadkamal/opensky/releases/latest",
+      "license": "MIT"
+    },
+    {
+      "id": "roamies",
+      "name": "Roamies",
+      "repo": "KenKaiii/Roamies",
+      "type": "app",
+      "category": "desktop-agent",
+      "tags": [
+        "desktop",
+        "companion",
+        "reminders"
+      ],
+      "triggers": [
+        "desktop pet",
+        "ai sidekick on screen",
+        "desktop companion",
+        "remind me on screen"
+      ],
+      "howto": "Download the app for macOS or Windows (Linux beta) from https://github.com/KenKaiii/Roamies/releases/latest",
+      "license": "AGPL-3.0"
+    },
+    {
+      "id": "open-skydive",
+      "name": "Open Skydive",
+      "repo": "Anil-matcha/open-skydive",
+      "type": "app",
+      "category": "desktop-agent",
+      "tags": [
+        "voice",
+        "computer-use",
+        "macos"
+      ],
+      "triggers": [
+        "open skydive",
+        "voice screen agent",
+        "say it and my mac does it"
+      ],
+      "howto": "macOS 14+ on Apple silicon: download OpenSkydive-macOS.dmg from https://github.com/Anil-matcha/open-skydive/releases/latest",
+      "license": "MIT"
     }
   ]
 }

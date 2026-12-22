@@ -30,4 +30,6 @@ else
   git clone --quiet --depth 1 "$REPO" "$SRC" || fail "Couldn't download $REPO. Check your internet connection and try again."
 fi
 
+# curl | bash: stdin is the script, so ask the questions on the terminal when there is one.
+if [ -t 1 ] && { : </dev/tty; } 2>/dev/null; then exec node "$SRC/bin/one-click-ai-skills.mjs" install "$@" </dev/tty; fi
 exec node "$SRC/bin/one-click-ai-skills.mjs" install "$@"

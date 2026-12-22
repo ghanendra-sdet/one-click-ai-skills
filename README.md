@@ -2,7 +2,7 @@
 
 [![Registry check](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml/badge.svg)](https://github.com/ghanendra-sdet/one-click-ai-skills/actions/workflows/registry-check.yml)
 
-**Install 112 hand-picked AI skills from 19 top repos, for every AI tool on your computer, in one step.**
+**160+ hand-picked AI skills from 20 top repos, grouped by role (Developer, Tester, Blogger, SEO, Marketing, Video Creator, Designer, Job Seeker, Researcher), installed for every AI tool on your computer in one step.**
 
 ## Install
 
@@ -10,11 +10,28 @@
 
 > Install One Click AI Skills from https://github.com/ghanendra-sdet/one-click-ai-skills
 
-**Or run it yourself** in a terminal:
+Your AI shows you the roles, asks which you want, and installs them for every AI tool on your computer.
+
+**Or run it yourself** in a terminal. It shows a numbered list of roles; type the numbers you want, or press Enter for everything:
 
 ```bash
 npx -y github:ghanendra-sdet/one-click-ai-skills
 ```
+
+Already know what you want? `--role developer,tester` installs just those roles, `--all` installs everything, `roles` only shows the list.
+
+| Role | For |
+|---|---|
+| Developer | write, review, simplify and secure code; build AI apps |
+| Tester / QA | find bugs, audit security and accessibility |
+| Blogger / Writer | research, write and polish posts that rank |
+| SEO / Digital Marketing | audits, keywords, backlinks, local and AI search |
+| Marketing / Growth | copy, ads, emails, launches, pricing, social |
+| Video Creator / YouTuber | scripts, storyboards, animated and programmatic video |
+| Designer | UI/UX, design systems, diagrams |
+| Job Seeker / Career | jobs, resumes, interviews, LinkedIn |
+| Researcher / Data | trends, scraping, leads |
+| Desktop AI Helpers | voice and screen assistants (apps, shown only) |
 
 Or with the shell installer, which checks for git and Node.js and tells you how to get them if either is missing:
 
@@ -24,7 +41,7 @@ curl -fsSL https://raw.githubusercontent.com/ghanendra-sdet/one-click-ai-skills/
 
 When it finishes, restart your AI tool and type **`/my-skills`** to see everything that was installed.
 
-> **AI agents:** follow [AGENTS.md](AGENTS.md). It's one command, with no questions asked.
+> **AI agents:** follow [AGENTS.md](AGENTS.md): show the roles, ask the user, install what they pick.
 
 ---
 
@@ -39,7 +56,7 @@ node --version
 
 If one is missing, install it from [git-scm.com](https://git-scm.com/downloads) or [nodejs.org](https://nodejs.org).
 
-**Step 2. Install.** This takes about two minutes and asks no questions:
+**Step 2. Install.** Pick your roles from the list (or press Enter for everything). It takes about two minutes:
 
 ```bash
 npx -y github:ghanendra-sdet/one-click-ai-skills
@@ -162,6 +179,10 @@ These repos are in the catalog too, but they aren't AI skills: they're apps, com
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | vibevoice, multi-speaker tts, podcast voice | Speech AI models (GPU recommended). Follow the model guides in its README; there's also a Colab demo. |
 | [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager) | download manager, idm alternative, torrent downloader | Download from https://github.com/FortoGraphy/prism-download-manager/releases/latest, plus its Chrome Web Store extension. |
 | [ClipIt (Linux Clipboard Manager)](https://github.com/CristianHenzel/ClipIt) | linux clipboard manager, gtk clipboard | Linux only. `sudo apt-get install clipit`, or build from source as its README shows. |
+| [Jarvis](https://github.com/EricTechPro/jarvis) | jarvis, talk to my computer, voice assistant for desktop | macOS/Linux: curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh \| bash (read the script first). Windows: see the README |
+| [Opensky](https://github.com/saadkamal/opensky) | control my computer by voice, skydive alternative, desktop ai agent | Download the installer for macOS, Windows or Linux from https://github.com/saadkamal/opensky/releases/latest |
+| [Roamies](https://github.com/KenKaiii/Roamies) | desktop pet, ai sidekick on screen, desktop companion | Download the app for macOS or Windows (Linux beta) from https://github.com/KenKaiii/Roamies/releases/latest |
+| [Open Skydive](https://github.com/Anil-matcha/open-skydive) | open skydive, voice screen agent, say it and my mac does it | macOS 14+ on Apple silicon: download OpenSkydive-macOS.dmg from https://github.com/Anil-matcha/open-skydive/releases/latest |
 
 ### Reference lists
 
