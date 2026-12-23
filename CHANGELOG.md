@@ -6,6 +6,12 @@ Every release has a git tag (`v0.3.1`, `v0.3.0`, …). To stay on a version you 
 npx github:ghanendra-sdet/one-click-ai-skills#v0.3.2 install --all
 ```
 
+## 0.3.3 (23 Dec 2026)
+- The task router knows six more kinds of work: site icons and share pictures, blocking bad bots, image compression, making text simple, writing lessons, GitHub profiles.
+- "Search Console", "crawled not indexed" and similar now go to the SEO skills (before: a scraper).
+- Each points to a reviewed skill: favicon, github-presence, lesson-generator, readability-enhancer (agentic-awesome-skills), seo-images and seo-google (claude-seo), humanizer, copy-editing, security-and-hardening.
+- New test locks these routes.
+
 ## 0.3.2 (23 Dec 2026)
 - The skill map ("which skill for which task") now also goes to GitHub Copilot CLI, OpenCode and Kiro CLI, not only Claude, Codex and Gemini.
 - OpenCode and Kiro read the shared skill folders, so they get no second copy of every skill.

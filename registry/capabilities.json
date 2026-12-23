@@ -1295,7 +1295,13 @@
     "google ranking",
     "website not found on google",
     "bring my site up",
-    "organic traffic"
+    "organic traffic",
+    "search console",
+    "crawled not indexed",
+    "discovered not indexed",
+    "indexing problem",
+    "pages not indexed",
+    "sitemap not read"
    ],
    "verify": "Each issue lists the affected URL"
   },
@@ -1981,6 +1987,115 @@
     "ask our company documents"
    ],
    "verify": "Answers link to the document"
+  },
+  {
+   "id": "site-icons",
+   "category": "web",
+   "description": "Browser tab icon, Apple icon and share preview picture that match the site logo",
+   "terms": [
+    "favicon",
+    "site icon",
+    "browser tab icon",
+    "apple touch icon",
+    "og image",
+    "open graph",
+    "share preview",
+    "social card",
+    "twitter card",
+    "logo does not match",
+    "brand consistency"
+   ],
+   "verify": "Favicon shows the same mark and colours as the header logo; every icon loads; og:image present"
+  },
+  {
+   "id": "bot-protection",
+   "category": "security",
+   "description": "Stop scrapers, site downloaders and bad bots while keeping search engines",
+   "terms": [
+    "block scrapers",
+    "bad bots",
+    "bot traffic",
+    "stop scraping",
+    "anti scraping",
+    "httrack",
+    "block site downloaders",
+    "rate limit visitors",
+    "waf",
+    "protect content from copying",
+    "block crawlers",
+    "fake googlebot"
+   ],
+   "verify": "Google and Bing still crawl; a known downloader gets blocked; real visitors are not slowed"
+  },
+  {
+   "id": "image-optimization",
+   "category": "web",
+   "description": "Make images smaller and faster without visible loss",
+   "terms": [
+    "compress images",
+    "optimize images",
+    "image size",
+    "webp",
+    "avif",
+    "tinypng",
+    "large images",
+    "image compression",
+    "lazy load images",
+    "reduce image size"
+   ],
+   "verify": "Files are smaller and look the same; pages still score well on speed"
+  },
+  {
+   "id": "readability",
+   "category": "writing",
+   "description": "Make text short, simple and easy to read for beginners",
+   "terms": [
+    "simple",
+    "easy to read",
+    "plain language",
+    "too much text",
+    "shorten article",
+    "readability",
+    "simplify text",
+    "for beginners",
+    "hard to understand",
+    "reading level"
+   ],
+   "verify": "Shorter text, short sentences, same facts; a beginner can follow it"
+  },
+  {
+   "id": "course-writing",
+   "category": "education",
+   "description": "Write lessons and courses: objectives, steps, examples, quizzes",
+   "terms": [
+    "lesson",
+    "course",
+    "tutorial for beginners",
+    "teach",
+    "curriculum",
+    "quiz",
+    "learning path",
+    "chapter",
+    "explain concept",
+    "study material"
+   ],
+   "verify": "Each lesson has a goal, one worked example, practice and a check question"
+  },
+  {
+   "id": "github-profile",
+   "category": "career",
+   "description": "Make a GitHub profile and READMEs clear for recruiters and users",
+   "terms": [
+    "github profile",
+    "profile readme",
+    "pinned repos",
+    "github bio",
+    "repo discoverability",
+    "readme",
+    "github presence",
+    "topics for repo"
+   ],
+   "verify": "Profile has bio, link and short README; pinned repos have clear READMEs"
   }
  ]
 }

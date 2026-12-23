@@ -13,6 +13,9 @@
   "provides": {
     "humanize-text": {
       "strength": 3
+    },
+    "readability": {
+      "strength": 3
     }
   },
   "install": {

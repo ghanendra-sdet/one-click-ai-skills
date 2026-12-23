@@ -21,7 +21,8 @@
       "skills": [
         "seo-audit",
         "seo-technical",
-        "seo"
+        "seo",
+        "seo-google"
       ]
     },
     "ai-visibility": {
@@ -46,6 +47,18 @@
       "strength": 3,
       "skills": [
         "seo-schema"
+      ]
+    },
+    "image-optimization": {
+      "strength": 2,
+      "skills": [
+        "seo-images"
+      ]
+    },
+    "site-icons": {
+      "strength": 2,
+      "skills": [
+        "seo-images"
       ]
     }
   },

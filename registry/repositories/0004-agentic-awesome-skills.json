@@ -16,6 +16,30 @@
   "provides": {
     "skill-discovery": {
       "strength": 3
+    },
+    "site-icons": {
+      "strength": 3,
+      "skills": [
+        "favicon"
+      ]
+    },
+    "github-profile": {
+      "strength": 3,
+      "skills": [
+        "github-presence"
+      ]
+    },
+    "course-writing": {
+      "strength": 2,
+      "skills": [
+        "lesson-generator"
+      ]
+    },
+    "readability": {
+      "strength": 2,
+      "skills": [
+        "readability-enhancer"
+      ]
     }
   },
   "install": {

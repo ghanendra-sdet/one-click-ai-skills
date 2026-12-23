@@ -112,6 +112,12 @@
       "skills": [
         "browser-testing-with-devtools"
       ]
+    },
+    "bot-protection": {
+      "strength": 2,
+      "skills": [
+        "security-and-hardening"
+      ]
     }
   },
   "install": {

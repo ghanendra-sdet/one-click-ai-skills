@@ -80,6 +80,12 @@
         "ads",
         "ad-creative"
       ]
+    },
+    "readability": {
+      "strength": 2,
+      "skills": [
+        "copy-editing"
+      ]
     }
   },
   "install": {

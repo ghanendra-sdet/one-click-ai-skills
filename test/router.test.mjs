@@ -31,3 +31,14 @@ test('nothing returned is outside the registry', async () => { const { loadUnive
 test('an empty request is an error', () => assert.throws(() => go('  '), /Describe the task/));
 test('search explains what it finds', () => { const r = searchAll('create an architecture diagram'); assert.ok(r.capabilities.some((c) => c.id === 'diagram-design')); assert.ok(r.capabilities[0].sources[0].purpose && 'requirements' in r.capabilities[0].sources[0]); assert.ok(searchAll('graphify').sources.some((s) => s.id === 'graphify')); });
 test('speed: 200 routes in under 2 seconds', () => { const t = performance.now(); for (let i = 0; i < 200; i++) go('Test the login functionality'); assert.ok(performance.now() - t < 2000); });
+test('site work goes to the right capability (23 Dec 2026: these were routed to a scraper or to nothing)', () => {
+  const cap = (t) => go(t).plan.map((p) => p.capability);
+  assert.ok(cap('Search Console indexing problem crawled not indexed').includes('seo-audit'));
+  assert.ok(cap('block scrapers and bad bots').includes('bot-protection'));
+  assert.ok(!go('block scrapers and bad bots').plan.some((p) => p.source === 'scrapling'));
+  assert.ok(cap('check favicon and logo match on website').includes('site-icons'));
+  assert.ok(cap('compress images for website').includes('image-optimization'));
+  assert.ok(cap('make the article simple and easy to read').includes('readability'));
+  assert.ok(cap('write a C programming lesson for beginners').includes('course-writing'));
+  assert.ok(cap('GitHub profile README and pinned repos').includes('github-profile'));
+});
