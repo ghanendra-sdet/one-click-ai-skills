@@ -9,9 +9,9 @@ The user asked you to install **One Click AI Skills**. Do these steps in order.
    ```
 
    It lists the roles (Developer, Tester / QA, Blogger / Writer, SEO / Digital Marketing, Marketing / Growth, Video Creator, Designer,
-   Job Seeker, Researcher) and the skills each one installs. Show that list to the user as it is.
+   Job Seeker, Researcher, Desktop AI Helpers) and the skills each one installs. Show that list to the user as it is.
 2. **Ask the user** which roles they want, one or more, or everything. Do not choose for them.
-3. **Install what they picked**, for every AI tool on this machine (Claude Code, Codex, Gemini CLI, Copilot CLI, `~/.agents`):
+3. **Install what they picked**, for every AI tool on this machine (Claude Code, Codex, Gemini CLI, Copilot CLI, OpenCode, Kiro CLI, `~/.agents`):
 
    ```bash
    npx -y github:ghanendra-sdet/one-click-ai-skills install --role developer,tester   # the roles they picked

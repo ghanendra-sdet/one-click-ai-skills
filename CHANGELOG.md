@@ -3,8 +3,13 @@
 Every release has a git tag (`v0.3.1`, `v0.3.0`, …). To stay on a version you trust:
 
 ```bash
-npx github:ghanendra-sdet/one-click-ai-skills#v0.3.1 install --all
+npx github:ghanendra-sdet/one-click-ai-skills#v0.3.2 install --all
 ```
+
+## 0.3.2 (23 Dec 2026)
+- The skill map ("which skill for which task") now also goes to GitHub Copilot CLI, OpenCode and Kiro CLI, not only Claude, Codex and Gemini.
+- OpenCode and Kiro read the shared skill folders, so they get no second copy of every skill.
+- The four desktop voice/screen apps are back under "Desktop AI Helpers", shown only, marked "Not reviewed by us". Never installed for you.
 
 ## 0.3.1 (23 Dec 2026)
 - Removed four desktop voice/screen assistant apps from the list (not reviewed deeply enough to suggest to everyone) and the "Desktop AI Helpers" role. Nothing was ever installed from them.

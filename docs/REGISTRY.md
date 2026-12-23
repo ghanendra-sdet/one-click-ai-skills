@@ -25,6 +25,7 @@ Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
 | Designer | `designer` | UI/UX, design systems, polished pages, diagrams. | ui-ux-pro-max, hallmark, diagram-design, front-end-checklist, design-resources, awesome-web-design |
 | Job Seeker / Career | `career` | Find jobs, tailor resumes, prepare interviews, improve LinkedIn. | ai-job-search, linkedin-agent-skill, humanizer |
 | Researcher / Data | `research` | Trends, scraping, leads and data from the web. | last30days, scrapling, google-maps-scraper, awesome-llm-apps, clipit-cli, prism-download-manager |
+| Desktop AI Helpers | `desktop` | Voice and screen assistants for your computer (apps: shown, never installed for you; not reviewed by us). | jarvis, opensky, open-skydive, roamies, clipit-linux |
 
 ## seo
 
@@ -112,3 +113,12 @@ Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
 | `free-programming-books` | [Free Programming Books](https://github.com/EbookFoundation/free-programming-books) | reference | reference, learning | free programming book, coding course |
 | `free-for-dev` | [Free for Dev](https://github.com/ripienaar/free-for-dev) | reference | reference, hosting | free hosting, free tier saas, free cloud |
 | `app-ideas` | [App Ideas](https://github.com/florinpop17/app-ideas) | reference | reference, ideas | project ideas, coding practice app |
+
+## desktop-agent
+
+| ID | Repo | Type | Tags | Triggers |
+|---|---|---|---|---|
+| `jarvis` | [Jarvis](https://github.com/EricTechPro/jarvis) | app | voice, computer-use, desktop | jarvis, talk to my computer, voice assistant for desktop, ai that sees my screen |
+| `opensky` | [Opensky](https://github.com/saadkamal/opensky) | app | voice, computer-use, desktop, offline | control my computer by voice, skydive alternative, desktop ai agent, offline voice control |
+| `roamies` | [Roamies](https://github.com/KenKaiii/Roamies) | app | desktop, companion, reminders | desktop pet, ai sidekick on screen, desktop companion, remind me on screen |
+| `open-skydive` | [Open Skydive](https://github.com/Anil-matcha/open-skydive) | app | voice, computer-use, macos | open skydive, voice screen agent, say it and my mac does it |

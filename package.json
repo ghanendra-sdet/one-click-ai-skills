@@ -1,6 +1,6 @@
 {
   "name": "one-click-ai-skills",
-  "version": "0.3.1",
+  "version": "0.3.2",
   "description": "One registry of audited AI skills, tools, agents and MCP servers, with a plain-language router, for Claude Code, Codex, Gemini CLI, Copilot, Cursor and Windsurf",
   "type": "module",
   "bin": {

@@ -31,7 +31,9 @@ const PROVIDERS = {
   claude: { label: 'Claude Code', home: '.claude', skills: '.claude/skills', rules: '.claude/CLAUDE.md' },
   codex: { label: 'OpenAI Codex', home: '.codex', skills: '.codex/skills', rules: '.codex/AGENTS.md' },
   gemini: { label: 'Gemini CLI', home: '.gemini', skills: '.gemini/skills', rules: '.gemini/GEMINI.md' },
-  copilot: { label: 'GitHub Copilot CLI', home: '.copilot', skills: '.copilot/skills', rules: null },
+  copilot: { label: 'GitHub Copilot CLI', home: '.copilot', skills: '.copilot/skills', rules: '.copilot/copilot-instructions.md' },
+  opencode: { label: 'OpenCode', home: '.config/opencode', skills: '.config/opencode/skills', rules: '.config/opencode/AGENTS.md' },
+  kiro: { label: 'Kiro CLI', home: '.kiro', skills: '.kiro/skills', rules: '.kiro/steering/AGENTS.md' },
   cursor: { label: 'Cursor', home: '.cursor', skills: '.cursor/skills', rules: null },
   windsurf: { label: 'Windsurf / Devin', home: '.config/devin', skills: '.config/devin/skills', rules: null },
   agents: { label: 'Generic (.agents)', home: '.agents', skills: '.agents/skills', rules: null },
@@ -804,7 +806,9 @@ function routingBlock(reg, lock) {
 
 async function writeRouting(reg, providers, lock, opts) {
   const block = routingBlock(reg, lock);
-  const targets = providers.map((p) => PROVIDERS[p].rules).filter(Boolean).map((r) => path.join(HOME, r));
+  // Every AI tool found gets the map, also those that read another tool's skill folder (they were left out of providers).
+  const all = opts.providers || Object.keys(PROVIDERS).filter((p) => providers.includes(p) || fs.existsSync(path.join(HOME, PROVIDERS[p].home)));
+  const targets = [...new Set(all.map((p) => PROVIDERS[p].rules).filter(Boolean).map((r) => path.join(HOME, r)))];
   for (const file of targets) {
     const current = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
     const has = current.includes(BLOCK_START) && current.includes(BLOCK_END);
@@ -957,7 +961,7 @@ ${bold('Options')}
   --with-tools       Also install CLI tools & setups (ffmpeg, whisper, rea, …), asking before each
   --replace-existing Replace skills you already had (default: keep yours)
   --type skill,cli   Only these types
-  --providers a,b    claude, codex, gemini, copilot, cursor, windsurf, agents (default: those whose folder exists)
+  --providers a,b    claude, codex, gemini, copilot, opencode, kiro, cursor, windsurf, agents (default: those whose folder exists)
   --yes, -y          Answer yes to every prompt (updates, tool installs)
   --dry-run          Show what would happen, change nothing
   --no-routing       Don't add/refresh the routing rules in CLAUDE.md / AGENTS.md / GEMINI.md
