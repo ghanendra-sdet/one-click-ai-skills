@@ -57,6 +57,7 @@ Every new entry in `registry.json` must pass all of these. Write "checklist OK" 
 - [ ] **Read the install command:** for `cli`/`setup`, the command comes from the repo's own README, and you have read any script it downloads. No `curl … | bash` from a source you have not read.
 - [ ] **Least access:** tools that watch the screen, listen to the microphone or control the computer are listed only as `app` (never installed for anyone), and until their code is reviewed their `howto` starts with "Not reviewed by us".
 - [ ] **No clash:** its skill names do not overwrite another source's skills (use `skillExclude`).
+- [ ] **Router records:** facts about a source go in `inventory/curation.json`; then `npm run records`. Never edit `registry/repositories/*.json` by hand: the test `records-in-sync` fails if you do.
 - [ ] **Tested:** `npm run validate:remote`, `npm test`, and a dry install into a temporary home (step 3 above).
 
 ## Correct a record or improve the router

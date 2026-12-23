@@ -6,6 +6,9 @@ Every release has a git tag (`v0.3.1`, `v0.3.0`, …). To stay on a version you 
 npx github:ghanendra-sdet/one-click-ai-skills#v0.3.2 install --all
 ```
 
+## 0.3.5 (23 Dec 2026)
+- New test: the files in `registry/repositories/` must match a fresh build from `inventory/`. A hand edit there (lost on the next rebuild) now fails the tests and names the file.
+
 ## 0.3.4 (23 Dec 2026)
 - New: **unslop** (AI-looking pages to designed ones), **prompt-master** (prompts for other AI tools), **10 chosen skills from Jeffallan/claude-skills** (wordpress-pro, playwright-expert, test-master, code-reviewer, secure-code-guardian, cpp-pro, python-pro, javascript-pro, sql-pro, code-documenter) and **SkillHawk** (scans skills for unsafe instructions; installed from the reviewed commit, not from npm, where another package uses the name).
 - Each was read and scanned before adding; the only findings were safety rules that mention `.env`.
