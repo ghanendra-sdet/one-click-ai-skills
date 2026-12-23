@@ -47,6 +47,18 @@
 
 4. Open a pull request. The **Registry check** workflow re-runs these checks plus a full clean install.
 
+## Checklist before adding a source
+
+Every new entry in `registry.json` must pass all of these. Write "checklist OK" in the pull request.
+
+- [ ] **Active:** a commit in the last 6 months, and the issues are not full of unanswered security reports.
+- [ ] **Licence:** a clear open-source licence file in the repo.
+- [ ] **Read the skill files:** every `SKILL.md` and script that will be copied. No hidden instructions to read keys, `.env` files, SSH or browser data, or to send anything to unknown servers.
+- [ ] **Read the install command:** for `cli`/`setup`, the command comes from the repo's own README, and you have read any script it downloads. No `curl … | bash` from a source you have not read.
+- [ ] **Least access:** tools that watch the screen, listen to the microphone or control the computer are not added unless their code has been reviewed and the entry says so.
+- [ ] **No clash:** its skill names do not overwrite another source's skills (use `skillExclude`).
+- [ ] **Tested:** `npm run validate:remote`, `npm test`, and a dry install into a temporary home (step 3 above).
+
 ## Correct a record or improve the router
 
 The 98 source records in `registry/repositories/` are generated. Edit `inventory/curation.json` or `registry/capabilities.json`, then run `npm run records`, `npm run docs`, `npm test` and `npm run eval`. If a request was routed badly, add it to `evals/routing-casual.json` with the capability you expected. Leave the held-out and blind files alone: they show how the router does on requests it was not tuned for.

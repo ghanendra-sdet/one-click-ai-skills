@@ -60,7 +60,7 @@ jobs:
         run: |
           export HOME="$RUNNER_TEMP/home"
           mkdir -p "$HOME/.claude" "$HOME/.codex"
-          node bin/one-click-ai-skills.mjs install < /dev/null
+          node bin/one-click-ai-skills.mjs install --all < /dev/null
           test -f "$HOME/.claude/skills/my-skills/SKILL.md"
           node bin/one-click-ai-skills.mjs list | head -5
           # Every skill repo must still ship at least one skill where registry.json says it does.

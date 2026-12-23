@@ -31,7 +31,6 @@ Already know what you want? `--role developer,tester` installs just those roles,
 | Designer | UI/UX, design systems, diagrams |
 | Job Seeker / Career | jobs, resumes, interviews, LinkedIn |
 | Researcher / Data | trends, scraping, leads |
-| Desktop AI Helpers | voice and screen assistants (apps, shown only) |
 
 Or with the shell installer, which checks for git and Node.js and tells you how to get them if either is missing:
 
@@ -179,10 +178,6 @@ These repos are in the catalog too, but they aren't AI skills: they're apps, com
 | [VibeVoice](https://github.com/microsoft/VibeVoice) | vibevoice, multi-speaker tts, podcast voice | Speech AI models (GPU recommended). Follow the model guides in its README; there's also a Colab demo. |
 | [Prism Download Manager](https://github.com/FortoGraphy/prism-download-manager) | download manager, idm alternative, torrent downloader | Download from https://github.com/FortoGraphy/prism-download-manager/releases/latest, plus its Chrome Web Store extension. |
 | [ClipIt (Linux Clipboard Manager)](https://github.com/CristianHenzel/ClipIt) | linux clipboard manager, gtk clipboard | Linux only. `sudo apt-get install clipit`, or build from source as its README shows. |
-| [Jarvis](https://github.com/EricTechPro/jarvis) | jarvis, talk to my computer, voice assistant for desktop | macOS/Linux: curl -fsSL https://raw.githubusercontent.com/EricTechPro/jarvis/main/get.sh \| bash (read the script first). Windows: see the README |
-| [Opensky](https://github.com/saadkamal/opensky) | control my computer by voice, skydive alternative, desktop ai agent | Download the installer for macOS, Windows or Linux from https://github.com/saadkamal/opensky/releases/latest |
-| [Roamies](https://github.com/KenKaiii/Roamies) | desktop pet, ai sidekick on screen, desktop companion | Download the app for macOS or Windows (Linux beta) from https://github.com/KenKaiii/Roamies/releases/latest |
-| [Open Skydive](https://github.com/Anil-matcha/open-skydive) | open skydive, voice screen agent, say it and my mac does it | macOS 14+ on Apple silicon: download OpenSkydive-macOS.dmg from https://github.com/Anil-matcha/open-skydive/releases/latest |
 
 ### Reference lists
 
@@ -305,12 +300,17 @@ Still stuck? [Open an issue](https://github.com/ghanendra-sdet/one-click-ai-skil
 1. Add an entry to `registry.json`: `id`, `name`, `repo` (`owner/name`), `type`, `category`, `tags`, `triggers`, and
    - for `skill`: `skillPaths` (e.g. `["skills/*"]`), the folders that hold user-facing skills, *not* the repo's own maintainer skills
    - for `cli`/`setup`: `install.cmd` (or per-OS `darwin`/`linux`/`win32`) and, ideally, `install.check`
-2. `npm run validate:remote`, then `npm run docs`
+2. Go through the [checklist before adding a source](CONTRIBUTING.md#checklist-before-adding-a-source), then `npm run validate:remote` and `npm run docs`
 3. Open a pull request. The **Registry check** workflow verifies every repo is reachable, the docs are in sync, and a full install works. It also runs every Monday, so a linked repo that disappears or moves its skills is caught early.
 
 Only list repos with a clear license, and link to the original. one-click-ai-skills always installs from the source repo and never puts copies in this repo.
 
 Know a great repo but don't want to edit JSON? [Suggest it in an issue](https://github.com/ghanendra-sdet/one-click-ai-skills/issues/new?template=suggest-a-repo.yml). Full details are in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Versions and security
+
+- Every release is tagged and listed in [CHANGELOG.md](CHANGELOG.md). Stay on one version with `npx github:ghanendra-sdet/one-click-ai-skills#v0.3.1 install --all`.
+- Found a security problem in this repo or a listed source? Report it privately: [SECURITY.md](SECURITY.md).
 
 ## Credits
 
