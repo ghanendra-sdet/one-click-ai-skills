@@ -9407,6 +9407,311 @@
     "BETTER_AUTH_SECRET",
     "PAPERCLIP_TOOL_ACTION_SIGNING_SECRET"
    ]
+  },
+  {
+   "n": 99,
+   "url": "https://github.com/heydamir/unslop",
+   "checkedAt": "2026-12-23T15:33:52.420Z",
+   "status": "active",
+   "fullName": "heydamir/unslop",
+   "renamedFrom": null,
+   "fork": false,
+   "parent": null,
+   "githubDescription": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+   "topics": [],
+   "language": "JavaScript",
+   "homepage": null,
+   "stars": 33169,
+   "pushedAt": "2026-12-18T15:01:16Z",
+   "sizeKB": 2401,
+   "defaultBranch": "main",
+   "headSha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+   "headDate": "2026-12-18T15:01:00Z",
+   "latestRelease": null,
+   "licenseDetected": "CC-BY-4.0",
+   "licenseFiles": [
+    "LICENSE"
+   ],
+   "tree": {
+    "files": 30,
+    "bytes": 1574820,
+    "truncated": false,
+    "topLevel": [
+     ".claude-plugin",
+     ".gitignore",
+     "CITATION.cff",
+     "LICENSE",
+     "README.md",
+     "examples",
+     "skills",
+     "test"
+    ]
+   },
+   "skillFiles": 1,
+   "skillSample": [
+    "skills/unslop/SKILL.md"
+   ],
+   "skillRoots": {
+    "skills": 1
+   },
+   "commandFiles": 0,
+   "agentFiles": 0,
+   "manifests": [
+    ".claude-plugin/plugin.json",
+    ".claude-plugin/marketplace.json"
+   ],
+   "envVars": []
+  },
+  {
+   "n": 100,
+   "url": "https://github.com/nidhinjs/prompt-master",
+   "checkedAt": "2026-12-23T15:33:55.384Z",
+   "status": "active",
+   "fullName": "nidhinjs/prompt-master",
+   "renamedFrom": null,
+   "fork": false,
+   "parent": null,
+   "githubDescription": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
+   "topics": [
+    "claude-ai",
+    "claude-skills",
+    "llm",
+    "prompt-engineering"
+   ],
+   "language": null,
+   "homepage": null,
+   "stars": 17382,
+   "pushedAt": "2026-12-11T06:36:37Z",
+   "sizeKB": 154,
+   "defaultBranch": "main",
+   "headSha": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+   "headDate": "2026-12-11T06:36:36Z",
+   "latestRelease": null,
+   "licenseDetected": "MIT",
+   "licenseFiles": [
+    "LICENSE"
+   ],
+   "tree": {
+    "files": 5,
+    "bytes": 81822,
+    "truncated": false,
+    "topLevel": [
+     "LICENSE",
+     "README.md",
+     "SKILL.md",
+     "references"
+    ]
+   },
+   "skillFiles": 1,
+   "skillSample": [
+    "SKILL.md"
+   ],
+   "skillRoots": {
+    ".": 1
+   },
+   "commandFiles": 0,
+   "agentFiles": 0,
+   "manifests": [],
+   "envVars": []
+  },
+  {
+   "n": 101,
+   "url": "https://github.com/Jeffallan/claude-skills",
+   "checkedAt": "2026-12-23T15:33:57.110Z",
+   "status": "active",
+   "fullName": "Jeffallan/claude-skills",
+   "renamedFrom": null,
+   "fork": false,
+   "parent": null,
+   "githubDescription": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+   "topics": [
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-marketplace",
+    "claude-skills"
+   ],
+   "language": "Python",
+   "homepage": "https://jeffallan.github.io/claude-skills/",
+   "stars": 12775,
+   "pushedAt": "2026-12-23T08:33:50Z",
+   "sizeKB": 20487,
+   "defaultBranch": "main",
+   "headSha": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+   "headDate": "2026-12-20T14:01:57Z",
+   "latestRelease": {
+    "tag": "v0.7.1",
+    "publishedAt": "2026-12-20T14:02:58Z"
+   },
+   "licenseDetected": "MIT",
+   "licenseFiles": [
+    "LICENSE"
+   ],
+   "tree": {
+    "files": 1132,
+    "bytes": 11596960,
+    "truncated": false,
+    "topLevel": [
+     ".claude-plugin",
+     ".claude",
+     ".copier-answers.yml",
+     ".editorconfig",
+     ".git-blame-ignore-revs",
+     ".gitattributes",
+     ".github",
+     ".gitignore",
+     ".gitleaks.toml",
+     ".handbook",
+     ".markdownlint-cli2.jsonc",
+     ".pre-commit-config.yaml",
+     ".prettierignore",
+     ".prettierrc",
+     "CHANGELOG.md",
+     "CLAUDE.md",
+     "CONTRIBUTING.md",
+     "LICENSE",
+     "MODELCLAUDE.md",
+     "Makefile",
+     "QUICKSTART.md",
+     "README.md",
+     "ROADMAP.md",
+     "SKILLS_GUIDE.md",
+     "assets",
+     "docs",
+     "evals",
+     "examples",
+     "plugin",
+     "pyproject.toml",
+     "pyrightconfig.json",
+     "research",
+     "ruff.toml",
+     "runtime",
+     "scripts",
+     "site",
+     "specs",
+     "uv.lock",
+     "version.json"
+    ]
+   },
+   "skillFiles": 71,
+   "skillSample": [
+    "plugin/skills/angular-architect/SKILL.md",
+    "plugin/skills/api-designer/SKILL.md",
+    "plugin/skills/architecture-designer/SKILL.md",
+    "plugin/skills/atlassian-mcp/SKILL.md",
+    "plugin/skills/chaos-engineer/SKILL.md",
+    "plugin/skills/cli-developer/SKILL.md",
+    "plugin/skills/cloud-architect/SKILL.md",
+    "plugin/skills/code-documenter/SKILL.md",
+    "plugin/skills/code-reviewer/SKILL.md",
+    "plugin/skills/cpp-pro/SKILL.md",
+    "plugin/skills/csharp-developer/SKILL.md",
+    "plugin/skills/database-optimizer/SKILL.md"
+   ],
+   "skillRoots": {
+    "plugin/skills": 71
+   },
+   "commandFiles": 13,
+   "agentFiles": 9,
+   "manifests": [
+    "pyproject.toml",
+    ".claude-plugin/marketplace.json"
+   ],
+   "envVars": []
+  },
+  {
+   "n": 102,
+   "url": "https://github.com/Berserk-hub150/skillhawk",
+   "checkedAt": "2026-12-23T15:33:59.905Z",
+   "status": "active",
+   "fullName": "Berserk-hub150/skillhawk",
+   "renamedFrom": null,
+   "fork": false,
+   "parent": null,
+   "githubDescription": "Catch dangerous AI agent skills before they catch you. Zero-dependency security scanner for Agent Skills, SKILL.md and MCP configs.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "mcp",
+    "open-source",
+    "security",
+    "static-analysis"
+   ],
+   "language": "JavaScript",
+   "homepage": null,
+   "stars": 123,
+   "pushedAt": "2026-12-22T23:53:00Z",
+   "sizeKB": 1673,
+   "defaultBranch": "main",
+   "headSha": "5161f4aacaad0cf24545a8a8d431a23077ffff28",
+   "headDate": "2026-12-22T23:52:58Z",
+   "latestRelease": {
+    "tag": "v0.2.1",
+    "publishedAt": "2026-08-16T13:13:20Z"
+   },
+   "licenseDetected": "MIT",
+   "licenseFiles": [
+    "LICENSE"
+   ],
+   "tree": {
+    "files": 106,
+    "bytes": 1717077,
+    "truncated": false,
+    "topLevel": [
+     ".github",
+     ".gitignore",
+     ".skillhawkignore",
+     "BENCHMARK.md",
+     "CONTRIBUTING.md",
+     "FOR-EDUCATORS.md",
+     "LICENSE",
+     "README.md",
+     "ROADMAP.md",
+     "SECURITY.md",
+     "action.yml",
+     "assets",
+     "benchmark",
+     "community",
+     "data",
+     "docs",
+     "examples",
+     "lab",
+     "package.json",
+     "publish.ps1",
+     "scripts",
+     "src",
+     "test",
+     "tools"
+    ]
+   },
+   "skillFiles": 13,
+   "skillSample": [
+    "examples/safe-skill/SKILL.md",
+    "examples/unsafe-skill/SKILL.md",
+    "lab/challenge-01/SKILL.md",
+    "lab/challenge-02/SKILL.md",
+    "lab/challenge-03/SKILL.md",
+    "lab/challenge-04/SKILL.md",
+    "lab/challenge-05/SKILL.md",
+    "lab/challenge-06/SKILL.md",
+    "lab/challenge-07/SKILL.md",
+    "lab/challenge-08/SKILL.md",
+    "lab/challenge-09/SKILL.md",
+    "lab/challenge-10/SKILL.md"
+   ],
+   "skillRoots": {
+    "lab": 10,
+    "examples": 2,
+    "lab/weekly": 1
+   },
+   "commandFiles": 0,
+   "agentFiles": 0,
+   "manifests": [
+    "package.json"
+   ],
+   "envVars": []
   }
  ]
 }

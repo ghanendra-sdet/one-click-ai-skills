@@ -26,7 +26,11 @@
         "public-apis",
         "free-for-dev",
         "free-programming-books",
-        "app-ideas"
+        "app-ideas",
+        "unslop",
+        "jeffallan-skills",
+        "prompt-master",
+        "skillhawk"
       ]
     },
     {
@@ -40,7 +44,9 @@
         "rea",
         "scrapling",
         "claude-seo",
-        "librecrawl"
+        "librecrawl",
+        "jeffallan-skills",
+        "skillhawk"
       ]
     },
     {
@@ -115,7 +121,8 @@
         "diagram-design",
         "front-end-checklist",
         "design-resources",
-        "awesome-web-design"
+        "awesome-web-design",
+        "unslop"
       ]
     },
     {
@@ -1136,6 +1143,119 @@
         "say it and my mac does it"
       ],
       "howto": "Not reviewed by us: it hears you, sees your screen and controls your computer, so read its code first. macOS 14+ on Apple silicon: download OpenSkydive-macOS.dmg from https://github.com/Anil-matcha/open-skydive/releases/latest",
+      "license": "MIT"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "repo": "heydamir/unslop",
+      "type": "skill",
+      "category": "design",
+      "tags": [
+        "design",
+        "frontend",
+        "ui"
+      ],
+      "triggers": [
+        "unslop",
+        "ai looking ui",
+        "vibecoded ui",
+        "make the page look designed",
+        "redesign page",
+        "generic ai design"
+      ],
+      "skillPaths": [
+        "skills/*"
+      ],
+      "license": "CC-BY-4.0"
+    },
+    {
+      "id": "prompt-master",
+      "name": "Prompt Master",
+      "repo": "nidhinjs/prompt-master",
+      "type": "skill",
+      "category": "ai",
+      "tags": [
+        "prompts",
+        "ai"
+      ],
+      "triggers": [
+        "write a prompt",
+        "improve prompt",
+        "prompt for gemini",
+        "prompt for codex",
+        "brief another ai agent",
+        "fix my prompt"
+      ],
+      "skillPaths": [
+        "."
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "jeffallan-skills",
+      "name": "Full-stack skills (chosen 10)",
+      "repo": "Jeffallan/claude-skills",
+      "type": "skill",
+      "category": "development",
+      "tags": [
+        "wordpress",
+        "testing",
+        "playwright",
+        "code-review",
+        "c++",
+        "python",
+        "sql"
+      ],
+      "triggers": [
+        "wordpress plugin",
+        "wordpress theme",
+        "playwright test",
+        "test plan",
+        "code review",
+        "secure code",
+        "c++ code",
+        "python code",
+        "javascript code",
+        "sql query",
+        "code documentation"
+      ],
+      "skillPaths": [
+        "plugin/skills/wordpress-pro",
+        "plugin/skills/playwright-expert",
+        "plugin/skills/test-master",
+        "plugin/skills/code-reviewer",
+        "plugin/skills/secure-code-guardian",
+        "plugin/skills/cpp-pro",
+        "plugin/skills/python-pro",
+        "plugin/skills/javascript-pro",
+        "plugin/skills/sql-pro",
+        "plugin/skills/code-documenter"
+      ],
+      "license": "MIT"
+    },
+    {
+      "id": "skillhawk",
+      "name": "SkillHawk",
+      "repo": "Berserk-hub150/skillhawk",
+      "type": "cli",
+      "category": "security",
+      "tags": [
+        "security",
+        "skills",
+        "mcp"
+      ],
+      "triggers": [
+        "scan a skill",
+        "is this skill safe",
+        "check skill before install",
+        "skill security",
+        "mcp config security"
+      ],
+      "install": {
+        "cmd": "npm install -g github:Berserk-hub150/skillhawk#5161f4aacaad0cf24545a8a8d431a23077ffff28",
+        "check": "skillhawk --version"
+      },
       "license": "MIT"
     }
   ]

@@ -1,0 +1,76 @@
+{
+  "id": "prompt-master",
+  "number": 100,
+  "name": "Prompt Master",
+  "url": "https://github.com/nidhinjs/prompt-master",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Writes one ready prompt for a named AI tool (LLM, coding agent, image or video AI) from a rough idea.",
+  "useCases": [
+    "Brief another AI agent",
+    "fix a prompt that gives bad results"
+  ],
+  "provides": {
+    "prompt-writing": {
+      "strength": 3,
+      "skills": [
+        "prompt-master"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx skills add nidhinjs/prompt-master"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "SKILL.md",
+      "references"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "nidhinjs/prompt-master",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "b9f82f6173b93bc6a2663c131262aa49150ca045",
+    "headDate": "2026-12-11T06:36:36Z",
+    "latestRelease": null,
+    "language": null,
+    "checkedAt": "2026-12-23T15:33:55.384Z"
+  },
+  "evidence": {
+    "files": 5,
+    "treeTruncated": false,
+    "skillFiles": 1,
+    "skillFolders": {
+      ".": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": []
+  },
+  "limitations": "Only when a prompt for a specific AI tool is asked for."
+}

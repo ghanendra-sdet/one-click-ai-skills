@@ -165,6 +165,7 @@ These repos are in the catalog too, but they aren't AI skills: they're apps, com
 | [Whisper](https://github.com/openai/whisper) | whisper, transcribe audio, speech to text | `pip install -U openai-whisper`, or `one-click-ai-skills install --only whisper --with-tools` |
 | [Edge-TTS](https://github.com/rany2/edge-tts) | edge-tts, text to speech, tts | `pipx install edge-tts`, or `one-click-ai-skills install --only edge-tts --with-tools` |
 | [ClipIt (Web-to-Markdown CLI)](https://github.com/vladiliescu/clipit) | clip webpage, url to markdown, scrape page to markdown | `uv tool install clipit`, or `one-click-ai-skills install --only clipit-cli --with-tools` |
+| [SkillHawk](https://github.com/Berserk-hub150/skillhawk) | scan a skill, is this skill safe, check skill before install | `npm install -g github:Berserk-hub150/skillhawk#5161f4aacaad0cf24545a8a8d431a23077ffff28`, or `one-click-ai-skills install --only skillhawk --with-tools` |
 
 ### Apps (self-hosted / desktop)
 

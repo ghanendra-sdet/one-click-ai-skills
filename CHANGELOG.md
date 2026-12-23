@@ -6,6 +6,13 @@ Every release has a git tag (`v0.3.1`, `v0.3.0`, …). To stay on a version you 
 npx github:ghanendra-sdet/one-click-ai-skills#v0.3.2 install --all
 ```
 
+## 0.3.4 (23 Dec 2026)
+- New: **unslop** (AI-looking pages to designed ones), **prompt-master** (prompts for other AI tools), **10 chosen skills from Jeffallan/claude-skills** (wordpress-pro, playwright-expert, test-master, code-reviewer, secure-code-guardian, cpp-pro, python-pro, javascript-pro, sql-pro, code-documenter) and **SkillHawk** (scans skills for unsafe instructions; installed from the reviewed commit, not from npm, where another package uses the name).
+- Each was read and scanned before adding; the only findings were safety rules that mention `.env`.
+- The router knows 5 more kinds of work: prompt writing, WordPress development, test planning, secure coding, skill security.
+- Fix: the 0.3.3 router links now live in `inventory/curation.json`, so rebuilding the records keeps them.
+- Tests read the number of sources from `inventory/sources.json` instead of a fixed 98.
+
 ## 0.3.3 (23 Dec 2026)
 - The task router knows six more kinds of work: site icons and share pictures, blocking bad bots, image compression, making text simple, writing lessons, GitHub profiles.
 - "Search Console", "crawled not indexed" and similar now go to the SEO skills (before: a scraper).

@@ -1,4 +1,4 @@
-# All 98 repositories
+# All 102 repositories
 
 _Generated from `registry/` by `npm run docs`. Do not edit by hand._
 
@@ -6,8 +6,8 @@ What each source is, what it needs and what is kept on your computer. "Checked" 
 
 | Type | Main type | Also counts as |
 |---|---|---|
-| skill | 41 | 26 |
-| tool | 19 | 23 |
+| skill | 44 | 26 |
+| tool | 20 | 23 |
 | agent | 11 | 15 |
 | mcp | 4 | 16 |
 | api | 1 | 13 |
@@ -78,7 +78,7 @@ A library of thousands of installable SKILL.md files covering coding, cloud, wri
 
 - **Use it for:** Find a skill for a niche task; browse skills by topic
 - **Type:** skill (also knowledge, plugin)
-- **Capabilities:** skill-discovery
+- **Capabilities:** skill-discovery, site-icons, github-profile, course-writing, readability
 - **Get it:** `npx skills add sickn33/agentic-awesome-skills`
 - **Needs:** node
 - **Price:** Free
@@ -778,7 +778,7 @@ Rewrites AI-sounding English so it reads as if the author wrote it, without chan
 
 - **Use it for:** Polish a draft; remove filler and AI phrasing
 - **Type:** skill
-- **Capabilities:** humanize-text
+- **Capabilities:** humanize-text, readability
 - **Get it:** `npx skills add blader/humanizer`
 - **Needs:** nothing
 - **Price:** Free
@@ -832,7 +832,7 @@ https://github.com/addyosmani/agent-skills
 
 - **Use it for:** Spec-driven development; performance work; release checklist; security hardening
 - **Type:** skill (also plugin)
-- **Capabilities:** code-review, debugging, unit-testing, performance-testing, security-audit, api-design, technical-writing, project-planning, requirements, ci-cd, frontend-build, accessibility, git-workflow, refactoring, observability, browser-debugging
+- **Capabilities:** code-review, debugging, unit-testing, performance-testing, security-audit, api-design, technical-writing, project-planning, requirements, ci-cd, frontend-build, accessibility, git-workflow, refactoring, observability, browser-debugging, bot-protection
 - **Get it:** `npx skills add addyosmani/agent-skills`
 - **Needs:** node
 - **Price:** Free
@@ -1065,7 +1065,7 @@ https://github.com/coreyhaines31/marketingskills
 
 - **Use it for:** Improve a landing page's conversion; plan a launch; write an email sequence
 - **Type:** skill (also plugin)
-- **Capabilities:** marketing-strategy, copywriting, conversion, seo-audit, sales-outreach, social-media, email-marketing, competitor-research, pricing-strategy, ads
+- **Capabilities:** marketing-strategy, copywriting, conversion, seo-audit, sales-outreach, social-media, email-marketing, competitor-research, pricing-strategy, ads, readability
 - **Get it:** `npx skills add coreyhaines31/marketingskills`
 - **Needs:** nothing
 - **Price:** Free
@@ -1082,7 +1082,7 @@ Full SEO audit suite: technical checks, content quality, schema, images, sitemap
 
 - **Use it for:** Audit a website; fix schema markup; check Core Web Vitals; prepare for AI Overviews
 - **Type:** skill (also agent, plugin)
-- **Capabilities:** seo-audit, ai-visibility, keyword-research, content-quality, structured-data
+- **Capabilities:** seo-audit, ai-visibility, keyword-research, content-quality, structured-data, image-optimization, site-icons
 - **Get it:** `/plugin marketplace add AgriciDaniel/claude-seo`
 - **Needs:** python, node, DATAFORSEO_API_KEY (DataForSEO, optional)
 - **Price:** Free, paid extras
@@ -1767,3 +1767,75 @@ Node server and dashboard that runs a team of AI agents like a company: goals, o
 - **Local copy:** Definition, licence and documentation kept locally. MIT allows copying with the licence text kept
 - **Upstream:** active, commit `d075182`, release v2026.1214.0. Checked 2026-12-21
 - **Limits:** Needs Node 24.11+ and agent subscriptions or keys. The cloud version is a waitlist.
+
+## 99. Unslop
+
+https://github.com/heydamir/unslop
+
+Turns AI-looking pages into a designed interface: spacing, colour, type, copy, layout and motion, in that order.
+
+- **Use it for:** Redesign a page that looks AI-generated; polish a landing page
+- **Type:** skill
+- **Capabilities:** ui-design
+- **Get it:** `claude plugin install unslop --marketplace heydamir/unslop`
+- **Needs:** nothing
+- **Price:** Free
+- **Licence:** CC-BY-4.0
+- **Agents:** any agent that reads SKILL.md; Claude Code plugin
+- **Local copy:** Skills and instructions kept locally. CC-BY-4.0 allows copying with the licence text kept
+- **Upstream:** active, commit `7b01aa9`, no releases. Checked 2026-12-23
+- **Limits:** Snapshots and story videos need Playwright with Chromium.
+
+## 100. Prompt Master
+
+https://github.com/nidhinjs/prompt-master
+
+Writes one ready prompt for a named AI tool (LLM, coding agent, image or video AI) from a rough idea.
+
+- **Use it for:** Brief another AI agent; fix a prompt that gives bad results
+- **Type:** skill
+- **Capabilities:** prompt-writing
+- **Get it:** `npx skills add nidhinjs/prompt-master`
+- **Needs:** nothing
+- **Price:** Free
+- **Licence:** MIT
+- **Agents:** any agent that reads SKILL.md
+- **Local copy:** Skills and instructions kept locally. MIT allows copying with the licence text kept
+- **Upstream:** active, commit `b9f82f6`, no releases. Checked 2026-12-23
+- **Limits:** Only when a prompt for a specific AI tool is asked for.
+
+## 101. Full-stack developer skills
+
+https://github.com/Jeffallan/claude-skills
+
+Expert skills per language and framework: WordPress, Playwright, test plans, code review, secure code, C++, Python, JavaScript, SQL, documentation.
+
+- **Use it for:** WordPress theme or plugin work; write Playwright tests; review code
+- **Type:** skill
+- **Capabilities:** wordpress-development, e2e-testing, test-planning, code-review, secure-coding
+- **Get it:** `npx github:ghanendra-sdet/one-click-ai-skills install --only jeffallan-skills`
+- **Needs:** nothing
+- **Price:** Free
+- **Licence:** MIT
+- **Agents:** any agent that reads SKILL.md; Claude Code plugin
+- **Local copy:** Skills and instructions kept locally. MIT allows copying with the licence text kept
+- **Upstream:** active, commit `2a77592`, release v0.7.1. Checked 2026-12-23
+- **Limits:** Only 10 of its 71 skills are installed by One Click.
+
+## 102. SkillHawk
+
+https://github.com/Berserk-hub150/skillhawk
+
+Scans agent skills, MCP configs and agent instructions for unsafe commands, secret access and hidden instructions before install.
+
+- **Use it for:** Check a skill before installing it; scan all installed skills
+- **Type:** tool
+- **Capabilities:** skill-security
+- **Get it:** `npm install -g github:Berserk-hub150/skillhawk#5161f4aacaad0cf24545a8a8d431a23077ffff28`
+- **Needs:** node
+- **Price:** Free
+- **Licence:** MIT
+- **Agents:** any agent that reads SKILL.md
+- **Local copy:** Source kept locally. MIT allows copying with the licence text kept
+- **Upstream:** active, commit `5161f4a`, release v0.2.1. Checked 2026-12-23
+- **Limits:** Pattern based: flags safety rules that mention .env as findings; read each hit.

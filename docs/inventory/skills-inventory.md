@@ -9,7 +9,7 @@ Sources that contain SKILL.md files. The count is the number of SKILL.md files u
 | [Explainer Video](https://github.com/doorlessai/explainer-video) | 1 | video-creation |
 | [Graphify](https://github.com/Graphify-Labs/graphify) | 1 | code-graph, architecture-analysis, context-saving |
 | [ECC](https://github.com/affaan-m/ecc) | 1143 | code-review, security-audit, unit-testing, agent-orchestration, skill-discovery |
-| [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) | 10606+ | skill-discovery |
+| [Agentic Awesome Skills](https://github.com/sickn33/agentic-awesome-skills) | 10606+ | skill-discovery, site-icons, github-profile, course-writing, readability |
 | [Decepticon](https://github.com/BitterSecurity/Decepticon) | 332 | penetration-testing |
 | [OpenAI Codex Plugins](https://github.com/openai/plugins) | 566 | skill-discovery, skill-authoring, agent-integrations |
 | [Claude Code Best Practice](https://github.com/shanraisshan/claude-code-best-practice) | 9 | skill-authoring, agent-harness |
@@ -36,18 +36,18 @@ Sources that contain SKILL.md files. The count is the number of SKILL.md files u
 | [Impeccable](https://github.com/pbakaus/impeccable) | 26 | ui-design, design-review, frontend-build |
 | [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 13 | ui-design, design-system, brand, presentation |
 | [Diagram Design](https://github.com/cathrynlavery/diagram-design) | 1 | diagram-design |
-| [Humanizer](https://github.com/blader/humanizer) | 2 | humanize-text |
+| [Humanizer](https://github.com/blader/humanizer) | 2 | humanize-text, readability |
 | [Onyx](https://github.com/onyx-dot-app/onyx) | 17 | enterprise-search |
 | [Career-Ops](https://github.com/career-ops-hq/career-ops) | 11 | job-search |
-| [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills) | 26 | code-review, debugging, unit-testing, performance-testing, security-audit, api-design, technical-writing, project-planning, requirements, ci-cd, frontend-build, accessibility, git-workflow, refactoring, observability, browser-debugging |
+| [Addy Osmani Agent Skills](https://github.com/addyosmani/agent-skills) | 26 | code-review, debugging, unit-testing, performance-testing, security-audit, api-design, technical-writing, project-planning, requirements, ci-cd, frontend-build, accessibility, git-workflow, refactoring, observability, browser-debugging, bot-protection |
 | [Context7](https://github.com/upstash/context7) | 10 | library-docs |
 | [Strix](https://github.com/usestrix/strix) | 9 | penetration-testing, security-audit |
 | [Anthropic Skills](https://github.com/anthropics/skills) | 20 | document-files, skill-authoring, mcp-building, frontend-build, ui-design, e2e-testing, presentation, technical-writing, brand |
 | [TensorFlow](https://github.com/tensorflow/tensorflow) | 5 | machine-learning |
 | [prompts.chat](https://github.com/f/prompts.chat) | 4 | prompt-library |
 | [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 19 | llm-app-development, architecture-analysis, agent-orchestration |
-| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 53 | marketing-strategy, copywriting, conversion, seo-audit, sales-outreach, social-media, email-marketing, competitor-research, pricing-strategy, ads |
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 38 | seo-audit, ai-visibility, keyword-research, content-quality, structured-data |
+| [Marketing Skills](https://github.com/coreyhaines31/marketingskills) | 53 | marketing-strategy, copywriting, conversion, seo-audit, sales-outreach, social-media, email-marketing, competitor-research, pricing-strategy, ads, readability |
+| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | 38 | seo-audit, ai-visibility, keyword-research, content-quality, structured-data, image-optimization, site-icons |
 | [Ryze Open SEO Skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | 8 | seo-audit, ai-visibility, keyword-research |
 | [Aaron Marketing Skills](https://github.com/aaron-he-zhu/aaron-marketing-skills) | 120 | marketing-strategy, keyword-research, ads, social-media, email-marketing |
 | [Illyism SEO Skills](https://github.com/Illyism/seo-skills) | 32 | seo-audit, keyword-research, link-building, content-quality, blog-writing |
@@ -75,3 +75,7 @@ Sources that contain SKILL.md files. The count is the number of SKILL.md files u
 | [PM Skills](https://github.com/phuryn/pm-skills) | 72 | product-management, project-management, requirements, ux-research, pricing-strategy |
 | [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 177 | scientific-research, data-analysis, machine-learning, literature-review |
 | [Paperclip](https://github.com/paperclipai/paperclip) | 90 | agent-orchestration |
+| [Unslop](https://github.com/heydamir/unslop) | 1 | ui-design |
+| [Prompt Master](https://github.com/nidhinjs/prompt-master) | 1 | prompt-writing |
+| [Full-stack developer skills](https://github.com/Jeffallan/claude-skills) | 71 | wordpress-development, e2e-testing, test-planning, code-review, secure-coding |
+| [SkillHawk](https://github.com/Berserk-hub150/skillhawk) | 13 | skill-security |

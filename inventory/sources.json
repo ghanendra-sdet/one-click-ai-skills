@@ -1,6 +1,6 @@
 {
   "description": "Authoritative original inventory. URLs exactly as supplied by the owner. The order is the source number.",
-  "expectedCount": 98,
+  "expectedCount": 102,
   "sources": [
     "https://github.com/doorlessai/explainer-video",
     "https://github.com/Graphify-Labs/graphify",
@@ -99,6 +99,10 @@
     "https://github.com/w95/awesome-claude-corporate-skills",
     "https://github.com/phuryn/pm-skills",
     "https://github.com/K-Dense-AI/scientific-agent-skills",
-    "https://github.com/paperclipai/paperclip"
+    "https://github.com/paperclipai/paperclip",
+    "https://github.com/heydamir/unslop",
+    "https://github.com/nidhinjs/prompt-master",
+    "https://github.com/Jeffallan/claude-skills",
+    "https://github.com/Berserk-hub150/skillhawk"
   ]
 }

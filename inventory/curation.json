@@ -182,6 +182,30 @@
    "provides": {
     "skill-discovery": {
      "strength": 3
+    },
+    "site-icons": {
+     "strength": 3,
+     "skills": [
+      "favicon"
+     ]
+    },
+    "github-profile": {
+     "strength": 3,
+     "skills": [
+      "github-presence"
+     ]
+    },
+    "course-writing": {
+     "strength": 2,
+     "skills": [
+      "lesson-generator"
+     ]
+    },
+    "readability": {
+     "strength": 2,
+     "skills": [
+      "readability-enhancer"
+     ]
     }
    },
    "preservation": {
@@ -2010,6 +2034,9 @@
    "provides": {
     "humanize-text": {
      "strength": 3
+    },
+    "readability": {
+     "strength": 3
     }
    },
    "preservation": {
@@ -2235,6 +2262,12 @@
      "strength": 1,
      "skills": [
       "browser-testing-with-devtools"
+     ]
+    },
+    "bot-protection": {
+     "strength": 2,
+     "skills": [
+      "security-and-hardening"
      ]
     }
    },
@@ -2859,6 +2892,12 @@
       "ads",
       "ad-creative"
      ]
+    },
+    "readability": {
+     "strength": 2,
+     "skills": [
+      "copy-editing"
+     ]
     }
    },
    "preservation": {
@@ -2906,7 +2945,8 @@
      "skills": [
       "seo-audit",
       "seo-technical",
-      "seo"
+      "seo",
+      "seo-google"
      ]
     },
     "ai-visibility": {
@@ -2931,6 +2971,18 @@
      "strength": 3,
      "skills": [
       "seo-schema"
+     ]
+    },
+    "image-optimization": {
+     "strength": 2,
+     "skills": [
+      "seo-images"
+     ]
+    },
+    "site-icons": {
+     "strength": 2,
+     "skills": [
+      "seo-images"
      ]
     }
    },
@@ -4624,6 +4676,182 @@
     ]
    },
    "limitations": "Needs Node 24.11+ and agent subscriptions or keys. The cloud version is a waitlist."
+  },
+  "99": {
+   "id": "unslop",
+   "name": "Unslop",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Turns AI-looking pages into a designed interface: spacing, colour, type, copy, layout and motion, in that order.",
+   "useCases": [
+    "Redesign a page that looks AI-generated",
+    "polish a landing page"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "claude plugin install unslop --marketplace heydamir/unslop"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "ui-design": {
+     "strength": 2,
+     "skills": [
+      "unslop"
+     ]
+    }
+   },
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "basis": "ok"
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "skills"
+    ]
+   },
+   "limitations": "Snapshots and story videos need Playwright with Chromium."
+  },
+  "100": {
+   "id": "prompt-master",
+   "name": "Prompt Master",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Writes one ready prompt for a named AI tool (LLM, coding agent, image or video AI) from a rough idea.",
+   "useCases": [
+    "Brief another AI agent",
+    "fix a prompt that gives bad results"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx skills add nidhinjs/prompt-master"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "prompt-writing": {
+     "strength": 3,
+     "skills": [
+      "prompt-master"
+     ]
+    }
+   },
+   "license": {
+    "spdx": "MIT",
+    "basis": "ok"
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "SKILL.md",
+     "references"
+    ]
+   },
+   "limitations": "Only when a prompt for a specific AI tool is asked for."
+  },
+  "101": {
+   "id": "jeffallan-skills",
+   "name": "Full-stack developer skills",
+   "primary": "skill",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Expert skills per language and framework: WordPress, Playwright, test plans, code review, secure code, C++, Python, JavaScript, SQL, documentation.",
+   "useCases": [
+    "WordPress theme or plugin work",
+    "write Playwright tests",
+    "review code"
+   ],
+   "install": {
+    "kind": "skill",
+    "command": "npx github:ghanendra-sdet/one-click-ai-skills install --only jeffallan-skills"
+   },
+   "runtimes": [],
+   "apis": [],
+   "provides": {
+    "wordpress-development": {
+     "strength": 3,
+     "skills": [
+      "wordpress-pro"
+     ]
+    },
+    "e2e-testing": {
+     "strength": 3,
+     "skills": [
+      "playwright-expert"
+     ]
+    },
+    "test-planning": {
+     "strength": 2,
+     "skills": [
+      "test-master"
+     ]
+    },
+    "code-review": {
+     "strength": 2,
+     "skills": [
+      "code-reviewer"
+     ]
+    },
+    "secure-coding": {
+     "strength": 2,
+     "skills": [
+      "secure-code-guardian"
+     ]
+    }
+   },
+   "license": {
+    "spdx": "MIT",
+    "basis": "ok"
+   },
+   "preservation": {
+    "mode": "skills",
+    "include": [
+     "plugin/skills"
+    ]
+   },
+   "limitations": "Only 10 of its 71 skills are installed by One Click."
+  },
+  "102": {
+   "id": "skillhawk",
+   "name": "SkillHawk",
+   "primary": "tool",
+   "secondary": [],
+   "pricing": "free",
+   "purpose": "Scans agent skills, MCP configs and agent instructions for unsafe commands, secret access and hidden instructions before install.",
+   "useCases": [
+    "Check a skill before installing it",
+    "scan all installed skills"
+   ],
+   "install": {
+    "kind": "tool",
+    "command": "npm install -g github:Berserk-hub150/skillhawk#5161f4aacaad0cf24545a8a8d431a23077ffff28"
+   },
+   "runtimes": [
+    "node"
+   ],
+   "apis": [],
+   "provides": {
+    "skill-security": {
+     "strength": 3
+    }
+   },
+   "license": {
+    "spdx": "MIT",
+    "basis": "ok"
+   },
+   "preservation": {
+    "mode": "source",
+    "include": [
+     "src",
+     "README.md",
+     "LICENSE",
+     "package.json"
+    ]
+   },
+   "limitations": "Pattern based: flags safety rules that mention .env as findings; read each hit."
   }
  }
 }

@@ -2096,6 +2096,76 @@
     "topics for repo"
    ],
    "verify": "Profile has bio, link and short README; pinned repos have clear READMEs"
+  },
+  {
+   "id": "prompt-writing",
+   "category": "ai",
+   "description": "Write or fix a prompt for another AI tool or agent",
+   "terms": [
+    "write a prompt",
+    "improve prompt",
+    "prompt for gemini",
+    "prompt for codex",
+    "brief another agent",
+    "prompt engineering"
+   ],
+   "verify": "One prompt, names the target tool, has the goal, limits and output format"
+  },
+  {
+   "id": "wordpress-development",
+   "category": "web",
+   "description": "Build or change WordPress themes, plugins and blocks",
+   "terms": [
+    "wordpress",
+    "wordpress plugin",
+    "wordpress theme",
+    "gutenberg block",
+    "wp hooks",
+    "woocommerce"
+   ],
+   "verify": "Escaped output, nonces, capability checks; staging first"
+  },
+  {
+   "id": "test-planning",
+   "category": "testing",
+   "description": "Test plans, strategies and defect reports",
+   "terms": [
+    "test plan",
+    "test strategy",
+    "test cases",
+    "defect report",
+    "regression suite"
+   ],
+   "verify": "Each risk has a test; each test has an expected result"
+  },
+  {
+   "id": "secure-coding",
+   "category": "security",
+   "description": "Write secure code: input checks, auth, OWASP Top 10",
+   "terms": [
+    "secure code",
+    "owasp",
+    "input validation",
+    "sql injection",
+    "xss",
+    "csrf",
+    "password hashing"
+   ],
+   "verify": "Each input is validated and each output escaped"
+  },
+  {
+   "id": "skill-security",
+   "category": "security",
+   "description": "Check AI agent skills and MCP configs for unsafe instructions before installing",
+   "terms": [
+    "is this skill safe",
+    "scan skill",
+    "check skill before install",
+    "skill security",
+    "mcp security",
+    "malicious skill"
+   ],
+   "verify": "Every high finding read by hand and marked real or false alarm"
   }
  ]
 }

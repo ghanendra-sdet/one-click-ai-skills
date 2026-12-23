@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+const EXPECTED = JSON.parse(fs.readFileSync(new URL('../inventory/sources.json', import.meta.url), 'utf8')).expectedCount;
 import { pathToFileURL } from 'node:url';
 import { sandbox, cli, gitRepo, write, MIT } from './helpers.mjs';
 const home = sandbox({ agents: ['.claude', '.codex'] });
@@ -29,7 +30,7 @@ test('without a terminal nothing is updated or installed silently', () => { repo
 test('piped installers are shown, never run', () => assert.match(ok(cli(['tools', 'install', 'hermes-agent', '--yes'])), /Run this yourself/));
 test('the copy kept in the home folder works from any folder', () => { const r = cli(['version']); const app = path.join(home, '.one-click-ai-skills/app'); for (const f of ['lib', 'registry', 'inventory', 'package.json']) assert.ok(fs.existsSync(path.join(app, f)), f); assert.match(r.stdout, /^\d+\.\d+\.\d+/); });
 test('main commands answer, also as JSON', () => {
-  assert.match(ok(cli(['inventory', 'validate'])), /98 records/); assert.equal(JSON.parse(ok(cli(['inventory', 'export']))).length, 98); assert.equal(JSON.parse(ok(cli(['sources', 'list', '--json']))).length, 98);
+  assert.match(ok(cli(['inventory', 'validate'])), new RegExp(`${EXPECTED} records`)); assert.equal(JSON.parse(ok(cli(['inventory', 'export']))).length, EXPECTED); assert.equal(JSON.parse(ok(cli(['sources', 'list', '--json']))).length, EXPECTED);
   const r = JSON.parse(ok(cli(['route', '--json', 'convert a pdf to markdown']))); assert.equal(r.plan[0].source, 'markitdown'); assert.ok(Array.isArray(r.oneClickList));
   assert.ok(JSON.parse(ok(cli(['route', '--json', 'extract audio with ffmpeg']))).oneClickList.some((e) => e.id === 'ffmpeg'));
   for (const c of [['search', 'seo'], ['capabilities'], ['tools', 'list'], ['agents', 'list'], ['mcp', 'list'], ['doctor'], ['status'], ['extras'], ['help']]) ok(cli(c));

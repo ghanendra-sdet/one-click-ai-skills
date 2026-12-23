@@ -1,0 +1,84 @@
+{
+  "id": "skillhawk",
+  "number": 102,
+  "name": "SkillHawk",
+  "url": "https://github.com/Berserk-hub150/skillhawk",
+  "primary": "tool",
+  "secondary": [],
+  "purpose": "Scans agent skills, MCP configs and agent instructions for unsafe commands, secret access and hidden instructions before install.",
+  "useCases": [
+    "Check a skill before installing it",
+    "scan all installed skills"
+  ],
+  "provides": {
+    "skill-security": {
+      "strength": 3
+    }
+  },
+  "install": {
+    "kind": "tool",
+    "command": "npm install -g github:Berserk-hub150/skillhawk#5161f4aacaad0cf24545a8a8d431a23077ffff28"
+  },
+  "runtimes": [
+    "node"
+  ],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "B",
+    "mode": "source",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "src",
+      "README.md",
+      "LICENSE",
+      "package.json"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": false,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Berserk-hub150/skillhawk",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "5161f4aacaad0cf24545a8a8d431a23077ffff28",
+    "headDate": "2026-12-22T23:52:58Z",
+    "latestRelease": {
+      "tag": "v0.2.1",
+      "publishedAt": "2026-08-16T13:13:20Z"
+    },
+    "language": "JavaScript",
+    "checkedAt": "2026-12-23T15:33:59.905Z"
+  },
+  "evidence": {
+    "files": 106,
+    "treeTruncated": false,
+    "skillFiles": 13,
+    "skillFolders": {
+      "lab": 10,
+      "examples": 2,
+      "lab/weekly": 1
+    },
+    "commandFiles": 0,
+    "agentFiles": 0,
+    "manifests": [
+      "package.json"
+    ]
+  },
+  "limitations": "Pattern based: flags safety rules that mention .env as findings; read each hit."
+}

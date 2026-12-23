@@ -16,13 +16,13 @@ Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
 
 | Role | ID | For | Entries |
 |---|---|---|---|
-| Developer | `developer` | Write, review, simplify and secure code; build AI apps. | ponytail, rea, awesome-llm-apps, security-audit, front-end-checklist, hallmark, ui-ux-pro-max, diagram-design, onyx, build-your-own-x, public-apis, free-for-dev, free-programming-books, app-ideas |
-| Tester / QA | `tester` | Find bugs, audit security and accessibility, check sites and apps. | front-end-checklist, security-audit, ponytail, rea, scrapling, claude-seo, librecrawl |
+| Developer | `developer` | Write, review, simplify and secure code; build AI apps. | ponytail, rea, awesome-llm-apps, security-audit, front-end-checklist, hallmark, ui-ux-pro-max, diagram-design, onyx, build-your-own-x, public-apis, free-for-dev, free-programming-books, app-ideas, unslop, jeffallan-skills, prompt-master, skillhawk |
+| Tester / QA | `tester` | Find bugs, audit security and accessibility, check sites and apps. | front-end-checklist, security-audit, ponytail, rea, scrapling, claude-seo, librecrawl, jeffallan-skills, skillhawk |
 | Blogger / Writer | `blogger` | Research, write and polish posts that rank and read like a human. | humanizer, last30days, claude-seo, open-seo, marketingskills, diagram-design, linkedin-agent-skill, blog-template, edge-tts |
 | SEO / Digital Marketing | `seo` | SEO audits, keywords, backlinks, local SEO, AI search visibility. | claude-seo, open-seo, marketingskills, google-maps-scraper, last30days, scrapling, librecrawl, rankme-fast, awesome-seo-tools |
 | Marketing / Growth | `marketing` | Copy, ads, emails, launches, pricing, social and growth. | marketingskills, linkedin-agent-skill, youtube-agent-skill, humanizer, last30days, google-maps-scraper |
 | Video Creator / YouTuber | `video` | Scripts, storyboards, animated and programmatic video, voice and subtitles. | hyperframes, stickman-video-director, youtube-agent-skill, humanizer, ffmpeg, whisper, edge-tts, cap, freevideo, vibevoice |
-| Designer | `designer` | UI/UX, design systems, polished pages, diagrams. | ui-ux-pro-max, hallmark, diagram-design, front-end-checklist, design-resources, awesome-web-design |
+| Designer | `designer` | UI/UX, design systems, polished pages, diagrams. | ui-ux-pro-max, hallmark, diagram-design, front-end-checklist, design-resources, awesome-web-design, unslop |
 | Job Seeker / Career | `career` | Find jobs, tailor resumes, prepare interviews, improve LinkedIn. | ai-job-search, linkedin-agent-skill, humanizer |
 | Researcher / Data | `research` | Trends, scraping, leads and data from the web. | last30days, scrapling, google-maps-scraper, awesome-llm-apps, clipit-cli, prism-download-manager |
 | Desktop AI Helpers | `desktop` | Voice and screen assistants for your computer (apps: shown, never installed for you; not reviewed by us). | jarvis, opensky, open-skydive, roamies, clipit-linux |
@@ -48,6 +48,7 @@ Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
 | `blog-template` | [Openblog Template](https://github.com/danielcgilibert/blog-template) | app | template, blog, astro | blog template, astro blog, seo blog |
 | `design-resources` | [Design Resources for Developers](https://github.com/bradtraversy/design-resources-for-developers) | reference | design, reference | free icons, stock photos, css frameworks, ui kits, free fonts |
 | `awesome-web-design` | [Awesome Web Design](https://github.com/nicolesaidy/awesome-web-design) | reference | design, reference | web design inspiration, typography guide, prototyping tools |
+| `unslop` | [Unslop](https://github.com/heydamir/unslop) | skill | design, frontend, ui | unslop, ai looking ui, vibecoded ui, make the page look designed, redesign page, generic ai design |
 
 ## coding
 
@@ -122,3 +123,21 @@ Install only what fits: `one-click-ai-skills install --role <id>[,<id>]`.
 | `opensky` | [Opensky](https://github.com/saadkamal/opensky) | app | voice, computer-use, desktop, offline | control my computer by voice, skydive alternative, desktop ai agent, offline voice control |
 | `roamies` | [Roamies](https://github.com/KenKaiii/Roamies) | app | desktop, companion, reminders | desktop pet, ai sidekick on screen, desktop companion, remind me on screen |
 | `open-skydive` | [Open Skydive](https://github.com/Anil-matcha/open-skydive) | app | voice, computer-use, macos | open skydive, voice screen agent, say it and my mac does it |
+
+## ai
+
+| ID | Repo | Type | Tags | Triggers |
+|---|---|---|---|---|
+| `prompt-master` | [Prompt Master](https://github.com/nidhinjs/prompt-master) | skill | prompts, ai | write a prompt, improve prompt, prompt for gemini, prompt for codex, brief another ai agent, fix my prompt |
+
+## development
+
+| ID | Repo | Type | Tags | Triggers |
+|---|---|---|---|---|
+| `jeffallan-skills` | [Full-stack skills (chosen 10)](https://github.com/Jeffallan/claude-skills) | skill | wordpress, testing, playwright, code-review, c++, python, sql | wordpress plugin, wordpress theme, playwright test, test plan, code review, secure code, c++ code, python code, javascript code, sql query, code documentation |
+
+## security
+
+| ID | Repo | Type | Tags | Triggers |
+|---|---|---|---|---|
+| `skillhawk` | [SkillHawk](https://github.com/Berserk-hub150/skillhawk) | cli | security, skills, mcp | scan a skill, is this skill safe, check skill before install, skill security, mcp config security |

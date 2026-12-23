@@ -42,3 +42,10 @@ test('site work goes to the right capability (23 Dec 2026: these were routed to 
   assert.ok(cap('write a C programming lesson for beginners').includes('course-writing'));
   assert.ok(cap('GitHub profile README and pinned repos').includes('github-profile'));
 });
+test('new sources of 0.3.4 are routed (unslop, prompt-master, Jeffallan skills, skillhawk)', () => {
+  const src = (t) => go(t).plan.map((p) => p.source);
+  assert.ok(src('is this skill safe to install').includes('skillhawk'));
+  assert.ok(src('write a prompt for gemini to fix my lessons').includes('prompt-master'));
+  assert.ok(src('build a wordpress plugin').includes('jeffallan-skills'));
+  assert.ok(src('write a test plan with test cases').length > 0);
+});

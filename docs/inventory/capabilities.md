@@ -11,7 +11,7 @@ What you can ask for, and which sources provide it. A higher number means a bett
 | diagram-design | Draw architecture, sequence, flow, process or entity diagrams | diagram-design (3) |
 | system-design | Design a large or distributed system: scaling, storage, caching, queues, consistency, trade-offs | system-design-primer (3), claude-skills-alirezarezvani (1) |
 | api-design | Design clear, stable REST or GraphQL interfaces and contracts | addy-agent-skills (3) |
-| code-review | Review changed or existing code for defects, risk and quality | compound-engineering (3), addy-agent-skills (3), mattpocock-skills (2), superpowers (2), ponytail (2), ecc (1), claude-plugins-official (1) |
+| code-review | Review changed or existing code for defects, risk and quality | compound-engineering (3), addy-agent-skills (3), mattpocock-skills (2), superpowers (2), ponytail (2), jeffallan-skills (2), ecc (1), claude-plugins-official (1) |
 | debugging | Find the root cause of an error, crash or wrong result and fix it | superpowers (3), mattpocock-skills (2), compound-engineering (2), addy-agent-skills (2) |
 | refactoring | Improve the structure of code without changing its behaviour | mattpocock-skills (2), ponytail (2), addy-agent-skills (2), compound-engineering (1) |
 | unit-testing | Write unit tests and practise test-driven development | superpowers (3), mattpocock-skills (2), addy-agent-skills (2), qa-skills (2), ecc (1) |
@@ -24,7 +24,7 @@ What you can ask for, and which sources provide it. A higher number means a bett
 | project-planning | Break work into an ordered implementation plan | superpowers (3), compound-engineering (2), addy-agent-skills (2), mattpocock-skills (1) |
 | session-handoff | Hand unfinished work to another session or agent | mattpocock-skills (2) |
 | test-strategy | Plan what to test, at which level and why | qa-skills (3), qaskills (1) |
-| e2e-testing | Automate end-to-end user journeys in a web application | qa-skills (3), playwright-skill (2), qaskills (2), playwright-mcp (2), agent-qa (2), bug0-ai (2), anthropic-skills (1), qa-agent-jimmytoan (1) |
+| e2e-testing | Automate end-to-end user journeys in a web application | qa-skills (3), jeffallan-skills (3), playwright-skill (2), qaskills (2), playwright-mcp (2), agent-qa (2), bug0-ai (2), anthropic-skills (1), qa-agent-jimmytoan (1) |
 | exploratory-testing | Explore an application without a script to find unexpected problems | qa-skills (3), agent-qa (2), mobile-agent-testers (2), qa-agent-jimmytoan (1) |
 | visual-testing | Compare screenshots to detect visual changes | qa-skills (3) |
 | api-testing | Test HTTP, REST or GraphQL endpoints and contracts | qa-skills (3), keploy (3), qaskills (2) |
@@ -59,7 +59,7 @@ What you can ask for, and which sources provide it. A higher number means a bett
 | content-quality | Check content for quality, trust and originality | claude-seo (2), claude-blog (2), illyism-seo-skills (1) |
 | content-operations | Run content production, approval and publishing for one or more sites | geoflow (3), alwrity (2) |
 | video-creation | Create explainer, animated or promotional videos | explainer-video (3) |
-| ui-design | Design attractive, usable interfaces and pages | hallmark (3), impeccable (3), ui-ux-pro-max (3), awesome-design-md (2), stitch-skills (2), anthropic-skills (2), taste-skill (2), oil-ui (2), magic-mcp (1) |
+| ui-design | Design attractive, usable interfaces and pages | hallmark (3), impeccable (3), ui-ux-pro-max (3), awesome-design-md (2), stitch-skills (2), anthropic-skills (2), taste-skill (2), oil-ui (2), unslop (2), magic-mcp (1) |
 | design-review | Critique an interface against usability and craft rules | impeccable (3), awesome-ux-skills (2), oil-ui (1) |
 | design-system | Create colours, typography, tokens and component rules | ui-ux-pro-max (3), awesome-design-md (2), stitch-skills (2), oil-ui (1) |
 | brand | Define or apply brand identity | ui-ux-pro-max (2), anthropic-skills (1) |
@@ -105,3 +105,14 @@ What you can ask for, and which sources provide it. A higher number means a bett
 | skill-discovery | Find an existing agent skill | agentic-awesome-skills (3), voltagent-claude-code-skills (3), openai-plugins (2), awesome-claude-skills-composio (2), awesome-agent-skills (2), ecc (1), claude-plugins-official (1), qaskills (1) |
 | skill-authoring | Write or improve agent skills and plugins | anthropic-skills (3), claude-code-best-practice (2), superpowers (2), claude-plugins-official (2), openai-plugins (1) |
 | enterprise-search | Search and ask questions over a company's own documents | onyx (3) |
+| site-icons | Browser tab icon, Apple icon and share preview picture that match the site logo | agentic-awesome-skills (3), claude-seo (2) |
+| bot-protection | Stop scrapers, site downloaders and bad bots while keeping search engines | addy-agent-skills (2) |
+| image-optimization | Make images smaller and faster without visible loss | claude-seo (2) |
+| readability | Make text short, simple and easy to read for beginners | humanizer (3), agentic-awesome-skills (2), marketing-skills (2) |
+| course-writing | Write lessons and courses: objectives, steps, examples, quizzes | agentic-awesome-skills (2) |
+| github-profile | Make a GitHub profile and READMEs clear for recruiters and users | agentic-awesome-skills (3) |
+| prompt-writing | Write or fix a prompt for another AI tool or agent | prompt-master (3) |
+| wordpress-development | Build or change WordPress themes, plugins and blocks | jeffallan-skills (3) |
+| test-planning | Test plans, strategies and defect reports | jeffallan-skills (2) |
+| secure-coding | Write secure code: input checks, auth, OWASP Top 10 | jeffallan-skills (2) |
+| skill-security | Check AI agent skills and MCP configs for unsafe instructions before installing | skillhawk (3) |

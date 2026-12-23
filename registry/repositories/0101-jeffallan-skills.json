@@ -1,0 +1,106 @@
+{
+  "id": "jeffallan-skills",
+  "number": 101,
+  "name": "Full-stack developer skills",
+  "url": "https://github.com/Jeffallan/claude-skills",
+  "primary": "skill",
+  "secondary": [],
+  "purpose": "Expert skills per language and framework: WordPress, Playwright, test plans, code review, secure code, C++, Python, JavaScript, SQL, documentation.",
+  "useCases": [
+    "WordPress theme or plugin work",
+    "write Playwright tests",
+    "review code"
+  ],
+  "provides": {
+    "wordpress-development": {
+      "strength": 3,
+      "skills": [
+        "wordpress-pro"
+      ]
+    },
+    "e2e-testing": {
+      "strength": 3,
+      "skills": [
+        "playwright-expert"
+      ]
+    },
+    "test-planning": {
+      "strength": 2,
+      "skills": [
+        "test-master"
+      ]
+    },
+    "code-review": {
+      "strength": 2,
+      "skills": [
+        "code-reviewer"
+      ]
+    },
+    "secure-coding": {
+      "strength": 2,
+      "skills": [
+        "secure-code-guardian"
+      ]
+    }
+  },
+  "install": {
+    "kind": "skill",
+    "command": "npx github:ghanendra-sdet/one-click-ai-skills install --only jeffallan-skills"
+  },
+  "runtimes": [],
+  "apis": [],
+  "mcpServers": [],
+  "pricing": "free",
+  "offline": "yes",
+  "license": {
+    "spdx": "MIT",
+    "basis": "ok",
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "preservation": {
+    "tier": "A",
+    "mode": "skills",
+    "eligible": true,
+    "reason": "MIT allows copying with the licence text kept",
+    "include": [
+      "plugin/skills"
+    ]
+  },
+  "compatibility": {
+    "skills": "SKILL.md",
+    "mcp": false,
+    "claudePlugin": true,
+    "geminiExtension": false
+  },
+  "upstream": {
+    "status": "active",
+    "fullName": "Jeffallan/claude-skills",
+    "renamed": false,
+    "defaultBranch": "main",
+    "headSha": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+    "headDate": "2026-12-20T14:01:57Z",
+    "latestRelease": {
+      "tag": "v0.7.1",
+      "publishedAt": "2026-12-20T14:02:58Z"
+    },
+    "language": "Python",
+    "checkedAt": "2026-12-23T15:33:57.110Z"
+  },
+  "evidence": {
+    "files": 1132,
+    "treeTruncated": false,
+    "skillFiles": 71,
+    "skillFolders": {
+      "plugin/skills": 71
+    },
+    "commandFiles": 13,
+    "agentFiles": 9,
+    "manifests": [
+      "pyproject.toml",
+      ".claude-plugin/marketplace.json"
+    ]
+  },
+  "limitations": "Only 10 of its 71 skills are installed by One Click."
+}
